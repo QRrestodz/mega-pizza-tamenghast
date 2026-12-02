@@ -1,0 +1,67 @@
+# Mega Pizza Tamanghasset — Design System
+
+## Brand constraints
+
+Only **4 colors** are allowed (user requirement): **white, black, red, yellow**
+(+ functional grays derived from black/white for text and borders).
+
+## Palette (tokens)
+
+| Token          | Value      | Usage |
+|----------------|------------|-------|
+| `--white`      | `#FFFFFF`  | page bg, cards, text on dark |
+| `--black`      | `#0E0E0E`  | body text, header, footer, splash bg |
+| `--red`        | `#D62828`  | primary brand, prices emphasis, active chips, CTA |
+| `--red-dark`   | `#A81E22`  | hover/pressed red (shade of red, still "red") |
+| `--yellow`     | `#FFC529`  | accent: badges, enter button, highlights |
+| `--yellow-dk`  | `#E8A400`  | yellow hover, borders on light bg |
+| `--g50` … `--g700` | neutral scale from black/white | borders, muted text, section bg `#F7F7F8` |
+
+Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = black chip.
+
+## Typography
+
+- Headings: **Fredoka** (600/700) — rounded, friendly, matches the cartoon logo.
+- Body: **Inter** (400/500/600).
+- Arabic (whole site in `ar.html`): **Cairo** for headings + body (Google Fonts, full Arabic).
+- Fallbacks: system stacks; site must stay usable if fonts fail.
+- Scale: 12 / 14 / 16 / 18 / 22 / 28 / 40 (h1 `clamp(32px, 6vw, 56px)`).
+- Prices: Inter 700, tabular numerals.
+
+## Spacing & shape
+
+- Scale: 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64.
+- Radius: 8 (inputs/chips), 14 (cards), 22 (hero panels), 999 (pills).
+- Shadows: `0 2px 8px rgba(0,0,0,.08)` cards, `0 10px 30px rgba(0,0,0,.14)` overlays.
+- Border: 1px `--g100` / `--g300`.
+
+## Layout
+
+- Mobile-first, breakpoints 480 / 768 / 1024.
+- Menu = single scroll page: sticky header → sticky category rail (scroll-spy) →
+  sections → reviews → map/reservation → contact & hours → social → footer.
+- Splash = fixed full-screen overlay on first visit (welcome text + language
+  buttons + "Enter menu" button), dismissed into the page, choice persisted.
+
+## Components
+
+1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills (EN/FR/ES/AR), big yellow "Enter the Menu" button.
+2. **Header** — logo + name, search toggle, language switcher, cart button with count.
+3. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*.
+4. **Item card** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.
+5. **Size selector** — L / XL / XXL / XXXL pills for pizzas & extra toppings (unavailable sizes disabled).
+6. **Cart bar** — floating bottom bar (count + total, yellow), opens cart drawer.
+7. **Cart drawer** — qty ±, remove, special instructions, name/phone, WhatsApp checkout.
+8. **Reviews** — empty-state + rating form → `mailto:` with prefilled subject.
+9. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
+10. **Hours table** — Mon–Sun, today highlighted with yellow marker.
+11. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
+
+## Voice
+
+Short, appetizing, direct. Prices in **DA** (Algerian dinar), always visible without interaction.
+
+## Accessibility
+
+- Contrast ≥ 4.5:1 (yellow only on black/red or as large text), focus rings yellow,
+  touch targets ≥ 44px, semantic landmarks, `lang`/`dir` correct per page (ar = RTL).

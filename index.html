@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mega Pizza Tamanghasset — Pizza, Desserts & Drinks Menu</title>
+<meta name="description" content="Full menu of Mega Pizza Tamanghasset: pizzas in 4 sizes, soufflé, tacos, waffles, cakes and fresh drinks. Prices in DA. Order on WhatsApp.">
+<meta name="theme-color" content="#0e0e0e">
+<meta property="og:type" content="restaurant.menu">
+<meta property="og:title" content="Mega Pizza Tamanghasset — Menu">
+<meta property="og:description" content="Pizzas, desserts and drinks in Tamanrasset. Browse the menu and order on WhatsApp.">
+<meta property="og:image" content="assets/logo.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ar_DZ">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mega Pizza Tamanghasset — Menu">
+<meta name="twitter:description" content="Pizzas, desserts and drinks in Tamanrasset. Prices in DA.">
+<meta name="twitter:image" content="assets/logo.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Mega Pizza Tamanghasset",
+  "image": "assets/logo.png",
+  "servesCuisine": ["Pizza", "Desserts", "Drinks"],
+  "priceRange": "DA",
+  "telephone": ["+213657580460", "+213657588960", "+213657587760"],
+  "email": "megapizza.tamanghasset@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sersouf",
+    "addressLocality": "Tamanrasset",
+    "postalCode": "11000",
+    "addressCountry": "DZ"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 22.792492,
+    "longitude": 5.525557
+  },
+  "hasMap": "https://www.google.com/maps/dir/?api=1&destination=22.792492%2C5.525557",
+  "sameAs": [
+    "https://web.facebook.com/p/Mega-Pizza-Tamanghasset-61583924002552/?_rdc=1&_rdr",
+    "https://www.instagram.com/megatamanghasset/"
+  ],
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Saturday","Sunday"], "opens": "07:30", "closes": "23:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "16:00", "closes": "23:30"}
+  ],
+  "hasMenu": "#menu"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#menu">Skip to menu</a>
+
+<!-- ============================== SPLASH ============================== -->
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splashWelcome">
+  <div class="splash__inner">
+    <img class="splash__logo" src="assets/logo.png" alt="Mega Pizza logo" width="230" height="230">
+    <p class="splash__welcome" id="splashWelcome">Welcome to <em>Mega Pizza Tamanghasset</em></p>
+    <p class="splash__sub" id="splashSub">Hot pizzas, sweet treats &amp; fresh drinks in the heart of Tamanrasset</p>
+    <div class="splash__langs" id="splashLangs" role="group" aria-label="Choose your language">
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">Français</button>
+      <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+      <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
+    </div>
+    <button type="button" class="splash__enter" id="splashEnter">
+      <span id="splashEnterText">Enter the Menu</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="brand" href="#top">
+      <img src="assets/logo.png" alt="" width="42" height="42">
+      <span class="brand__text">
+        <span class="brand__name" data-ui="brandName">Mega Pizza Tamanghasset</span>
+        <span class="brand__tag" data-ui="tagline">Pizza · Desserts · Drinks</span>
+      </span>
+    </a>
+    <div class="header-tools">
+      <button type="button" class="icon-btn" id="searchToggle" aria-expanded="false" aria-controls="searchBar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="label" data-ui="navSearchLabel">Search</span>
+      </button>
+      <div class="lang-switch">
+        <button type="button" class="icon-btn" id="langToggle" aria-expanded="false" aria-haspopup="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>
+          <span class="label" id="langCurrent">EN</span>
+        </button>
+        <div class="lang-switch__menu" id="langMenu" hidden role="menu"></div>
+      </div>
+      <button type="button" class="icon-btn" id="cartToggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.6 8.4a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.6L5.4 4H3"/><circle cx="10" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
+        <span class="label" data-ui="navCart">Cart</span>
+        <span class="cart-count" id="cartCount" data-count="0"></span>
+      </button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar" hidden>
+    <div class="wrap">
+      <input type="search" class="search-input" id="searchInput" placeholder="Search pizzas, desserts, drinks…" aria-label="Search the menu">
+    </div>
+  </div>
+</header>
+
+<!-- ============================== CATEGORY RAIL ============================== -->
+<nav class="rail" id="rail" aria-label="Menu categories">
+  <div class="rail__scroller" id="railScroller"></div>
+</nav>
+
+<main id="top">
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="hero__badge">🔥 <span data-ui="heroBadge">Open today · Tamanrasset</span></span>
+      <h1 data-ui-html="heroTitle">The full menu of <em>Mega Pizza</em></h1>
+      <p class="hero__sub" data-ui="heroSub">Pizzas in 4 sizes, soufflé, tacos, waffles, cakes and fresh drinks — all prices in Algerian dinar.</p>
+      <div class="hero__cta">
+        <a class="btn btn--yellow" href="#menu" data-ui="ctaMenu">Browse the menu</a>
+        <a class="btn btn--ghost" id="heroWhats" href="#" target="_blank" rel="noopener" data-ui="ctaWhats">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== MENU ============================== -->
+  <section class="menu wrap" id="menu" aria-label="Menu">
+    <div id="sectionsRoot"></div>
+    <div class="no-results" id="noResults" hidden>
+      <div class="big">🔍</div>
+      <p id="noResultsText">No dishes match your search.</p>
+    </div>
+  </section>
+
+  <!-- ============================== MAP + RESERVATION ============================== -->
+  <section class="section section--tint" id="location">
+    <div class="wrap">
+      <p class="eyebrow" data-ui="mapEyebrow">Location</p>
+      <h2 class="title" data-ui="mapTitle">Find us here</h2>
+      <div class="two-col">
+        <div>
+          <iframe class="map-frame" id="mapFrame" loading="lazy" title="Map of Tamanrasset"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=5.5176%2C22.7865%2C5.5336%2C22.7985&layer=mapnik&marker=22.792492%2C5.525557"></iframe>
+          <div class="map-actions">
+            <a class="btn btn--red" id="mapLink" href="#" target="_blank" rel="noopener" data-ui="mapGetDirections">Get directions</a>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 data-ui="resCardTitle">Contact the restaurant to reserve</h3>
+          <p class="card__desc" data-ui="resCardText" style="font-size:15px">Call us to check availability and confirm your reservation.</p>
+          <div class="map-actions">
+            <a class="btn btn--black" id="resCall" href="tel:+213657580460" data-ui="resCallBtn">Call to check availability</a>
+          </div>
+          <div style="margin-top:var(--sp5)">
+            <p class="eyebrow" data-ui="hoursEyebrow">Opening hours</p>
+            <h3 data-ui="hoursTitle" style="margin-bottom:var(--sp3)">Hours</h3>
+            <div class="hours" id="hoursList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== REVIEWS ============================== -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow" data-ui="revEyebrow">Your experiences</p>
+      <h2 class="title" data-ui="revTitle">Reviews</h2>
+      <div class="two-col">
+        <div>
+          <div class="review-empty">
+            <b data-ui="revEmpty">No reviews yet</b>
+            <p data-ui="revEmptyDesc">Verified reviews on taste, service, hygiene and family welcome appear here.</p>
+          </div>
+          <div class="panel">
+            <h3 data-ui="revFormTitle">Add a community review</h3>
+            <p class="card__desc" data-ui="revFormIntro">Share a real visit experience. Reviews may be moderated before publication.</p>
+          </div>
+        </div>
+        <form class="panel form-grid" id="reviewForm" novalidate>
+          <div class="field">
+            <label for="revText" data-ui="revYourReview">Your review</label>
+            <textarea id="revText" required data-ui-ph="revReviewPh" placeholder="What did you try, how was the service, and would you recommend it?"></textarea>
+          </div>
+          <div class="field">
+            <label for="revRating" data-ui="revRating">Overall rating</label>
+            <select id="revRating"></select>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="revName" data-ui="revName">Name</label>
+              <input type="text" id="revName" required data-ui-ph="revNamePh" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="revEmail" data-ui="revEmail">Email</label>
+              <input type="email" id="revEmail" data-ui-ph="revEmailPh" placeholder="your@email.com">
+              <span class="hint" data-ui="revNotPublic">Not shown publicly.</span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--red btn--block" data-ui="revPublish">Publish review</button>
+          <p class="form-status" id="revStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTACT ============================== -->
+  <section class="section section--tint" id="contact">
+    <div class="wrap">
+      <p class="eyebrow" data-ui="contactEyebrow">Contact</p>
+      <h2 class="title" data-ui="contactTitle">Contact &amp; social</h2>
+      <div class="contact-grid" id="contactGrid"></div>
+      <div class="social-row" id="socialRow"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:var(--sp3)">
+          <img class="footer-logo" src="assets/logo.png" alt="" width="90" height="90">
+          <span class="brand__text">
+            <span class="brand__name">Mega Pizza Tamanghasset</span>
+            <span class="brand__tag" data-ui="tagline">Pizza · Desserts · Drinks</span>
+          </span>
+        </div>
+        <p style="font-size:14.5px;max-width:34ch" data-ui="footBlurb">Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.</p>
+      </div>
+      <div>
+        <h4 data-ui="navMenu">Menu</h4>
+        <ul id="footCats"></ul>
+      </div>
+      <div>
+        <h4 data-ui="contactEyebrow">Contact</h4>
+        <ul id="footContact"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span id="footRights">© 2026 Mega Pizza Tamanghasset. All rights reserved.</span>
+      <span data-ui="footPrice">All prices in Algerian dinar (DA).</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== CART ============================== -->
+<div class="cart-bar" id="cartBar">
+  <div class="wrap">
+    <div class="cart-bar__info">
+      <span class="cart-bar__count" id="barCount">0 items</span>
+      <span class="cart-bar__total" id="barTotal">0 DA</span>
+    </div>
+    <button type="button" class="btn btn--yellow" id="barOpen" data-ui="navCart">Cart</button>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer__head">
+    <h2 id="drawerTitle" data-ui="cartTitle">Your order</h2>
+    <button type="button" class="drawer__close" id="drawerClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body" id="drawerBody"></div>
+  <div class="drawer__foot">
+    <div class="cart-totals">
+      <span class="lbl" data-ui="cartTotal">Total</span>
+      <span class="val" id="drawerTotal">0 DA</span>
+    </div>
+    <div class="checkout-fields">
+      <div class="field">
+        <label for="coName" data-ui="orderName">Name</label>
+        <input type="text" id="coName" data-ui-ph="orderNamePh" placeholder="Your name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="coPhone" data-ui="orderPhone">Phone</label>
+        <input type="tel" id="coPhone" data-ui-ph="orderPhonePh" placeholder="Your phone number" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="coNotes" data-ui="orderNotes">Notes</label>
+        <input type="text" id="coNotes" data-ui-ph="orderNotesPh" placeholder="Allergies, delivery address…">
+      </div>
+    </div>
+    <button type="button" class="btn btn--red btn--block" id="checkoutBtn" data-ui="cartCheckout">Order on WhatsApp</button>
+    <p class="form-status" id="coStatus" role="status"></p>
+    <button type="button" class="cart-clear" id="clearCart" data-ui="cartClear">Clear cart</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button type="button" class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="js/data.en.js"></script>
+<script src="js/data.fr.js"></script>
+<script src="js/data.es.js"></script>
+<script src="js/data.ar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

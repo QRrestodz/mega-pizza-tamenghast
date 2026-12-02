@@ -1,0 +1,1234 @@
+{
+ "code": "fr",
+ "meta": {
+  "title": "Mega Pizza Tamanghasset — Menu pizzas, desserts et boissons",
+  "description": "Découvrez le menu de Mega Pizza Tamanghasset à Tamanrasset : pizzas, soufflés, tacos, desserts et boissons, avec tous les prix affichés en DA."
+ },
+ "ui": {
+  "splashWelcome": "Bienvenue à Mega Pizza Tamanghasset",
+  "splashSub": "Pizzas chaudes, douceurs et boissons fraîches au cœur de Tamanrasset",
+  "splashEnter": "Voir le menu",
+  "splashLangLabel": "Choisissez votre langue",
+  "navMenu": "Menu",
+  "navSearch": "Rechercher dans le menu…",
+  "navCart": "Panier",
+  "navReviews": "Avis",
+  "navContact": "Contact",
+  "navHours": "Horaires",
+  "secPizza": "Pizzas",
+  "secFast": "Soufflé & Tacos",
+  "secSweets": "Douceurs",
+  "secDesserts": "Desserts",
+  "secDrinks": "Boissons",
+  "searchPlaceholder": "Rechercher pizzas, desserts, boissons…",
+  "noResults": "Aucun plat ne correspond à votre recherche.",
+  "priceSuffix": "DA",
+  "badgeSpicy": "Épicé",
+  "badgePopular": "Populaire",
+  "soldOut": "Épuisé",
+  "addToCart": "Ajouter",
+  "chooseSize": "Choisir une taille",
+  "added": "Ajouté ✓",
+  "cartTitle": "Votre commande",
+  "cartEmpty": "Votre panier est vide.",
+  "cartEmptyHint": "Ajoutez des plats du menu pour commander sur WhatsApp.",
+  "cartTotal": "Total",
+  "cartCheckout": "Commander sur WhatsApp",
+  "cartClear": "Vider le panier",
+  "cartRemove": "Retirer",
+  "orderName": "Nom",
+  "orderNamePh": "Votre nom",
+  "orderPhone": "Téléphone",
+  "orderPhonePh": "Votre numéro de téléphone",
+  "orderNotes": "Remarques",
+  "orderNotesPh": "Allergies, adresse de livraison…",
+  "orderSend": "Commander sur WhatsApp",
+  "orderHeader": "Nouvelle commande — Mega Pizza Tamanghasset",
+  "orderTotalLabel": "Total",
+  "orderInvalid": "Veuillez renseigner votre nom et votre numéro de téléphone.",
+  "orderEmpty": "Votre panier est vide.",
+  "orderSuccess": "Commande ouverte dans WhatsApp — appuyez sur envoyer pour confirmer.",
+  "revEyebrow": "Vos expériences",
+  "revTitle": "Avis",
+  "revEmpty": "Aucun avis pour le moment",
+  "revEmptyDesc": "Les avis vérifiés sur le goût, le service, l'hygiène et l'accueil des familles apparaîtront ici.",
+  "revFormTitle": "Ajouter un avis de la communauté",
+  "revFormIntro": "Partagez le récit d'une vraie visite. Les avis peuvent être modérés avant publication.",
+  "revYourReview": "Votre avis",
+  "revReviewPh": "Qu'avez-vous essayé, comment était le service et le recommanderiez-vous ?",
+  "revName": "Nom",
+  "revNamePh": "Votre nom",
+  "revEmail": "E-mail",
+  "revEmailPh": "votre@email.com",
+  "revNotPublic": "Non affiché publiquement.",
+  "revRating": "Note globale",
+  "revRatings": [
+   "5 – Excellent",
+   "4 – Très bon",
+   "3 – Bon",
+   "2 – Moyen",
+   "1 – Médiocre"
+  ],
+  "revPublish": "Publier l'avis",
+  "revSent": "Ouverture de votre messagerie…",
+  "mapEyebrow": "Localisation",
+  "mapTitle": "Nous trouver",
+  "mapGetDirections": "Itinéraire",
+  "resEyebrow": "Réservation",
+  "resTitle": "Réserver une table",
+  "resCardTitle": "Contactez le restaurant pour réserver",
+  "resCardText": "Appelez-nous pour vérifier la disponibilité et confirmer votre réservation.",
+  "resCallBtn": "Appeler pour vérifier la disponibilité",
+  "hoursEyebrow": "Heures d'ouverture",
+  "hoursTitle": "Horaires",
+  "hoursToday": "Aujourd'hui",
+  "hoursDays": [
+   "Lundi",
+   "Mardi",
+   "Mercredi",
+   "Jeudi",
+   "Vendredi",
+   "Samedi",
+   "Dimanche"
+  ],
+  "contactEyebrow": "Contact",
+  "contactTitle": "Contact et réseaux",
+  "contactPhones": "Téléphone",
+  "contactEmail": "E-mail",
+  "contactAddress": "Adresse",
+  "contactAddressValue": "Sersouf, Tamanrasset, Algérie",
+  "tagline": "Pizza · Desserts · Boissons",
+  "footRights": "Tous droits réservés.",
+  "backTop": "Retour en haut",
+  "langLabel": "Langue",
+  "close": "Fermer",
+  "brandName": "Mega Pizza Tamanghasset",
+  "heroBadge": "Ouvert aujourd'hui · Tamanrasset",
+  "heroTitle": "Toute la carte de <em>Mega Pizza</em>",
+  "heroSub": "Pizzas en 4 tailles, soufflés, tacos, gaufres, gâteaux et boissons fraîches — tous les prix en dinar algérien.",
+  "ctaMenu": "Voir la carte",
+  "ctaWhats": "Commander sur WhatsApp",
+  "whatsappHello": "Bonjour Mega Pizza Tamanghasset ! Je voudrais commander :",
+  "footBlurb": "Pizzas, soufflés, tacos, gâteaux et boissons au cœur de Tamanrasset.",
+  "footPrice": "Prix en dinar algérien (DA).",
+  "navSearchLabel": "Rechercher",
+  "itemsCount": "{n} articles"
+ },
+ "categories": {
+  "base-creme-fraiche": "Base Crème Fraîche",
+  "base-sauce-pizza": "Base Sauce Pizza",
+  "pizza-speciale": "Pizza Spéciale",
+  "menu-supplements-extra-topping": "Menu Suppléments (extra topping)",
+  "souffle": "Soufflé",
+  "tacos": "Tacos",
+  "extras": "Extras",
+  "kabalino": "Kabalino",
+  "add-ons-kabalino": "Suppléments (Kabalino)",
+  "sweet-koshari": "Koshari sucré",
+  "om-ali": "Om Ali",
+  "mahalabia": "Mahalabia",
+  "mudallaa": "Mudallaa",
+  "sultana": "Sultana",
+  "kikat-ahmed": "Gâteau Ahmed",
+  "happy-cake": "Happy Cake",
+  "rice-pudding": "Riz au lait",
+  "imbalia": "Imbalia",
+  "cake-boom": "Cake Boom",
+  "qashtouta": "Qashtouta",
+  "faz3at-el-haram": "Faz3at El Haram",
+  "gaufres-waffles": "Gaufres (Waffles)",
+  "crepes": "Crêpes",
+  "pancakes": "Pancakes",
+  "bubble-waffle": "Bubble Waffle",
+  "cheesecake": "Cheesecake",
+  "tiramisu": "Tiramisu",
+  "salade-de-fruits": "Salade de Fruits",
+  "gateaux-patisserie": "Gâteaux Pâtisserie",
+  "milkshake": "Milkshake",
+  "mousse": "Mousse",
+  "brownies": "Brownies",
+  "mojito": "Mojito",
+  "cafe": "Café",
+  "cocktails": "Cocktails",
+  "frappuccino": "Frappuccino",
+  "jus-solo": "Jus Solo",
+  "boisson-chaude": "Boisson Chaude",
+  "the": "Thé",
+  "boissons": "Boissons"
+ },
+ "items": {
+  "kabalino--kabalino-plain": {
+   "name": "Kabalino – Nature"
+  },
+  "kabalino--kabalino-banana-caramel": {
+   "name": "Kabalino – Banane & caramel"
+  },
+  "kabalino--kabalino-chocolate": {
+   "name": "Kabalino – Chocolat"
+  },
+  "kabalino--kabalino-oreo-chocolate": {
+   "name": "Kabalino – Chocolat Oreo"
+  },
+  "kabalino--kabalino-white-chocolate": {
+   "name": "Kabalino – Chocolat blanc"
+  },
+  "kabalino--kabalino-banana-white-chocolate": {
+   "name": "Kabalino – Banane & chocolat blanc"
+  },
+  "add-ons-kabalino--add-on-pistachio": {
+   "name": "Supplément – Pistache"
+  },
+  "add-ons-kabalino--add-on-chocolate": {
+   "name": "Supplément – Chocolat"
+  },
+  "add-ons-kabalino--add-on-white-chocolate": {
+   "name": "Supplément – Chocolat blanc"
+  },
+  "add-ons-kabalino--add-on-oreo": {
+   "name": "Supplément – Oreo"
+  },
+  "add-ons-kabalino--add-on-banana": {
+   "name": "Supplément – Banane"
+  },
+  "add-ons-kabalino--add-on-strawberry": {
+   "name": "Supplément – Fraise"
+  },
+  "add-ons-kabalino--add-on-fruits": {
+   "name": "Supplément – Fruits"
+  },
+  "add-ons-kabalino--add-on-mango": {
+   "name": "Supplément – Mangue"
+  },
+  "add-ons-kabalino--add-on-mixed-nuts": {
+   "name": "Supplément – Fruits secs"
+  },
+  "add-ons-kabalino--add-on-caramel": {
+   "name": "Supplément – Caramel"
+  },
+  "add-ons-kabalino--add-on-lotus": {
+   "name": "Supplément – Lotus"
+  },
+  "sweet-koshari--sweet-koshari-chocolate": {
+   "name": "Koshari sucré – Chocolat"
+  },
+  "sweet-koshari--sweet-koshari-white-chocolate": {
+   "name": "Koshari sucré – Chocolat blanc"
+  },
+  "sweet-koshari--sweet-koshari-oreo-chocolate": {
+   "name": "Koshari sucré – Chocolat Oreo"
+  },
+  "sweet-koshari--sweet-koshari-pistachio": {
+   "name": "Koshari sucré – Pistache"
+  },
+  "sweet-koshari--sweet-koshari-lotus": {
+   "name": "Koshari sucré – Lotus"
+  },
+  "sweet-koshari--sweet-koshari-caramel": {
+   "name": "Koshari sucré – Caramel"
+  },
+  "sweet-koshari--sweet-koshari-mix-lotus-chocolate-pistachio": {
+   "name": "Koshari sucré – Mélange (Lotus / chocolat / pistache)"
+  },
+  "sweet-koshari--sweet-koshari-chocolate-pistachio": {
+   "name": "Koshari sucré – Chocolat & pistache"
+  },
+  "sweet-koshari--sweet-koshari-banana-white-chocolate": {
+   "name": "Koshari sucré – Banane & chocolat blanc"
+  },
+  "sweet-koshari--sweet-koshari-mango": {
+   "name": "Koshari sucré – Mangue"
+  },
+  "sweet-koshari--sweet-koshari-fruits": {
+   "name": "Koshari sucré – Fruits"
+  },
+  "om-ali--om-ali-mixed-nuts": {
+   "name": "Om Ali – Fruits secs"
+  },
+  "om-ali--om-ali-caramel": {
+   "name": "Om Ali – Caramel"
+  },
+  "om-ali--om-ali-lotus": {
+   "name": "Om Ali – Lotus"
+  },
+  "om-ali--om-ali-pistachio": {
+   "name": "Om Ali – Pistache"
+  },
+  "om-ali--om-ali-chocolate": {
+   "name": "Om Ali – Chocolat"
+  },
+  "om-ali--om-ali-white-chocolate": {
+   "name": "Om Ali – Chocolat blanc"
+  },
+  "om-ali--om-ali-oreo-chocolate": {
+   "name": "Om Ali – Chocolat Oreo"
+  },
+  "om-ali--om-ali-mix-lotus-chocolate-pistachio": {
+   "name": "Om Ali – Mélange (Lotus / chocolat / pistache)"
+  },
+  "om-ali--om-ali-chocolate-pistachio": {
+   "name": "Om Ali – Chocolat & pistache"
+  },
+  "mahalabia--mahalabia-plain": {
+   "name": "Mahalabia – Nature"
+  },
+  "mahalabia--mahalabia-lotus": {
+   "name": "Mahalabia – Lotus"
+  },
+  "mahalabia--mahalabia-pistachio": {
+   "name": "Mahalabia – Pistache"
+  },
+  "mahalabia--mahalabia-chocolate": {
+   "name": "Mahalabia – Chocolat"
+  },
+  "mahalabia--mahalabia-mixed-nuts": {
+   "name": "Mahalabia – Fruits secs"
+  },
+  "mudallaa--mudallaa-caramel": {
+   "name": "Mudallaa – Caramel"
+  },
+  "mudallaa--mudallaa-lotus": {
+   "name": "Mudallaa – Lotus"
+  },
+  "mudallaa--mudallaa-pistachio": {
+   "name": "Mudallaa – Pistache"
+  },
+  "mudallaa--mudallaa-chocolate": {
+   "name": "Mudallaa – Chocolat"
+  },
+  "mudallaa--mudallaa-white-chocolate": {
+   "name": "Mudallaa – Chocolat blanc"
+  },
+  "mudallaa--mudallaa-oreo-chocolate": {
+   "name": "Mudallaa – Chocolat Oreo"
+  },
+  "mudallaa--mudallaa-banana-white-chocolate": {
+   "name": "Mudallaa – Banane & chocolat blanc"
+  },
+  "mudallaa--mudallaa-strawberry": {
+   "name": "Mudallaa – Fraise"
+  },
+  "mudallaa--mudallaa-chocolate-pistachio": {
+   "name": "Mudallaa – Chocolat & pistache"
+  },
+  "mudallaa--mudallaa-mixed-nuts": {
+   "name": "Mudallaa – Fruits secs"
+  },
+  "mudallaa--mudallaa-chocolate-pistachio-2nd-listing": {
+   "name": "Mudallaa – Chocolat & pistache (2ᵉ liste)"
+  },
+  "sultana--sultana-chocolate": {
+   "name": "Sultana – Chocolat"
+  },
+  "sultana--sultana-oreo-chocolate": {
+   "name": "Sultana – Chocolat Oreo"
+  },
+  "sultana--sultana-mixed-nuts": {
+   "name": "Sultana – Fruits secs"
+  },
+  "sultana--sultana-banana-white-chocolate": {
+   "name": "Sultana – Banane & chocolat blanc"
+  },
+  "sultana--sultana-pistachio": {
+   "name": "Sultana – Pistache"
+  },
+  "sultana--sultana-lotus": {
+   "name": "Sultana – Lotus"
+  },
+  "sultana--sultana-mix-chocolate-pistachio-lotus": {
+   "name": "Sultana – Mélange (chocolat / pistache / Lotus)"
+  },
+  "sultana--sultana-chocolate-pistachio": {
+   "name": "Sultana – Chocolat & pistache"
+  },
+  "sultana--sultana-ice-cream": {
+   "name": "Sultana – Glace"
+  },
+  "sultana--sultana-fruits": {
+   "name": "Sultana – Fruits"
+  },
+  "sultana--sultana-mango": {
+   "name": "Sultana – Mangue"
+  },
+  "kikat-ahmed--kikat-ahmed-chocolate": {
+   "name": "Kikat Ahmed – Chocolat"
+  },
+  "kikat-ahmed--kikat-ahmed-oreo-chocolate": {
+   "name": "Kikat Ahmed – Chocolat Oreo"
+  },
+  "kikat-ahmed--kikat-ahmed-pistachio": {
+   "name": "Kikat Ahmed – Pistache"
+  },
+  "kikat-ahmed--kikat-ahmed-banana-white-chocolate": {
+   "name": "Kikat Ahmed – Banane & chocolat blanc"
+  },
+  "kikat-ahmed--kikat-ahmed-strawberry": {
+   "name": "Kikat Ahmed – Fraise"
+  },
+  "kikat-ahmed--kikat-ahmed-fruits": {
+   "name": "Kikat Ahmed – Fruits"
+  },
+  "happy-cake--happy-cake-chocolate": {
+   "name": "Happy Cake – Chocolat"
+  },
+  "happy-cake--happy-cake-pistachio": {
+   "name": "Happy Cake – Pistache"
+  },
+  "happy-cake--happy-cake-chocolate-pistachio": {
+   "name": "Happy Cake – Chocolat & pistache"
+  },
+  "happy-cake--happy-cake-mix": {
+   "name": "Happy Cake – Mélange"
+  },
+  "happy-cake--happy-cake-oreo-chocolate": {
+   "name": "Happy Cake – Chocolat Oreo"
+  },
+  "happy-cake--happy-cake-banana-white-chocolate": {
+   "name": "Happy Cake – Banane & chocolat blanc"
+  },
+  "happy-cake--happy-cake-fruits": {
+   "name": "Happy Cake – Fruits"
+  },
+  "rice-pudding--rice-pudding-plain": {
+   "name": "Riz au lait – Nature"
+  },
+  "rice-pudding--rice-pudding-ice-cream": {
+   "name": "Riz au lait – Glace"
+  },
+  "rice-pudding--rice-pudding-mixed-nuts": {
+   "name": "Riz au lait – Fruits secs"
+  },
+  "rice-pudding--rice-pudding-pistachio": {
+   "name": "Riz au lait – Pistache"
+  },
+  "rice-pudding--rice-pudding-chocolate": {
+   "name": "Riz au lait – Chocolat"
+  },
+  "rice-pudding--rice-pudding-white-chocolate": {
+   "name": "Riz au lait – Chocolat blanc"
+  },
+  "rice-pudding--rice-pudding-lotus": {
+   "name": "Riz au lait – Lotus"
+  },
+  "rice-pudding--rice-pudding-oreo-chocolate": {
+   "name": "Riz au lait – Chocolat Oreo"
+  },
+  "rice-pudding--rice-pudding-mix-lotus-nutella-pistachio": {
+   "name": "Riz au lait – Mélange (Lotus / Nutella / pistache)"
+  },
+  "rice-pudding--rice-pudding-chocolate-pistachio": {
+   "name": "Riz au lait – Chocolat & pistache"
+  },
+  "rice-pudding--rice-pudding-mango": {
+   "name": "Riz au lait – Mangue"
+  },
+  "rice-pudding--rice-pudding-fruits": {
+   "name": "Riz au lait – Fruits"
+  },
+  "imbalia--imbalia-plain": {
+   "name": "Imbalia – Nature"
+  },
+  "imbalia--imbalia-mixed-nuts": {
+   "name": "Imbalia – Fruits secs"
+  },
+  "imbalia--imbalia-chocolate": {
+   "name": "Imbalia – Chocolat"
+  },
+  "imbalia--imbalia-white-chocolate": {
+   "name": "Imbalia – Chocolat blanc"
+  },
+  "imbalia--imbalia-lotus": {
+   "name": "Imbalia – Lotus"
+  },
+  "imbalia--imbalia-pistachio": {
+   "name": "Imbalia – Pistache"
+  },
+  "imbalia--imbalia-caramel": {
+   "name": "Imbalia – Caramel"
+  },
+  "imbalia--imbalia-oreo-chocolate": {
+   "name": "Imbalia – Chocolat Oreo"
+  },
+  "imbalia--imbalia-chocolate-pistachio": {
+   "name": "Imbalia – Chocolat & pistache"
+  },
+  "imbalia--imbalia-mix-lotus-nutella-pistachio": {
+   "name": "Imbalia – Mélange (Lotus / Nutella / pistache)"
+  },
+  "imbalia--imbalia-banana-white-chocolate": {
+   "name": "Imbalia – Banane & chocolat blanc"
+  },
+  "imbalia--imbalia-strawberry": {
+   "name": "Imbalia – Fraise"
+  },
+  "imbalia--imbalia-fruits": {
+   "name": "Imbalia – Fruits"
+  },
+  "imbalia--imbalia-mango": {
+   "name": "Imbalia – Mangue"
+  },
+  "cake-boom--cake-boom-chocolate": {
+   "name": "Cake Boom – Chocolat"
+  },
+  "cake-boom--cake-boom-white-chocolate": {
+   "name": "Cake Boom – Chocolat blanc"
+  },
+  "cake-boom--cake-boom-oreo-chocolate": {
+   "name": "Cake Boom – Chocolat Oreo"
+  },
+  "cake-boom--cake-boom-caramel": {
+   "name": "Cake Boom – Caramel"
+  },
+  "cake-boom--cake-boom-pistachio": {
+   "name": "Cake Boom – Pistache"
+  },
+  "cake-boom--cake-boom-strawberry": {
+   "name": "Cake Boom – Fraise"
+  },
+  "cake-boom--cake-boom-banana-white-chocolate": {
+   "name": "Cake Boom – Banane & chocolat blanc"
+  },
+  "cake-boom--cake-boom-mix": {
+   "name": "Cake Boom – Mélange"
+  },
+  "cake-boom--cake-boom-chocolate-pistachio": {
+   "name": "Cake Boom – Chocolat & pistache"
+  },
+  "cake-boom--cake-boom-fruits": {
+   "name": "Cake Boom – Fruits"
+  },
+  "cake-boom--cake-boom-lotus": {
+   "name": "Cake Boom – Lotus"
+  },
+  "cake-boom--cake-boom-mixed-nuts": {
+   "name": "Cake Boom – Fruits secs"
+  },
+  "cake-boom--cake-boom-mango": {
+   "name": "Cake Boom – Mangue"
+  },
+  "qashtouta--qashtouta-plain": {
+   "name": "Qashtouta – Nature"
+  },
+  "qashtouta--qashtouta-mixed-nuts": {
+   "name": "Qashtouta – Fruits secs"
+  },
+  "qashtouta--qashtouta-chocolate": {
+   "name": "Qashtouta – Chocolat"
+  },
+  "qashtouta--qashtouta-white-chocolate": {
+   "name": "Qashtouta – Chocolat blanc"
+  },
+  "qashtouta--qashtouta-lotus": {
+   "name": "Qashtouta – Lotus"
+  },
+  "qashtouta--qashtouta-pistachio": {
+   "name": "Qashtouta – Pistache"
+  },
+  "qashtouta--qashtouta-caramel": {
+   "name": "Qashtouta – Caramel"
+  },
+  "qashtouta--qashtouta-oreo-chocolate": {
+   "name": "Qashtouta – Chocolat Oreo"
+  },
+  "qashtouta--qashtouta-mix-lotus-chocolate-pistachio": {
+   "name": "Qashtouta – Mélange (Lotus / chocolat / pistache)"
+  },
+  "qashtouta--qashtouta-chocolate-pistachio": {
+   "name": "Qashtouta – Chocolat & pistache"
+  },
+  "qashtouta--qashtouta-banana-white-chocolate": {
+   "name": "Qashtouta – Banane & chocolat blanc"
+  },
+  "qashtouta--qashtouta-strawberry": {
+   "name": "Qashtouta – Fraise"
+  },
+  "qashtouta--qashtouta-mango": {
+   "name": "Qashtouta – Mangue"
+  },
+  "qashtouta--qashtouta-fruits": {
+   "name": "Qashtouta – Fruits"
+  },
+  "faz3at-el-haram--faz3at-el-haram": {
+   "name": "Faz3at El Haram"
+  },
+  "faz3at-el-haram--riyadh-cake": {
+   "name": "Gâteau de Riyad"
+  },
+  "faz3at-el-haram--dubai-cake": {
+   "name": "Gâteau de Dubaï"
+  },
+  "faz3at-el-haram--fraulita": {
+   "name": "Fraulita"
+  },
+  "faz3at-el-haram--crepe-cup": {
+   "name": "Coupe de crêpe"
+  },
+  "gaufres-waffles--gaufres-sucette": {
+   "name": "Gaufres Sucette"
+  },
+  "gaufres-waffles--gaufres-nutella": {
+   "name": "Gaufres Nutella"
+  },
+  "gaufres-waffles--gaufres-fruits": {
+   "name": "Gaufres Fruits",
+   "note": "Un fruit au choix"
+  },
+  "gaufres-waffles--mixte-fruits": {
+   "name": "Mixte Fruits"
+  },
+  "gaufres-waffles--gaufres-princesse": {
+   "name": "Gaufres Princesse",
+   "note": "Un chocolat au choix"
+  },
+  "gaufres-waffles--gaufres-delicieuse": {
+   "name": "Gaufres Delicieuse",
+   "note": "Fruits secs"
+  },
+  "gaufres-waffles--gaufres-reine": {
+   "name": "Gaufres Reine",
+   "note": "Un fruit au choix"
+  },
+  "gaufres-waffles--gaufres-sultana": {
+   "name": "Gaufres Sultana",
+   "note": "Pistache"
+  },
+  "gaufres-waffles--gaufres-mega": {
+   "name": "Gaufres Mega"
+  },
+  "crepes--crepe-nutella": {
+   "name": "Crêpe Nutella"
+  },
+  "crepes--crepe-banane": {
+   "name": "Crêpe Banane"
+  },
+  "crepes--crepe-fruits-de-saison": {
+   "name": "Crêpe Fruits de saison",
+   "note": "2 fruits"
+  },
+  "crepes--crepe-princesse": {
+   "name": "Crêpe Princesse",
+   "note": "Un chocolat au choix"
+  },
+  "crepes--crepe-delicieuse": {
+   "name": "Crêpe Delicieuse",
+   "note": "Fruits secs"
+  },
+  "crepes--crepe-reine": {
+   "name": "Crêpe Reine",
+   "note": "Ferrero ou Raffaelo"
+  },
+  "crepes--crepe-sultana": {
+   "name": "Crêpe Sultana",
+   "note": "Pistache"
+  },
+  "crepes--crepe-mega": {
+   "name": "Crêpe Mega"
+  },
+  "pancakes--pancake-nutella": {
+   "name": "Pancake Nutella"
+  },
+  "pancakes--pancake-fruits": {
+   "name": "Pancake Fruits",
+   "note": "Banane / Fraise / Ananas"
+  },
+  "pancakes--pancake-mixte-fruits": {
+   "name": "Pancake Mixte Fruits",
+   "note": "2 fruits"
+  },
+  "pancakes--pancake-bueno": {
+   "name": "Pancake Bueno"
+  },
+  "pancakes--pancake-oreo": {
+   "name": "Pancake Oreo"
+  },
+  "pancakes--pancake-ferrero": {
+   "name": "Pancake Ferrero"
+  },
+  "pancakes--pancake-constantinoise": {
+   "name": "Pancake Constantinoise",
+   "note": "Miel"
+  },
+  "pancakes--pancake-mega": {
+   "name": "Pancake Mega"
+  },
+  "bubble-waffle--bubble-waffle-nutella": {
+   "name": "Bubble Waffle Nutella",
+   "note": "Un fruit au choix (as printed)"
+  },
+  "bubble-waffle--bubble-waffle-fruits": {
+   "name": "Bubble Waffle Fruits"
+  },
+  "bubble-waffle--bubble-waffle-mixte-fruits": {
+   "name": "Bubble Waffle Mixte Fruits"
+  },
+  "bubble-waffle--bubble-waffle-princesse": {
+   "name": "Bubble Waffle Princesse",
+   "note": "Un fruit au choix"
+  },
+  "bubble-waffle--bubble-waffle-delicieuse": {
+   "name": "Bubble Waffle Delicieuse",
+   "note": "Fruits secs"
+  },
+  "bubble-waffle--bubble-waffle-reine": {
+   "name": "Bubble Waffle Reine",
+   "note": "Un fruit au choix"
+  },
+  "bubble-waffle--bubble-waffle-sultana": {
+   "name": "Bubble Waffle Sultana",
+   "note": "Pistache"
+  },
+  "bubble-waffle--bubble-waffle-mega": {
+   "name": "Bubble Waffle Mega"
+  },
+  "cheesecake--cheesecake-chocolat": {
+   "name": "Cheesecake Chocolat"
+  },
+  "cheesecake--cheesecake-fraise": {
+   "name": "Cheesecake Fraise"
+  },
+  "cheesecake--cheesecake-citron": {
+   "name": "Cheesecake Citron"
+  },
+  "cheesecake--cheesecake-djawzia": {
+   "name": "Cheesecake Djawzia"
+  },
+  "cheesecake--cheesecake-bueno": {
+   "name": "Cheesecake Bueno"
+  },
+  "cheesecake--cheesecake-oreo": {
+   "name": "Cheesecake Oreo"
+  },
+  "cheesecake--cheesecake-lotus": {
+   "name": "Cheesecake Lotus"
+  },
+  "cheesecake--cheesecake-pistache": {
+   "name": "Cheesecake Pistache"
+  },
+  "cheesecake--cheesecake-milka-caramel": {
+   "name": "Cheesecake Milka Caramel"
+  },
+  "cheesecake--cheesecake-ferrero": {
+   "name": "Cheesecake Ferrero"
+  },
+  "cheesecake--cheesecake-raffaello": {
+   "name": "Cheesecake Raffaello"
+  },
+  "cheesecake--cheesecake-du-jour": {
+   "name": "Cheesecake du jour"
+  },
+  "tiramisu--tiramisu-simple": {
+   "name": "Tiramisu Simple"
+  },
+  "tiramisu--tiramisu-nutella": {
+   "name": "Tiramisu Nutella"
+  },
+  "tiramisu--tiramisu-oreo": {
+   "name": "Tiramisu Oreo"
+  },
+  "tiramisu--tiramisu-pistache": {
+   "name": "Tiramisu Pistache"
+  },
+  "tiramisu--tiramisu-mega": {
+   "name": "Tiramisu Mega"
+  },
+  "salade-de-fruits--salade-de-fruits": {
+   "name": "Salade de Fruits"
+  },
+  "salade-de-fruits--assiette-de-fruits-2-parts": {
+   "name": "Assiette de Fruits (2 parts)"
+  },
+  "salade-de-fruits--assiette-de-fruits-4-parts": {
+   "name": "Assiette de Fruits (4 parts)"
+  },
+  "salade-de-fruits--assiette-de-fruits-secs": {
+   "name": "Assiette de Fruits Secs"
+  },
+  "gateaux-patisserie--pavie": {
+   "name": "Pavie"
+  },
+  "gateaux-patisserie--tarte-au-citron": {
+   "name": "Tarte au Citron"
+  },
+  "gateaux-patisserie--tarte-au-fraise": {
+   "name": "Tarte au Fraise"
+  },
+  "gateaux-patisserie--tarte-au-nutella": {
+   "name": "Tarte au Nutella"
+  },
+  "gateaux-patisserie--tarte-au-kiwi": {
+   "name": "Tarte au Kiwi"
+  },
+  "gateaux-patisserie--gateau-roule": {
+   "name": "Gâteau Roulé",
+   "note": "Citron, Fraise, Chocolat"
+  },
+  "milkshake--milkshake-classique": {
+   "name": "Milkshake Classique",
+   "note": "Banane / Fraise / Vanille"
+  },
+  "milkshake--milkshake-nutella": {
+   "name": "Milkshake Nutella"
+  },
+  "milkshake--milkshake-choco-banane": {
+   "name": "Milkshake Choco-Banane"
+  },
+  "milkshake--milkshake-snickers": {
+   "name": "Milkshake Snickers"
+  },
+  "milkshake--milkshake-bueno": {
+   "name": "Milkshake Bueno"
+  },
+  "milkshake--milkshake-oreo": {
+   "name": "Milkshake Oreo"
+  },
+  "milkshake--milkshake-ferrero": {
+   "name": "Milkshake Ferrero"
+  },
+  "milkshake--milkshake-lotus": {
+   "name": "Milkshake Lotus"
+  },
+  "mousse--mousse-chocolat-noir": {
+   "name": "Mousse Chocolat Noir"
+  },
+  "mousse--mousse-caramel": {
+   "name": "Mousse Caramel"
+  },
+  "mousse--mousse-oreo": {
+   "name": "Mousse Oreo"
+  },
+  "mousse--mousse-nutella": {
+   "name": "Mousse Nutella"
+  },
+  "mousse--mousse-citron": {
+   "name": "Mousse Citron"
+  },
+  "mousse--mousse-fraise": {
+   "name": "Mousse Fraise"
+  },
+  "mousse--mousse-djawzia": {
+   "name": "Mousse Djawzia"
+  },
+  "mousse--mousse-mega": {
+   "name": "Mousse Mega"
+  },
+  "mojito--mojito-virgin": {
+   "name": "Mojito Virgin"
+  },
+  "mojito--mojito-peche": {
+   "name": "Mojito Pêche"
+  },
+  "mojito--mojito-fraise": {
+   "name": "Mojito Fraise"
+  },
+  "mojito--green-apple-mojito": {
+   "name": "Green Apple Mojito"
+  },
+  "mojito--bleu-mojito": {
+   "name": "Bleu Mojito"
+  },
+  "mojito--mojito-pamplemousse": {
+   "name": "Mojito Pamplemousse"
+  },
+  "mojito--bleu-blended-mojito": {
+   "name": "Bleu Blended Mojito"
+  },
+  "mojito--mojito-power": {
+   "name": "Mojito Power"
+  },
+  "cafe--espresso": {
+   "name": "Espresso"
+  },
+  "cafe--lavazza": {
+   "name": "Lavazza"
+  },
+  "cafe--nespresso": {
+   "name": "Nespresso"
+  },
+  "cafe--cafe-creme": {
+   "name": "Café Crème"
+  },
+  "cafe--cafe-aromatise": {
+   "name": "Café aromatisé"
+  },
+  "cafe--cafe-au-lait": {
+   "name": "Café au lait"
+  },
+  "cocktails--cocktail-energie": {
+   "name": "Cocktail Energie",
+   "note": "Banane, amande"
+  },
+  "cocktails--cocktail-classique": {
+   "name": "Cocktail Classique",
+   "note": "Banane, fraise"
+  },
+  "cocktails--cocktail-monta-poio": {
+   "name": "Cocktail Monta Poio",
+   "note": "Pomme, kiwi, citron, menthe"
+  },
+  "cocktails--cocktail-santiago": {
+   "name": "Cocktail Santiago",
+   "note": "Orange, pomme"
+  },
+  "cocktails--cocktail-magicien": {
+   "name": "Cocktail Magicien",
+   "note": "Orange, fraise"
+  },
+  "cocktails--cocktail-tropical": {
+   "name": "Cocktail Tropical",
+   "note": "Banane, kiwi, mangue"
+  },
+  "cocktails--cocktail-tango": {
+   "name": "Cocktail Tango",
+   "note": "Fraise, mangue"
+  },
+  "cocktails--cocktail-mega": {
+   "name": "Cocktail Mega"
+  },
+  "frappuccino--frappuccino-oreo": {
+   "name": "Frappuccino Oreo"
+  },
+  "frappuccino--frappuccino-caramel-banane": {
+   "name": "Frappuccino Caramel Banane"
+  },
+  "frappuccino--frappuccino-nutella": {
+   "name": "Frappuccino Nutella"
+  },
+  "jus-solo--orange": {
+   "name": "Orange"
+  },
+  "jus-solo--citron": {
+   "name": "Citron"
+  },
+  "jus-solo--citron-menthe": {
+   "name": "Citron Menthe"
+  },
+  "jus-solo--banane": {
+   "name": "Banane"
+  },
+  "jus-solo--fraise": {
+   "name": "Fraise"
+  },
+  "jus-solo--pomme": {
+   "name": "Pomme"
+  },
+  "jus-solo--peche": {
+   "name": "Pêche"
+  },
+  "brownies--brownies-chocolat": {
+   "name": "Brownies Chocolat"
+  },
+  "brownies--brownie-fruits-secs": {
+   "name": "Brownie Fruits Secs"
+  },
+  "boisson-chaude--cappuccino": {
+   "name": "Cappuccino"
+  },
+  "boisson-chaude--caramel-macchiato": {
+   "name": "Caramel Macchiato"
+  },
+  "boisson-chaude--chocolat-chaud": {
+   "name": "Chocolat Chaud"
+  },
+  "boisson-chaude--chocolat-chaud-nutella": {
+   "name": "Chocolat chaud Nutella"
+  },
+  "boisson-chaude--cappuccino-speculoos": {
+   "name": "Cappuccino Speculoos"
+  },
+  "boisson-chaude--cappuccino-mega": {
+   "name": "Cappuccino Mega"
+  },
+  "the--the-maison": {
+   "name": "Thé maison"
+  },
+  "the--the-infusion": {
+   "name": "Thé Infusion"
+  },
+  "the--the-capsule": {
+   "name": "Thé capsule"
+  },
+  "the--the-mega": {
+   "name": "Thé Mega"
+  },
+  "the--the-glace": {
+   "name": "Thé glacé"
+  },
+  "the--the-berrad": {
+   "name": "Thé berrad"
+  },
+  "boissons--jus-citron-20cl": {
+   "name": "Jus citron 20CL"
+  },
+  "boissons--eau-minerale-25cl": {
+   "name": "Eau minérale 25CL"
+  },
+  "boissons--eau-minerale-1l": {
+   "name": "Eau minérale 1L"
+  },
+  "boissons--jus-33cl": {
+   "name": "Jus 33CL"
+  },
+  "boissons--boisson-gazeuse-33cl": {
+   "name": "Boisson Gazeuse 33CL"
+  },
+  "boissons--schweppes": {
+   "name": "Schweppes"
+  },
+  "boissons--boisson-gazeuse-50cl": {
+   "name": "Boisson Gazeuse 50CL"
+  },
+  "boissons--boisson-gazeuse-canette": {
+   "name": "Boisson Gazeuse Canette"
+  },
+  "boissons--jus-canette": {
+   "name": "Jus canette"
+  },
+  "boissons--jus-1l": {
+   "name": "Jus 1L"
+  },
+  "boissons--boisson-gazeuse-1l": {
+   "name": "Boisson Gazeuse 1L"
+  },
+  "boissons--sorbet": {
+   "name": "Sorbet"
+  },
+  "base-creme-fraiche--la-boisee-poulet": {
+   "name": "La Boisée Poulet",
+   "desc": "Crème fraîche, fromage, poulet, poivrons, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-quatre-fromages": {
+   "name": "La Boisée Quatre Fromages",
+   "desc": "Crème fraîche, fromage, camembert, fromage bleu, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-viande-hachee": {
+   "name": "La Boisée Viande Hachée",
+   "desc": "Crème fraîche, fromage, viande hachée, poivrons, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-merguez": {
+   "name": "La Boisée Merguez",
+   "desc": "Crème fraîche, fromage, merguez, poivrons, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-maison": {
+   "name": "La Boisée Maison",
+   "desc": "Crème fraîche, fromage, poulet, oignon, piment fort, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-champignons": {
+   "name": "La Boisée Champignons",
+   "desc": "Crème fraîche, fromage, champignons, oignon, piment fort, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-fumee": {
+   "name": "La Boisée Fumée",
+   "desc": "Crème fraîche, fromage, dinde fumée, poivrons, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-salami-fume": {
+   "name": "La Boisée Salami Fumé",
+   "desc": "Crème fraîche, fromage, salami fumé, poivrons, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-crevettes": {
+   "name": "La Boisée Crevettes",
+   "desc": "Crème fraîche, fromage, crevettes, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-fruits-de-mer": {
+   "name": "La Boisée Fruits de Mer",
+   "desc": "Crème fraîche, fromage, fruits de mer, sauce gruyère"
+  },
+  "base-creme-fraiche--la-boisee-saumon": {
+   "name": "La Boisée Saumon",
+   "desc": "Crème fraîche, fromage, saumon, sauce gruyère"
+  },
+  "base-sauce-pizza--margarita": {
+   "name": "Margarita",
+   "desc": "Sauce pizza, fromage, olives"
+  },
+  "base-sauce-pizza--vegetarienne": {
+   "name": "Végétarienne",
+   "desc": "Sauce pizza, fromage, poivrons, champignons, tomate, olives"
+  },
+  "base-sauce-pizza--fruits-de-mer": {
+   "name": "Fruits de Mer",
+   "desc": "Sauce pizza, fromage, fruits de mer, olives"
+  },
+  "base-sauce-pizza--thon": {
+   "name": "Thon",
+   "desc": "Sauce pizza, fromage, thon, olives"
+  },
+  "base-sauce-pizza--salami-fumee": {
+   "name": "Salami Fumée",
+   "desc": "Sauce pizza, fromage, salami fumé, olives"
+  },
+  "base-sauce-pizza--orientale": {
+   "name": "Orientale",
+   "desc": "Sauce pizza, fromage, merguez, olives"
+  },
+  "base-sauce-pizza--dinde-fumee": {
+   "name": "Dinde Fumée",
+   "desc": "Sauce pizza, fromage, dinde fumée, olives"
+  },
+  "base-sauce-pizza--crevette": {
+   "name": "Crevette",
+   "desc": "Sauce pizza, fromage, crevette, olives"
+  },
+  "base-sauce-pizza--poulet": {
+   "name": "Poulet",
+   "desc": "Sauce pizza, fromage, poulet, olives"
+  },
+  "base-sauce-pizza--campione": {
+   "name": "Campione",
+   "desc": "Sauce pizza, fromage, viande hachée, olives"
+  },
+  "base-sauce-pizza--champignons": {
+   "name": "Champignons",
+   "desc": "Sauce pizza, fromage, champignons, oignon, piment fort"
+  },
+  "base-sauce-pizza--poulet-maison": {
+   "name": "Poulet Maison",
+   "desc": "Sauce pizza, fromage, poulet, piment fort, oignon, olives"
+  },
+  "base-sauce-pizza--trois-03-fromages": {
+   "name": "Trois (03) Fromages",
+   "desc": "Sauce pizza, fromage, fromage bleu, camembert, olives"
+  },
+  "base-sauce-pizza--aux-anchois": {
+   "name": "Aux Anchois",
+   "desc": "Sauce pizza, fromage, anchois, olives"
+  },
+  "base-sauce-pizza--saumon": {
+   "name": "Saumon",
+   "desc": "Sauce pizza, fromage, saumon, olives"
+  },
+  "pizza-speciale--pizza-4-saisons-1-4-each": {
+   "name": "Pizza 4 Saisons (1/4 each)",
+   "desc": "Thon, végétarienne, boisée poulet, viande hachée"
+  },
+  "pizza-speciale--pizza-royale-1-4-each": {
+   "name": "Pizza Royale (1/4 each)",
+   "desc": "Crevettes, boisée fumée, saumon, 03 fromages"
+  },
+  "pizza-speciale--pizza-8-saveurs-1-8-each": {
+   "name": "Pizza 8 Saveurs (1/8 each)",
+   "desc": "Au choix"
+  },
+  "menu-supplements-extra-topping--poulet": {
+   "name": "Poulet"
+  },
+  "menu-supplements-extra-topping--fruits-de-mer": {
+   "name": "Fruits de Mer"
+  },
+  "menu-supplements-extra-topping--champignon": {
+   "name": "Champignon"
+  },
+  "menu-supplements-extra-topping--merguez": {
+   "name": "Merguez"
+  },
+  "menu-supplements-extra-topping--crevette": {
+   "name": "Crevette"
+  },
+  "menu-supplements-extra-topping--sauce-gruyere": {
+   "name": "Sauce Gruyère"
+  },
+  "menu-supplements-extra-topping--viande-hachee": {
+   "name": "Viande Hachée"
+  },
+  "menu-supplements-extra-topping--saumon": {
+   "name": "Saumon"
+  },
+  "menu-supplements-extra-topping--camembert": {
+   "name": "Camembert"
+  },
+  "menu-supplements-extra-topping--thon": {
+   "name": "Thon"
+  },
+  "menu-supplements-extra-topping--dinde-fumee": {
+   "name": "Dinde Fumée"
+  },
+  "menu-supplements-extra-topping--fromage": {
+   "name": "Fromage"
+  },
+  "souffle--souffle-special-poulet": {
+   "name": "Soufflé Spécial Poulet",
+   "desc": "Crème fraîche, fromage, fromage berbère, poulet, sauce gruyère"
+  },
+  "souffle--souffle-special-viande-hachee": {
+   "name": "Soufflé Spécial Viande Hachée",
+   "desc": "Crème fraîche, fromage, fromage berbère, viande hachée, sauce gruyère"
+  },
+  "souffle--souffle-merguez": {
+   "name": "Soufflé Merguez",
+   "desc": "Crème fraîche, fromage, fromage berbère, merguez"
+  },
+  "souffle--souffle-thon": {
+   "name": "Soufflé Thon",
+   "desc": "Sauce tomate, fromage, fromage berbère, thon"
+  },
+  "souffle--souffle-special-foie": {
+   "name": "Soufflé Spécial Foie",
+   "desc": "Crème fraîche, fromage, fromage berbère, foie, sauce gruyère"
+  },
+  "souffle--souffle-03-fromages-panachee": {
+   "name": "Soufflé 03 Fromages Panachée",
+   "desc": "Crème fraîche, fromage, fromage berbère, poulet, viande hachée, camembert, sauce gruyère"
+  },
+  "souffle--souffle-04-fromages-merguez": {
+   "name": "Soufflé 04 Fromages Merguez",
+   "desc": "Crème fraîche, merguez, fromage râpé, fromage berbère, camembert, sauce gruyère"
+  },
+  "souffle--souffle-04-fromages-poulet": {
+   "name": "Soufflé 04 Fromages Poulet",
+   "desc": "Crème fraîche, poulet, fromage râpé, fromage berbère, camembert, sauce gruyère"
+  },
+  "souffle--souffle-04-fromages-foie": {
+   "name": "Soufflé 04 Fromages Foie",
+   "desc": "Crème fraîche, foie, fromage râpé, fromage berbère, camembert, sauce gruyère"
+  },
+  "souffle--souffle-04-fromages-viande-hachee": {
+   "name": "Soufflé 04 Fromages Viande Hachée",
+   "desc": "Crème fraîche, viande hachée, fromage râpé, fromage berbère, camembert, sauce gruyère"
+  },
+  "tacos--tacos-poulet": {
+   "name": "Tacos Poulet",
+   "desc": "Poulet haché, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-viande-hachee": {
+   "name": "Tacos Viande Hachée",
+   "desc": "Viande hachée, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-panache": {
+   "name": "Tacos Panaché",
+   "desc": "Poulet, viande hachée, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-merguez": {
+   "name": "Tacos Merguez",
+   "desc": "Merguez, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-foie": {
+   "name": "Tacos Foie",
+   "desc": "Foie, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-dinde-fumee": {
+   "name": "Tacos Dinde Fumée",
+   "desc": "Dinde fumée, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-03-fromages-poulet": {
+   "name": "Tacos 03 Fromages Poulet",
+   "desc": "Poulet, frites, fromage râpé, camembert, sauce gruyère"
+  },
+  "tacos--tacos-03-fromages-viande-hachee": {
+   "name": "Tacos 03 Fromages Viande Hachée",
+   "desc": "Viande hachée, frites, fromage râpé, camembert, sauce gruyère"
+  },
+  "tacos--tacos-03-fromages-panache": {
+   "name": "Tacos 03 Fromages Panaché",
+   "desc": "Poulet, viande, frites, fromage râpé, camembert, sauce gruyère"
+  },
+  "tacos--tacos-royale": {
+   "name": "Tacos Royale",
+   "desc": "Crevette, fruits de mer, frites, fromage râpé, sauce gruyère"
+  },
+  "tacos--tacos-special": {
+   "name": "Tacos Spécial",
+   "desc": "Choose meat (poulet / viande / panaché) + frites, oeuf, double fromage, fromage râpé, sauce gruyère, légumes"
+  },
+  "extras--barquette-de-frites": {
+   "name": "Barquette de Frites"
+  }
+ }
+}

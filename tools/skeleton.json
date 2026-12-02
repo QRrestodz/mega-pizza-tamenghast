@@ -1,0 +1,5738 @@
+{
+ "sections": [
+  {
+   "id": "pizza"
+  },
+  {
+   "id": "fast"
+  },
+  {
+   "id": "sweets"
+  },
+  {
+   "id": "desserts"
+  },
+  {
+   "id": "drinks"
+  }
+ ],
+ "categories": [
+  {
+   "id": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "Base Crème Fraîche"
+   }
+  },
+  {
+   "id": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Base Sauce Pizza"
+   }
+  },
+  {
+   "id": "pizza-speciale",
+   "section": "pizza",
+   "source": {
+    "fr": "Pizza Spéciale"
+   }
+  },
+  {
+   "id": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Menu Suppléments (extra topping)"
+   }
+  },
+  {
+   "id": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé"
+   }
+  },
+  {
+   "id": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos"
+   }
+  },
+  {
+   "id": "extras",
+   "section": "fast",
+   "source": {
+    "fr": "Extras"
+   }
+  },
+  {
+   "id": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino",
+    "ar": "كبالينو"
+   }
+  },
+  {
+   "id": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-ons (Kabalino)",
+    "ar": "الإضافات"
+   }
+  },
+  {
+   "id": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari",
+    "ar": "كشري حلو"
+   }
+  },
+  {
+   "id": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali",
+    "ar": "ام علي"
+   }
+  },
+  {
+   "id": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia",
+    "ar": "مهلبية"
+   }
+  },
+  {
+   "id": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa",
+    "ar": "مدلعة"
+   }
+  },
+  {
+   "id": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana",
+    "ar": "السلطانة"
+   }
+  },
+  {
+   "id": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed",
+    "ar": "كيكة احمد"
+   }
+  },
+  {
+   "id": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake",
+    "ar": "هابي كيك"
+   }
+  },
+  {
+   "id": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding",
+    "ar": "ارز بلبن"
+   }
+  },
+  {
+   "id": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia",
+    "ar": "امبالية"
+   }
+  },
+  {
+   "id": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom",
+    "ar": "كيك بوم"
+   }
+  },
+  {
+   "id": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta",
+    "ar": "قشطوطة"
+   }
+  },
+  {
+   "id": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Faz3at El Haram",
+    "ar": "فزعة الهرم"
+   }
+  },
+  {
+   "id": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres (Waffles)"
+   }
+  },
+  {
+   "id": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpes"
+   }
+  },
+  {
+   "id": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancakes"
+   }
+  },
+  {
+   "id": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle"
+   }
+  },
+  {
+   "id": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake"
+   }
+  },
+  {
+   "id": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu"
+   }
+  },
+  {
+   "id": "salade-de-fruits",
+   "section": "desserts",
+   "source": {
+    "fr": "Salade de Fruits"
+   }
+  },
+  {
+   "id": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Gâteaux Pâtisserie"
+   }
+  },
+  {
+   "id": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake"
+   }
+  },
+  {
+   "id": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse"
+   }
+  },
+  {
+   "id": "brownies",
+   "section": "desserts",
+   "source": {
+    "fr": "Brownies"
+   }
+  },
+  {
+   "id": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito"
+   }
+  },
+  {
+   "id": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Café"
+   }
+  },
+  {
+   "id": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktails"
+   }
+  },
+  {
+   "id": "frappuccino",
+   "section": "drinks",
+   "source": {
+    "fr": "Frappuccino"
+   }
+  },
+  {
+   "id": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Jus Solo"
+   }
+  },
+  {
+   "id": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Boisson Chaude"
+   }
+  },
+  {
+   "id": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé"
+   }
+  },
+  {
+   "id": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Boissons"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "kabalino--kabalino-plain",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – Plain",
+    "ar": "كبالينو سادة"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kabalino--kabalino-banana-caramel",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – Banana & caramel",
+    "ar": "كبالينو موز وكراميل"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kabalino--kabalino-chocolate",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – Chocolate",
+    "ar": "كبالينو شيكولاتة"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kabalino--kabalino-oreo-chocolate",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – Oreo chocolate",
+    "ar": "كبالينو اوريو شيكولا"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kabalino--kabalino-white-chocolate",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – White chocolate",
+    "ar": "كبالينو شيكولا بيضاء"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kabalino--kabalino-banana-white-chocolate",
+   "cat": "kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Kabalino – Banana & white chocolate",
+    "ar": "كبالينو موز وشيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-pistachio",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Pistachio",
+    "ar": "إضافة بستاش"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-chocolate",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Chocolate",
+    "ar": "إضافة شيكولا"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-white-chocolate",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – White chocolate",
+    "ar": "إضافة شيكولا بيضاء"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-oreo",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Oreo",
+    "ar": "إضافة اوريو"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-banana",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Banana",
+    "ar": "إضافة موز"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-strawberry",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Strawberry",
+    "ar": "إضافة فراولة"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-fruits",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Fruits",
+    "ar": "إضافة فواكه"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-mango",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Mango",
+    "ar": "إضافة مانجا"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-mixed-nuts",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Mixed nuts",
+    "ar": "إضافة مكسرات"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-caramel",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Caramel",
+    "ar": "إضافة كراميل"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "add-ons-kabalino--add-on-lotus",
+   "cat": "add-ons-kabalino",
+   "section": "sweets",
+   "source": {
+    "en": "Add-on – Lotus",
+    "ar": "إضافة لوتس"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-chocolate",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Chocolate",
+    "ar": "كشري حلو شيكولاتة"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-white-chocolate",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – White chocolate",
+    "ar": "كشري حلو شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-oreo-chocolate",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Oreo chocolate",
+    "ar": "كشري حلو اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-pistachio",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Pistachio",
+    "ar": "كشري حلو بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-lotus",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Lotus",
+    "ar": "كشري حلو لوتس"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-caramel",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Caramel",
+    "ar": "كشري حلو كراميل"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-mix-lotus-chocolate-pistachio",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Mix (Lotus / chocolate / pistachio)",
+    "ar": "كشري حلو ميكس (لوتس شيكولاتة بستاشيو)"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-chocolate-pistachio",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Chocolate & pistachio",
+    "ar": "كشري حلو شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-banana-white-chocolate",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Banana & white chocolate",
+    "ar": "كشري حلو موز وشيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-mango",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Mango",
+    "ar": "كشري حلو مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sweet-koshari--sweet-koshari-fruits",
+   "cat": "sweet-koshari",
+   "section": "sweets",
+   "source": {
+    "en": "Sweet Koshari – Fruits",
+    "ar": "كشري حلو فواكه"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-mixed-nuts",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Mixed nuts",
+    "ar": "ام علي مكسرات"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-caramel",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Caramel",
+    "ar": "ام علي كراميل"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-lotus",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Lotus",
+    "ar": "ام علي لوتس"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-pistachio",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Pistachio",
+    "ar": "ام علي بستاشيو"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-chocolate",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Chocolate",
+    "ar": "ام علي شيكولاتة"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-white-chocolate",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – White chocolate",
+    "ar": "ام علي شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-oreo-chocolate",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Oreo chocolate",
+    "ar": "ام علي اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-mix-lotus-chocolate-pistachio",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Mix (Lotus / chocolate / pistachio)",
+    "ar": "ام علي ميكس (لوتس شيكولاتة بستاشيو)"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "om-ali--om-ali-chocolate-pistachio",
+   "cat": "om-ali",
+   "section": "sweets",
+   "source": {
+    "en": "Om Ali – Chocolate & pistachio",
+    "ar": "ام علي شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mahalabia--mahalabia-plain",
+   "cat": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia – Plain",
+    "ar": "مهلبية سادة"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mahalabia--mahalabia-lotus",
+   "cat": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia – Lotus",
+    "ar": "مهلبية لوتس"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mahalabia--mahalabia-pistachio",
+   "cat": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia – Pistachio",
+    "ar": "مهلبية بستاشيو"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mahalabia--mahalabia-chocolate",
+   "cat": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia – Chocolate",
+    "ar": "مهلبية شيكولاتة"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mahalabia--mahalabia-mixed-nuts",
+   "cat": "mahalabia",
+   "section": "sweets",
+   "source": {
+    "en": "Mahalabia – Mixed nuts",
+    "ar": "مهلبية مكسرات"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-caramel",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Caramel",
+    "ar": "مدلعة كراميل"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-lotus",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Lotus",
+    "ar": "مدلعة لوتس"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-pistachio",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Pistachio",
+    "ar": "مدلعة بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-chocolate",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Chocolate",
+    "ar": "مدلعة شيكولاتة"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-white-chocolate",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – White chocolate",
+    "ar": "مدلعة شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-oreo-chocolate",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Oreo chocolate",
+    "ar": "مدلعة اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-banana-white-chocolate",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Banana & white chocolate",
+    "ar": "مدلعة موز وشيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-strawberry",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Strawberry",
+    "ar": "مدلعة فراولة"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-chocolate-pistachio",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Chocolate & pistachio",
+    "ar": "مدلعة شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-mixed-nuts",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Mixed nuts",
+    "ar": "مدلعة مكسرات"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "mudallaa--mudallaa-chocolate-pistachio-2nd-listing",
+   "cat": "mudallaa",
+   "section": "sweets",
+   "source": {
+    "en": "Mudallaa – Chocolate & pistachio (2nd listing)",
+    "ar": "مدلعة شيكولا بستاشي"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-chocolate",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Chocolate",
+    "ar": "السلطانة شيكولاتة"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-oreo-chocolate",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Oreo chocolate",
+    "ar": "السلطانة اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-mixed-nuts",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Mixed nuts",
+    "ar": "السلطانة مكسرات"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-banana-white-chocolate",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Banana & white chocolate",
+    "ar": "السلطانة موز شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-pistachio",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Pistachio",
+    "ar": "السلطانة بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-lotus",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Lotus",
+    "ar": "السلطانة لوتس"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-mix-chocolate-pistachio-lotus",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Mix (chocolate / pistachio / Lotus)",
+    "ar": "السلطانة ميكس شيكولا بستاشيو لوتس"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-chocolate-pistachio",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Chocolate & pistachio",
+    "ar": "السلطانة شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-ice-cream",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Ice cream",
+    "ar": "السلطانة ايس كريم"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-fruits",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Fruits",
+    "ar": "السلطانة فواكه"
+   },
+   "prices": {
+    "single": 900
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "sultana--sultana-mango",
+   "cat": "sultana",
+   "section": "sweets",
+   "source": {
+    "en": "Sultana – Mango",
+    "ar": "السلطانة مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-chocolate",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Chocolate",
+    "ar": "كيكة احمد شيكولاتة"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-oreo-chocolate",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Oreo chocolate",
+    "ar": "كيكة احمد اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-pistachio",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Pistachio",
+    "ar": "كيكة احمد بستاشيو"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-banana-white-chocolate",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Banana & white chocolate",
+    "ar": "كيكة احمد موز شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-strawberry",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Strawberry",
+    "ar": "كيكة احمد فراولة"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "kikat-ahmed--kikat-ahmed-fruits",
+   "cat": "kikat-ahmed",
+   "section": "sweets",
+   "source": {
+    "en": "Kikat Ahmed – Fruits",
+    "ar": "كيكة احمد فواكه"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-chocolate",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Chocolate",
+    "ar": "هابي كيك شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-pistachio",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Pistachio",
+    "ar": "هابي كيك بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-chocolate-pistachio",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Chocolate & pistachio",
+    "ar": "هابي كيك شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-mix",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Mix",
+    "ar": "هابي كيك ميكس"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-oreo-chocolate",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Oreo chocolate",
+    "ar": "هابي كيك اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-banana-white-chocolate",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Banana & white chocolate",
+    "ar": "هابي كيك موز وشيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "happy-cake--happy-cake-fruits",
+   "cat": "happy-cake",
+   "section": "sweets",
+   "source": {
+    "en": "Happy Cake – Fruits",
+    "ar": "هابي كيك فواكه"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-plain",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Plain",
+    "ar": "ارز بلبن سادة"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-ice-cream",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Ice cream",
+    "ar": "ارز بلبن ايس كريم"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-mixed-nuts",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Mixed nuts",
+    "ar": "ارز بلبن مكسرات"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-pistachio",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Pistachio",
+    "ar": "ارز بلبن بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-chocolate",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Chocolate",
+    "ar": "ارز بلبن شيكولاتة"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-white-chocolate",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – White chocolate",
+    "ar": "ارز بلبن شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-lotus",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Lotus",
+    "ar": "ارز بلبن لوتس"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-oreo-chocolate",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Oreo chocolate",
+    "ar": "ارز بلبن اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-mix-lotus-nutella-pistachio",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Mix (Lotus / Nutella / pistachio)",
+    "ar": "ارز بلبن ميكس (لوتس نوتيلا بستاشيو)"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-chocolate-pistachio",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Chocolate & pistachio",
+    "ar": "ارز بلبن شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-mango",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Mango",
+    "ar": "ارز بلبن مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "rice-pudding--rice-pudding-fruits",
+   "cat": "rice-pudding",
+   "section": "sweets",
+   "source": {
+    "en": "Rice Pudding – Fruits",
+    "ar": "ارز بلبن فواكه"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-plain",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Plain",
+    "ar": "امبالية سادة"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-mixed-nuts",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Mixed nuts",
+    "ar": "امبالية مكسرات"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-chocolate",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Chocolate",
+    "ar": "امبالية شيكولاتة"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-white-chocolate",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – White chocolate",
+    "ar": "امبالية شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-lotus",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Lotus",
+    "ar": "امبالية لوتس"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-pistachio",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Pistachio",
+    "ar": "امبالية بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-caramel",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Caramel",
+    "ar": "امبالية كراميل"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-oreo-chocolate",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Oreo chocolate",
+    "ar": "امبالية اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-chocolate-pistachio",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Chocolate & pistachio",
+    "ar": "امبالية شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-mix-lotus-nutella-pistachio",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Mix (Lotus / Nutella / pistachio)",
+    "ar": "امبالية ميكس (لوتس نوتيلا بستاشيو)"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-banana-white-chocolate",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Banana & white chocolate",
+    "ar": "امبالية موز شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-strawberry",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Strawberry",
+    "ar": "امبالية فراولة"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-fruits",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Fruits",
+    "ar": "امبالية فواكه"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "imbalia--imbalia-mango",
+   "cat": "imbalia",
+   "section": "sweets",
+   "source": {
+    "en": "Imbalia – Mango",
+    "ar": "امبالية مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-chocolate",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Chocolate",
+    "ar": "كيك بوم شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-white-chocolate",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – White chocolate",
+    "ar": "كيك بوم شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-oreo-chocolate",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Oreo chocolate",
+    "ar": "كيك بوم اوريو شيكولا"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-caramel",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Caramel",
+    "ar": "كيك بوم كراميل"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-pistachio",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Pistachio",
+    "ar": "كيك بوم بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-strawberry",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Strawberry",
+    "ar": "كيك بوم فراولة"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-banana-white-chocolate",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Banana & white chocolate",
+    "ar": "كيك بوم موز وشيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-mix",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Mix",
+    "ar": "كيك بوم ميكس"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-chocolate-pistachio",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Chocolate & pistachio",
+    "ar": "كيك بوم شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-fruits",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Fruits",
+    "ar": "كيك بوم فواكه"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-lotus",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Lotus",
+    "ar": "كيك بوم لوتس"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-mixed-nuts",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Mixed nuts",
+    "ar": "كيك بوم مكسرات"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "cake-boom--cake-boom-mango",
+   "cat": "cake-boom",
+   "section": "sweets",
+   "source": {
+    "en": "Cake Boom – Mango",
+    "ar": "كيك بوم مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-plain",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Plain",
+    "ar": "قشطوطة سادة"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-mixed-nuts",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Mixed nuts",
+    "ar": "قشطوطة مكسرات"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-chocolate",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Chocolate",
+    "ar": "قشطوطة شيكولاتة"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-white-chocolate",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – White chocolate",
+    "ar": "قشطوطة شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-lotus",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Lotus",
+    "ar": "قشطوطة لوتس"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-pistachio",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Pistachio",
+    "ar": "قشطوطة بستاشيو"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-caramel",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Caramel",
+    "ar": "قشطوطة كراميل"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-oreo-chocolate",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Oreo chocolate",
+    "ar": "قشطوطة اوريو شيكولاتة"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-mix-lotus-chocolate-pistachio",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Mix (Lotus / chocolate / pistachio)",
+    "ar": "قشطوطة ميكس (لوتس شيكولا بستاشيو)"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-chocolate-pistachio",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Chocolate & pistachio",
+    "ar": "قشطوطة شيكولا بستاشيو"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-banana-white-chocolate",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Banana & white chocolate",
+    "ar": "قشطوطة موز شيكولاتة بيضاء"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-strawberry",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Strawberry",
+    "ar": "قشطوطة فراولة"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-mango",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Mango",
+    "ar": "قشطوطة مانجا"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "qashtouta--qashtouta-fruits",
+   "cat": "qashtouta",
+   "section": "sweets",
+   "source": {
+    "en": "Qashtouta – Fruits",
+    "ar": "قشطوطة فواكه"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "faz3at-el-haram--faz3at-el-haram",
+   "cat": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Faz3at El Haram",
+    "ar": "فزعة الهرم"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "faz3at-el-haram--riyadh-cake",
+   "cat": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Riyadh Cake",
+    "ar": "كيكة الرياض"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "faz3at-el-haram--dubai-cake",
+   "cat": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Dubai Cake",
+    "ar": "كيك دبي"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "faz3at-el-haram--fraulita",
+   "cat": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Fraulita",
+    "ar": "فراوليتا"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "faz3at-el-haram--crepe-cup",
+   "cat": "faz3at-el-haram",
+   "section": "sweets",
+   "source": {
+    "en": "Crepe Cup",
+    "ar": "كاب كريب"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet1_sweets"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-sucette",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Sucette"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-nutella",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Nutella"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-fruits",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Fruits"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "Un fruit au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--mixte-fruits",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Mixte Fruits"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-princesse",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Princesse"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Un chocolat au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-delicieuse",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Delicieuse"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "",
+   "note": "Fruits secs",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-reine",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Reine"
+   },
+   "prices": {
+    "single": 900
+   },
+   "desc": "",
+   "note": "Un fruit au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-sultana",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Sultana"
+   },
+   "prices": {
+    "single": 950
+   },
+   "desc": "",
+   "note": "Pistache",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gaufres-waffles--gaufres-mega",
+   "cat": "gaufres-waffles",
+   "section": "desserts",
+   "source": {
+    "fr": "Gaufres Mega"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-nutella",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Nutella"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-banane",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Banane"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-fruits-de-saison",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Fruits de saison"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "2 fruits",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-princesse",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Princesse"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Un chocolat au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-delicieuse",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Delicieuse"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Fruits secs",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-reine",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Reine"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Ferrero ou Raffaelo",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-sultana",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Sultana"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Pistache",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "crepes--crepe-mega",
+   "cat": "crepes",
+   "section": "desserts",
+   "source": {
+    "fr": "Crêpe Mega"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-nutella",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Nutella"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-fruits",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Fruits"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "Banane / Fraise / Ananas",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-mixte-fruits",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Mixte Fruits"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "2 fruits",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-bueno",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Bueno"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-oreo",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Oreo"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-ferrero",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Ferrero"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-constantinoise",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Constantinoise"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "Miel",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "pancakes--pancake-mega",
+   "cat": "pancakes",
+   "section": "desserts",
+   "source": {
+    "fr": "Pancake Mega"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-nutella",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Nutella"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "Un fruit au choix (as printed)",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-fruits",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Fruits"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-mixte-fruits",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Mixte Fruits"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-princesse",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Princesse"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "Un fruit au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-delicieuse",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Delicieuse"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "",
+   "note": "Fruits secs",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-reine",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Reine"
+   },
+   "prices": {
+    "single": 900
+   },
+   "desc": "",
+   "note": "Un fruit au choix",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-sultana",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Sultana"
+   },
+   "prices": {
+    "single": 900
+   },
+   "desc": "",
+   "note": "Pistache",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "bubble-waffle--bubble-waffle-mega",
+   "cat": "bubble-waffle",
+   "section": "desserts",
+   "source": {
+    "fr": "Bubble Waffle Mega"
+   },
+   "prices": {
+    "single": 1000
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-chocolat",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Chocolat"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-fraise",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Fraise"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-citron",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Citron"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-djawzia",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Djawzia"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-bueno",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Bueno"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-oreo",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Oreo"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-lotus",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Lotus"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-pistache",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Pistache"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-milka-caramel",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Milka Caramel"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-ferrero",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Ferrero"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-raffaello",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake Raffaello"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cheesecake--cheesecake-du-jour",
+   "cat": "cheesecake",
+   "section": "desserts",
+   "source": {
+    "fr": "Cheesecake du jour"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "tiramisu--tiramisu-simple",
+   "cat": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu Simple"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "tiramisu--tiramisu-nutella",
+   "cat": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu Nutella"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "tiramisu--tiramisu-oreo",
+   "cat": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu Oreo"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "tiramisu--tiramisu-pistache",
+   "cat": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu Pistache"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "tiramisu--tiramisu-mega",
+   "cat": "tiramisu",
+   "section": "desserts",
+   "source": {
+    "fr": "Tiramisu Mega"
+   },
+   "prices": {
+    "single": 900
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "salade-de-fruits--salade-de-fruits",
+   "cat": "salade-de-fruits",
+   "section": "desserts",
+   "source": {
+    "fr": "Salade de Fruits"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "salade-de-fruits--assiette-de-fruits-2-parts",
+   "cat": "salade-de-fruits",
+   "section": "desserts",
+   "source": {
+    "fr": "Assiette de Fruits (2 parts)"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "salade-de-fruits--assiette-de-fruits-4-parts",
+   "cat": "salade-de-fruits",
+   "section": "desserts",
+   "source": {
+    "fr": "Assiette de Fruits (4 parts)"
+   },
+   "prices": {
+    "single": 1600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "salade-de-fruits--assiette-de-fruits-secs",
+   "cat": "salade-de-fruits",
+   "section": "desserts",
+   "source": {
+    "fr": "Assiette de Fruits Secs"
+   },
+   "prices": {
+    "single": 1400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--pavie",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Pavie"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--tarte-au-citron",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Tarte au Citron"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--tarte-au-fraise",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Tarte au Fraise"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--tarte-au-nutella",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Tarte au Nutella"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--tarte-au-kiwi",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Tarte au Kiwi"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "gateaux-patisserie--gateau-roule",
+   "cat": "gateaux-patisserie",
+   "section": "desserts",
+   "source": {
+    "fr": "Gâteau Roulé"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "Citron, Fraise, Chocolat",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-classique",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Classique"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "Banane / Fraise / Vanille",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-nutella",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Nutella"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-choco-banane",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Choco-Banane"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-snickers",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Snickers"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-bueno",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Bueno"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-oreo",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Oreo"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-ferrero",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Ferrero"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "milkshake--milkshake-lotus",
+   "cat": "milkshake",
+   "section": "desserts",
+   "source": {
+    "fr": "Milkshake Lotus"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-chocolat-noir",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Chocolat Noir"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-caramel",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Caramel"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-oreo",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Oreo"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-nutella",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Nutella"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-citron",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Citron"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-fraise",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Fraise"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-djawzia",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Djawzia"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mousse--mousse-mega",
+   "cat": "mousse",
+   "section": "desserts",
+   "source": {
+    "fr": "Mousse Mega"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--mojito-virgin",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito Virgin"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--mojito-peche",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito Pêche"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--mojito-fraise",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito Fraise"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--green-apple-mojito",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Green Apple Mojito"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--bleu-mojito",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Bleu Mojito"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--mojito-pamplemousse",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito Pamplemousse"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--bleu-blended-mojito",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Bleu Blended Mojito"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "mojito--mojito-power",
+   "cat": "mojito",
+   "section": "drinks",
+   "source": {
+    "fr": "Mojito Power"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--espresso",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Espresso"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--lavazza",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Lavazza"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--nespresso",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Nespresso"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--cafe-creme",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Café Crème"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--cafe-aromatise",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Café aromatisé"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cafe--cafe-au-lait",
+   "cat": "cafe",
+   "section": "drinks",
+   "source": {
+    "fr": "Café au lait"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-energie",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Energie"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "Banane, amande",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-classique",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Classique"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "Banane, fraise",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-monta-poio",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Monta Poio"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "Pomme, kiwi, citron, menthe",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-santiago",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Santiago"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "Orange, pomme",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-magicien",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Magicien"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "Orange, fraise",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-tropical",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Tropical"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "",
+   "note": "Banane, kiwi, mangue",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-tango",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Tango"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "Fraise, mangue",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "cocktails--cocktail-mega",
+   "cat": "cocktails",
+   "section": "drinks",
+   "source": {
+    "fr": "Cocktail Mega"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "frappuccino--frappuccino-oreo",
+   "cat": "frappuccino",
+   "section": "drinks",
+   "source": {
+    "fr": "Frappuccino Oreo"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "frappuccino--frappuccino-caramel-banane",
+   "cat": "frappuccino",
+   "section": "drinks",
+   "source": {
+    "fr": "Frappuccino Caramel Banane"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "frappuccino--frappuccino-nutella",
+   "cat": "frappuccino",
+   "section": "drinks",
+   "source": {
+    "fr": "Frappuccino Nutella"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--orange",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Orange"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--citron",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Citron"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--citron-menthe",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Citron Menthe"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--banane",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Banane"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--fraise",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Fraise"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--pomme",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Pomme"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "jus-solo--peche",
+   "cat": "jus-solo",
+   "section": "drinks",
+   "source": {
+    "fr": "Pêche"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "brownies--brownies-chocolat",
+   "cat": "brownies",
+   "section": "desserts",
+   "source": {
+    "fr": "Brownies Chocolat"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "brownies--brownie-fruits-secs",
+   "cat": "brownies",
+   "section": "desserts",
+   "source": {
+    "fr": "Brownie Fruits Secs"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--cappuccino",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Cappuccino"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--caramel-macchiato",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Caramel Macchiato"
+   },
+   "prices": {
+    "single": 350
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--chocolat-chaud",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Chocolat Chaud"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--chocolat-chaud-nutella",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Chocolat chaud Nutella"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--cappuccino-speculoos",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Cappuccino Speculoos"
+   },
+   "prices": {
+    "single": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boisson-chaude--cappuccino-mega",
+   "cat": "boisson-chaude",
+   "section": "drinks",
+   "source": {
+    "fr": "Cappuccino Mega"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-maison",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé maison"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-infusion",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé Infusion"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-capsule",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé capsule"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-mega",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé Mega"
+   },
+   "prices": {
+    "single": 300
+   },
+   "desc": "",
+   "note": "",
+   "badges": [
+    "popular"
+   ],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-glace",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé glacé"
+   },
+   "prices": {
+    "single": 400
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "the--the-berrad",
+   "cat": "the",
+   "section": "drinks",
+   "source": {
+    "fr": "Thé berrad"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--jus-citron-20cl",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Jus citron 20CL"
+   },
+   "prices": {
+    "single": 50
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--eau-minerale-25cl",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Eau minérale 25CL"
+   },
+   "prices": {
+    "single": 50
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--eau-minerale-1l",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Eau minérale 1L"
+   },
+   "prices": {
+    "single": 100
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--jus-33cl",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Jus 33CL"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--boisson-gazeuse-33cl",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Boisson Gazeuse 33CL"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--schweppes",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Schweppes"
+   },
+   "prices": {
+    "single": 250
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--boisson-gazeuse-50cl",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Boisson Gazeuse 50CL"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--boisson-gazeuse-canette",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Boisson Gazeuse Canette"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--jus-canette",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Jus canette"
+   },
+   "prices": {
+    "single": 150
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--jus-1l",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Jus 1L"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--boisson-gazeuse-1l",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Boisson Gazeuse 1L"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "boissons--sorbet",
+   "cat": "boissons",
+   "section": "drinks",
+   "source": {
+    "fr": "Sorbet"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet2_desserts"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-poulet",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Poulet"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1800,
+    "XXL": 2200,
+    "XXXL": 2900
+   },
+   "desc": "Crème fraîche, fromage, poulet, poivrons, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-quatre-fromages",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Quatre Fromages"
+   },
+   "prices": {
+    "L": 950,
+    "XL": 1750,
+    "XXL": 2400,
+    "XXXL": 3200
+   },
+   "desc": "Crème fraîche, fromage, camembert, fromage bleu, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-viande-hachee",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Viande Hachée"
+   },
+   "prices": {
+    "L": 800,
+    "XL": 1600,
+    "XXL": 2300,
+    "XXXL": 3000
+   },
+   "desc": "Crème fraîche, fromage, viande hachée, poivrons, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-merguez",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Merguez"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1400,
+    "XXL": 2100,
+    "XXXL": 2800
+   },
+   "desc": "Crème fraîche, fromage, merguez, poivrons, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-maison",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Maison"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1600,
+    "XXL": 2300,
+    "XXXL": 2900
+   },
+   "desc": "Crème fraîche, fromage, poulet, oignon, piment fort, sauce gruyère",
+   "note": "",
+   "badges": [
+    "spicy"
+   ],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-champignons",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Champignons"
+   },
+   "prices": {
+    "L": 850,
+    "XL": 1600,
+    "XXL": 2500,
+    "XXXL": 2900
+   },
+   "desc": "Crème fraîche, fromage, champignons, oignon, piment fort, sauce gruyère",
+   "note": "",
+   "badges": [
+    "spicy"
+   ],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-fumee",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Fumée"
+   },
+   "prices": {
+    "L": 950,
+    "XL": 1800,
+    "XXL": 2500,
+    "XXXL": 3400
+   },
+   "desc": "Crème fraîche, fromage, dinde fumée, poivrons, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-salami-fume",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Salami Fumé"
+   },
+   "prices": {
+    "L": 800,
+    "XL": 1500,
+    "XXL": 2200,
+    "XXXL": 2800
+   },
+   "desc": "Crème fraîche, fromage, salami fumé, poivrons, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-crevettes",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Crevettes"
+   },
+   "prices": {
+    "L": 1100,
+    "XL": 1800,
+    "XXL": 2700,
+    "XXXL": 3700
+   },
+   "desc": "Crème fraîche, fromage, crevettes, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-fruits-de-mer",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Fruits de Mer"
+   },
+   "prices": {
+    "L": 1100,
+    "XL": 1800,
+    "XXL": 2700,
+    "XXXL": 3700
+   },
+   "desc": "Crème fraîche, fromage, fruits de mer, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-creme-fraiche--la-boisee-saumon",
+   "cat": "base-creme-fraiche",
+   "section": "pizza",
+   "source": {
+    "fr": "La Boisée Saumon"
+   },
+   "prices": {
+    "L": 1200,
+    "XL": 1900,
+    "XXL": 2800,
+    "XXXL": 3800
+   },
+   "desc": "Crème fraîche, fromage, saumon, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--margarita",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Margarita"
+   },
+   "prices": {
+    "L": 400,
+    "XL": 800,
+    "XXL": 1500,
+    "XXXL": 1900
+   },
+   "desc": "Sauce pizza, fromage, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--vegetarienne",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Végétarienne"
+   },
+   "prices": {
+    "L": 650,
+    "XL": 1200,
+    "XXL": 1900,
+    "XXXL": 2500
+   },
+   "desc": "Sauce pizza, fromage, poivrons, champignons, tomate, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--fruits-de-mer",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Fruits de Mer"
+   },
+   "prices": {
+    "L": 1000,
+    "XL": 1600,
+    "XXL": 2500,
+    "XXXL": 3200
+   },
+   "desc": "Sauce pizza, fromage, fruits de mer, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--thon",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Thon"
+   },
+   "prices": {
+    "L": 800,
+    "XL": 1500,
+    "XXL": 2200,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, thon, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--salami-fumee",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Salami Fumée"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1400,
+    "XXL": 2000,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, salami fumé, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--orientale",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Orientale"
+   },
+   "prices": {
+    "L": 700,
+    "XL": 1300,
+    "XXL": 2000,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, merguez, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--dinde-fumee",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Dinde Fumée"
+   },
+   "prices": {
+    "L": 900,
+    "XL": 1500,
+    "XXL": 2300,
+    "XXXL": 3000
+   },
+   "desc": "Sauce pizza, fromage, dinde fumée, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--crevette",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Crevette"
+   },
+   "prices": {
+    "L": 1000,
+    "XL": 1600,
+    "XXL": 2500,
+    "XXXL": 3200
+   },
+   "desc": "Sauce pizza, fromage, crevette, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--poulet",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Poulet"
+   },
+   "prices": {
+    "L": 700,
+    "XL": 1400,
+    "XXL": 2000,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, poulet, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--campione",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Campione"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1500,
+    "XXL": 2200,
+    "XXXL": 2900
+   },
+   "desc": "Sauce pizza, fromage, viande hachée, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--champignons",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Champignons"
+   },
+   "prices": {
+    "L": 700,
+    "XL": 1400,
+    "XXL": 2000,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, champignons, oignon, piment fort",
+   "note": "",
+   "badges": [
+    "spicy"
+   ],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--poulet-maison",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Poulet Maison"
+   },
+   "prices": {
+    "L": 750,
+    "XL": 1400,
+    "XXL": 2000,
+    "XXXL": 2700
+   },
+   "desc": "Sauce pizza, fromage, poulet, piment fort, oignon, olives",
+   "note": "",
+   "badges": [
+    "spicy"
+   ],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--trois-03-fromages",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Trois (03) Fromages"
+   },
+   "prices": {
+    "L": 850,
+    "XL": 1500,
+    "XXL": 2300,
+    "XXXL": 3100
+   },
+   "desc": "Sauce pizza, fromage, fromage bleu, camembert, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--aux-anchois",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Aux Anchois"
+   },
+   "prices": {
+    "L": 700,
+    "XL": 1300,
+    "XXL": 1900,
+    "XXXL": 3100
+   },
+   "desc": "Sauce pizza, fromage, anchois, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "base-sauce-pizza--saumon",
+   "cat": "base-sauce-pizza",
+   "section": "pizza",
+   "source": {
+    "fr": "Saumon"
+   },
+   "prices": {
+    "L": 1000,
+    "XL": 1800,
+    "XXL": 2700,
+    "XXXL": 3500
+   },
+   "desc": "Sauce pizza, fromage, saumon, olives",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "pizza-speciale--pizza-4-saisons-1-4-each",
+   "cat": "pizza-speciale",
+   "section": "pizza",
+   "source": {
+    "fr": "Pizza 4 Saisons (1/4 each)"
+   },
+   "prices": {
+    "XL": 1600,
+    "XXL": 2300,
+    "XXXL": 2900
+   },
+   "desc": "Thon, végétarienne, boisée poulet, viande hachée",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "pizza-speciale--pizza-royale-1-4-each",
+   "cat": "pizza-speciale",
+   "section": "pizza",
+   "source": {
+    "fr": "Pizza Royale (1/4 each)"
+   },
+   "prices": {
+    "XL": 1900,
+    "XXL": 2700,
+    "XXXL": 3700
+   },
+   "desc": "Crevettes, boisée fumée, saumon, 03 fromages",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "pizza-speciale--pizza-8-saveurs-1-8-each",
+   "cat": "pizza-speciale",
+   "section": "pizza",
+   "source": {
+    "fr": "Pizza 8 Saveurs (1/8 each)"
+   },
+   "prices": {
+    "XXL": 3000,
+    "XXXL": 4000
+   },
+   "desc": "Au choix",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--poulet",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Poulet"
+   },
+   "prices": {
+    "L": 100,
+    "XL": 200,
+    "XXL": 300,
+    "XXXL": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--fruits-de-mer",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Fruits de Mer"
+   },
+   "prices": {
+    "L": 200,
+    "XL": 300,
+    "XXL": 400,
+    "XXXL": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--champignon",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Champignon"
+   },
+   "prices": {
+    "L": 150,
+    "XL": 250,
+    "XXL": 350,
+    "XXXL": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--merguez",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Merguez"
+   },
+   "prices": {
+    "L": 150,
+    "XL": 250,
+    "XXL": 350,
+    "XXXL": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--crevette",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Crevette"
+   },
+   "prices": {
+    "L": 200,
+    "XL": 300,
+    "XXL": 400,
+    "XXXL": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--sauce-gruyere",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Sauce Gruyère"
+   },
+   "prices": {
+    "L": 100,
+    "XL": 150,
+    "XXL": 250,
+    "XXXL": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--viande-hachee",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Viande Hachée"
+   },
+   "prices": {
+    "L": 150,
+    "XL": 250,
+    "XXL": 350,
+    "XXXL": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--saumon",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Saumon"
+   },
+   "prices": {
+    "L": 200,
+    "XL": 400,
+    "XXL": 500,
+    "XXXL": 700
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--camembert",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Camembert"
+   },
+   "prices": {
+    "L": 200,
+    "XL": 300,
+    "XXL": 400,
+    "XXXL": 600
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--thon",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Thon"
+   },
+   "prices": {
+    "L": 100,
+    "XL": 200,
+    "XXL": 300,
+    "XXXL": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--dinde-fumee",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Dinde Fumée"
+   },
+   "prices": {
+    "L": 150,
+    "XL": 250,
+    "XXL": 350,
+    "XXXL": 500
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "menu-supplements-extra-topping--fromage",
+   "cat": "menu-supplements-extra-topping",
+   "section": "pizza",
+   "source": {
+    "fr": "Fromage"
+   },
+   "prices": {
+    "L": 100,
+    "XL": 200,
+    "XXL": 300,
+    "XXXL": 450
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet3_pizza"
+  },
+  {
+   "id": "souffle--souffle-special-poulet",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé Spécial Poulet"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "Crème fraîche, fromage, fromage berbère, poulet, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-special-viande-hachee",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé Spécial Viande Hachée"
+   },
+   "prices": {
+    "single": 750
+   },
+   "desc": "Crème fraîche, fromage, fromage berbère, viande hachée, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-merguez",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé Merguez"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "Crème fraîche, fromage, fromage berbère, merguez",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-thon",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé Thon"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "Sauce tomate, fromage, fromage berbère, thon",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-special-foie",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé Spécial Foie"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "Crème fraîche, fromage, fromage berbère, foie, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-03-fromages-panachee",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé 03 Fromages Panachée"
+   },
+   "prices": {
+    "single": 800
+   },
+   "desc": "Crème fraîche, fromage, fromage berbère, poulet, viande hachée, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-04-fromages-merguez",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé 04 Fromages Merguez"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "Crème fraîche, merguez, fromage râpé, fromage berbère, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-04-fromages-poulet",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé 04 Fromages Poulet"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "Crème fraîche, poulet, fromage râpé, fromage berbère, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-04-fromages-foie",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé 04 Fromages Foie"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "Crème fraîche, foie, fromage râpé, fromage berbère, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "souffle--souffle-04-fromages-viande-hachee",
+   "cat": "souffle",
+   "section": "fast",
+   "source": {
+    "fr": "Soufflé 04 Fromages Viande Hachée"
+   },
+   "prices": {
+    "single": 850
+   },
+   "desc": "Crème fraîche, viande hachée, fromage râpé, fromage berbère, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-poulet",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Poulet"
+   },
+   "prices": {
+    "single": 500
+   },
+   "desc": "Poulet haché, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-viande-hachee",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Viande Hachée"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "Viande hachée, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-panache",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Panaché"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "Poulet, viande hachée, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-merguez",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Merguez"
+   },
+   "prices": {
+    "single": 550
+   },
+   "desc": "Merguez, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-foie",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Foie"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "Foie, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-dinde-fumee",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Dinde Fumée"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "Dinde fumée, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-03-fromages-poulet",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos 03 Fromages Poulet"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "Poulet, frites, fromage râpé, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-03-fromages-viande-hachee",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos 03 Fromages Viande Hachée"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "Viande hachée, frites, fromage râpé, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-03-fromages-panache",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos 03 Fromages Panaché"
+   },
+   "prices": {
+    "single": 650
+   },
+   "desc": "Poulet, viande, frites, fromage râpé, camembert, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-royale",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Royale"
+   },
+   "prices": {
+    "single": 700
+   },
+   "desc": "Crevette, fruits de mer, frites, fromage râpé, sauce gruyère",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "tacos--tacos-special",
+   "cat": "tacos",
+   "section": "fast",
+   "source": {
+    "fr": "Tacos Spécial"
+   },
+   "prices": {
+    "single": 600
+   },
+   "desc": "Choose meat (poulet / viande / panaché) + frites, oeuf, double fromage, fromage râpé, sauce gruyère, légumes",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  },
+  {
+   "id": "extras--barquette-de-frites",
+   "cat": "extras",
+   "section": "fast",
+   "source": {
+    "fr": "Barquette de Frites"
+   },
+   "prices": {
+    "single": 200
+   },
+   "desc": "",
+   "note": "",
+   "badges": [],
+   "sheet": "sheet4_souffle"
+  }
+ ],
+ "ui_spec": {
+  "brandName": "Mega Pizza Tamanghasset",
+  "splashWelcome": "Welcome to Mega Pizza Tamanghasset",
+  "splashSub": "Hot pizzas, sweet treats & fresh drinks in the heart of Tamanrasset",
+  "splashEnter": "Enter the Menu",
+  "splashLangLabel": "Choose your language",
+  "heroBadge": "Open today · Tamanrasset",
+  "heroTitle": "The full menu of <em>Mega Pizza</em>",
+  "heroSub": "Pizzas in 4 sizes, soufflé, tacos, waffles, cakes and fresh drinks — all prices in Algerian dinar.",
+  "ctaMenu": "Browse the menu",
+  "ctaWhats": "Order on WhatsApp",
+  "whatsappHello": "Hello Mega Pizza Tamanghasset! I'd like to order:",
+  "footBlurb": "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
+  "footPrice": "All prices in Algerian dinar (DA).",
+  "navMenu": "Menu",
+  "navSearchLabel": "Search",
+  "navSearch": "Search the menu…",
+  "itemsCount": "{n} items",
+  "navCart": "Cart",
+  "navReviews": "Reviews",
+  "navContact": "Contact",
+  "navHours": "Hours",
+  "secPizza": "Pizzas",
+  "secFast": "Soufflé & Tacos",
+  "secSweets": "Sweets",
+  "secDesserts": "Desserts",
+  "secDrinks": "Drinks",
+  "searchPlaceholder": "Search pizzas, desserts, drinks…",
+  "noResults": "No dishes match your search.",
+  "priceSuffix": "DA",
+  "badgeSpicy": "Spicy",
+  "badgePopular": "Popular",
+  "soldOut": "Sold out",
+  "addToCart": "Add",
+  "chooseSize": "Choose a size",
+  "added": "Added ✓",
+  "cartTitle": "Your order",
+  "cartEmpty": "Your cart is empty.",
+  "cartEmptyHint": "Add dishes from the menu to order on WhatsApp.",
+  "cartTotal": "Total",
+  "cartCheckout": "Order on WhatsApp",
+  "cartClear": "Clear cart",
+  "cartRemove": "Remove",
+  "orderName": "Name",
+  "orderNamePh": "Your name",
+  "orderPhone": "Phone",
+  "orderPhonePh": "Your phone number",
+  "orderNotes": "Notes",
+  "orderNotesPh": "Allergies, delivery address…",
+  "orderSend": "Send order",
+  "orderHeader": "New order — Mega Pizza Tamanghasset",
+  "orderTotalLabel": "Total",
+  "orderInvalid": "Please fill in your name and phone number.",
+  "orderEmpty": "Your cart is empty.",
+  "orderSuccess": "Order opened in WhatsApp — press send to confirm.",
+  "revEyebrow": "Your experiences",
+  "revTitle": "Reviews",
+  "revEmpty": "No reviews yet",
+  "revEmptyDesc": "Verified reviews on taste, service, hygiene and family welcome appear here.",
+  "revFormTitle": "Add a community review",
+  "revFormIntro": "Share a real visit experience. Reviews may be moderated before publication.",
+  "revYourReview": "Your review",
+  "revReviewPh": "What did you try, how was the service, and would you recommend it?",
+  "revName": "Name",
+  "revNamePh": "Your name",
+  "revEmail": "Email",
+  "revEmailPh": "your@email.com",
+  "revNotPublic": "Not shown publicly.",
+  "revRating": "Overall rating",
+  "revRatings": [
+   "5 – Excellent",
+   "4 – Very good",
+   "3 – Good",
+   "2 – Fair",
+   "1 – Poor"
+  ],
+  "revPublish": "Publish review",
+  "revSent": "Opening your email app…",
+  "mapEyebrow": "Location",
+  "mapTitle": "Find us here",
+  "mapGetDirections": "Get directions",
+  "resEyebrow": "Reservation",
+  "resTitle": "Book a table",
+  "resCardTitle": "Contact the restaurant to reserve",
+  "resCardText": "Call us to check availability and confirm your reservation.",
+  "resCallBtn": "Call to check availability",
+  "hoursEyebrow": "Opening hours",
+  "hoursTitle": "Hours",
+  "hoursToday": "Today",
+  "hoursDays": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday",
+   "Sunday"
+  ],
+  "contactEyebrow": "Contact",
+  "contactTitle": "Contact & social",
+  "contactPhones": "Phone",
+  "contactEmail": "Email",
+  "contactAddress": "Address",
+  "contactAddressValue": "Sersouf, Tamanrasset, Algeria",
+  "tagline": "Pizza · Desserts · Drinks",
+  "footRights": "All rights reserved.",
+  "backTop": "Back to top",
+  "langLabel": "Language",
+  "close": "Close"
+ },
+ "restaurant": {
+  "name": "Mega Pizza Tamanghasset",
+  "whatsapp": "213657580460",
+  "phones": [
+   "+213657580460",
+   "+213657588960",
+   "+213657587760"
+  ],
+  "email": "megapizza.tamanghasset@gmail.com",
+  "facebook": "https://web.facebook.com/p/Mega-Pizza-Tamanghasset-61583924002552/?_rdc=1&_rdr",
+  "instagram": "https://www.instagram.com/megatamanghasset/",
+  "hours": [
+   {
+    "d": 0,
+    "open": "07:30",
+    "close": "23:30"
+   },
+   {
+    "d": 1,
+    "open": "07:30",
+    "close": "23:30"
+   },
+   {
+    "d": 2,
+    "open": "07:30",
+    "close": "23:30"
+   },
+   {
+    "d": 3,
+    "open": "07:30",
+    "close": "23:30"
+   },
+   {
+    "d": 4,
+    "open": "16:00",
+    "close": "23:30"
+   },
+   {
+    "d": 5,
+    "open": "07:30",
+    "close": "23:30"
+   },
+   {
+    "d": 6,
+    "open": "07:30",
+    "close": "23:30"
+   }
+  ],
+  "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=5.5176%2C22.7865%2C5.5336%2C22.7985&layer=mapnik&marker=22.792492%2C5.525557",
+  "mapLink": "https://www.google.com/maps/dir/?api=1&destination=22.792492%2C5.525557"
+ }
+}
