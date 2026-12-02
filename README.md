@@ -61,6 +61,14 @@ python3 check_code.py .
 Tag balance, broken local links, missing ids, JS syntax, CSS variables,
 duplicate data ids — must exit 0.
 
+## Past bugfixes
+
+- [`BUGFIX-rtl-overflow.md`](BUGFIX-rtl-overflow.md) — switching to/from Arabic
+  shifted the page sideways. Cause: `.skip-link { left: -9999px }` counted as
+  scrollable overflow in RTL, widening the document to ~10,000px. Fixed with the
+  clip technique. **Don't reintroduce large negative offsets to hide elements** —
+  they break in RTL.
+
 ## Deploy
 
 Upload the folder as-is to any static host (Netlify, GitHub Pages, cPanel…).
