@@ -52,6 +52,34 @@ tools/build.py              ← validates + emits js/data.<lang>.js
 - Hours: Mon–Thu, Sat, Sun 07:30–23:30 · **Fri 16:00–23:30**
 - Facebook / Instagram links as provided.
 
+## Reviews
+
+Two separate parts — the form never navigates the page (it used to hand off to
+`mailto:` directly, which opened a new tab):
+
+1. **The form** (`#reviewForm`) collects the review and shows an inline
+   confirmation panel with a *"Send my review by email"* link. The visitor
+   clicks it deliberately; their mail app opens with the message pre-filled to
+   `megapizza.tamanghasset@gmail.com`. Nothing is posted automatically.
+
+2. **Published reviews** live in [`js/reviews.js`](js/reviews.js) and render as
+   comment cards above the form. This is a static site, so nothing arrives by
+   itself: when a review comes in by email, approve it and paste it into the
+   list, then push.
+
+```js
+window.MENU_REVIEWS = [
+  { name: "Amine", rating: 5, date: "2026-11-28",
+    text: "Best pizza in Tamanrasset, fast delivery!" },
+];
+```
+
+`rating` is 1–5 (drives the stars), `date` is `YYYY-MM-DD` (shown localised,
+optional). Keep the newest first. Set the list back to `[]` to hide them all.
+
+New review wording goes in `tools/pack_<lang>.json` under `rev*` keys
+(`revThanks`, `revSend`, `revAgain`…) → run `python tools/build.py`.
+
 ## Checks
 
 ```sh

@@ -180,7 +180,8 @@
       <h2 class="title" data-ui="revTitle">Reviews</h2>
       <div class="two-col">
         <div>
-          <div class="review-empty">
+          <div class="review-list" id="reviewList"></div>
+          <div class="review-empty" id="reviewEmpty">
             <b data-ui="revEmpty">No reviews yet</b>
             <p data-ui="revEmptyDesc">Verified reviews on taste, service, hygiene and family welcome appear here.</p>
           </div>
@@ -189,6 +190,8 @@
             <p class="card__desc" data-ui="revFormIntro">Share a real visit experience. Reviews may be moderated before publication.</p>
           </div>
         </div>
+
+        <div class="review-side">
         <form class="panel form-grid" id="reviewForm" novalidate>
           <div class="field">
             <label for="revText" data-ui="revYourReview">Your review</label>
@@ -212,6 +215,17 @@
           <button type="submit" class="btn btn--red btn--block" data-ui="revPublish">Publish review</button>
           <p class="form-status" id="revStatus" role="status"></p>
         </form>
+
+        <div class="panel review-done" id="reviewDone" hidden tabindex="-1">
+          <span class="review-done__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <h3 data-ui="revThanks">Thank you!</h3>
+          <p class="card__desc" data-ui="revThanksDesc">Your review is ready. Send it to the restaurant and it will appear on this page once approved.</p>
+          <a class="btn btn--red btn--block" id="reviewSend" href="#" data-ui="revSend">Send my review by email</a>
+          <button type="button" class="btn btn--outline btn--block" id="reviewAgain" data-ui="revAgain">Write another review</button>
+        </div>
+        </div>
       </div>
     </div>
   </section>
@@ -309,6 +323,7 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
 </button>
 
+<script src="js/reviews.js"></script>
 <script src="js/data.en.js"></script>
 <script src="js/data.fr.js"></script>
 <script src="js/data.es.js"></script>
