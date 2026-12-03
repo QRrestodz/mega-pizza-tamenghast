@@ -39,20 +39,20 @@ Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = 
 
 - Mobile-first, breakpoints 480 / 768 / 1024.
 - Menu = single scroll page: sticky header → sticky category rail (scroll-spy) →
-  sections → reviews → map/reservation → contact & hours → social → footer.
+  sections → map/reservation → contact & hours → social → footer.
 - Splash = fixed full-screen overlay on first visit (welcome text + language
   buttons + "Enter menu" button), dismissed into the page, choice persisted.
 
 ## Components
 
 1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills (EN/FR/ES/AR), big yellow "Enter the Menu" button.
-2. **Header** — logo + name, search toggle, language switcher, cart button with count.
+2. **Header** — logo + name (logo only below 500 px), **Location** and **Contact** nav tags, search toggle, language switcher, cart button with count.
 3. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*.
 4. **Item card** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.
 5. **Size selector** — L / XL / XXL / XXXL pills for pizzas & extra toppings (unavailable sizes disabled).
 6. **Cart bar** — floating bottom bar (count + total, yellow), opens cart drawer.
 7. **Cart drawer** — qty ±, remove, special instructions, name/phone, WhatsApp checkout.
-8. **Reviews** — empty-state + rating form → `mailto:` with prefilled subject.
+8. **Quick-jump bar** — fixed bottom strip (≤1023 px only): Menu · Location · Contact · Top; sits above the cart bar.
 9. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
 10. **Hours table** — Mon–Sun, today highlighted with yellow marker.
 11. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).

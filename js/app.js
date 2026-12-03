@@ -59,7 +59,6 @@
     renderSections();
     renderHours();
     renderContact();
-    renderReviews();
     renderCart();
     updateSplash();
     buildLangMenu();
@@ -524,113 +523,6 @@
     fct.appendChild(li2);
   }
 
-  /* ---------------------------------------------------------- reviews */
-  function starRow(rating) {
-    var n = Math.max(0, Math.min(5, Number(rating) || 0));
-    var out = "";
-    for (var i = 1; i <= 5; i++) {
-      out += '<span class="star' + (i <= n ? " is-on" : "") + '" aria-hidden="true">★</span>';
-    }
-    return '<span class="stars" role="img" aria-label="' + n + '/5">' + out + "</span>";
-  }
-
-  function fmtDate(iso) {
-    if (!iso) return "";
-    var d = new Date(iso);
-    if (isNaN(d)) return "";
-    try {
-      return d.toLocaleDateString(document.documentElement.lang, {
-        year: "numeric", month: "long", day: "numeric"
-      });
-    } catch (e) {
-      return iso;
-    }
-  }
-
-  /* published reviews live in js/reviews.js as window.MENU_REVIEWS */
-  function renderPublished() {
-    var root = $("#reviewList");
-    if (!root) return;
-    var list = (window.MENU_REVIEWS || []).filter(function (r) {
-      return r && r.text && r.name;
-    });
-    root.innerHTML = "";
-    $("#reviewEmpty").hidden = list.length > 0;
-
-    list.forEach(function (r) {
-      var art = document.createElement("article");
-      art.className = "review-card";
-
-      var head = document.createElement("div");
-      head.className = "review-card__head";
-      head.innerHTML =
-        '<span class="review-card__avatar" aria-hidden="true">' +
-          escapeHtml(String(r.name).trim().charAt(0).toUpperCase()) + "</span>" +
-        '<span class="review-card__who"><b>' + escapeHtml(r.name) + "</b>" +
-        (r.date ? '<span class="review-card__date">' + escapeHtml(fmtDate(r.date)) + "</span>" : "") +
-        "</span>" +
-        starRow(r.rating);
-      art.appendChild(head);
-
-      var p = document.createElement("p");
-      p.className = "review-card__text";
-      p.textContent = r.text;
-      art.appendChild(p);
-
-      root.appendChild(art);
-    });
-  }
-
-  function renderReviews() {
-    var sel = $("#revRating");
-    sel.innerHTML = "";
-    ui("revRatings").forEach(function (r, i) {
-      var o = document.createElement("option");
-      o.value = String(5 - i);
-      o.textContent = r;
-      sel.appendChild(o);
-    });
-    renderPublished();
-  }
-
-  function initReviewForm() {
-    var form = $("#reviewForm");
-    var done = $("#reviewDone");
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var text = $("#revText").value.trim();
-      var name = $("#revName").value.trim();
-      var status = $("#revStatus");
-      if (!text || !name) {
-        status.textContent = ui("orderInvalid");
-        return;
-      }
-      status.textContent = "";
-
-      var body = text + "\n\n" + ui("revName") + ": " + name +
-                 "\n" + ui("revEmail") + ": " + ($("#revEmail").value.trim() || "-") +
-                 "\n" + ui("revRating") + ": " + $("#revRating").value + "/5";
-      var href = "mailto:" + pack.restaurant.email +
-        "?subject=" + encodeURIComponent(ui("revTitle") + " — " + name) +
-        "&body=" + encodeURIComponent(body);
-
-      /* Hand the message to the mail app via a link the user chooses to
-         click — never navigate the page, which is what opened a new tab. */
-      $("#reviewSend").href = href;
-      form.hidden = true;
-      done.hidden = false;
-      done.focus();
-    });
-
-    $("#reviewAgain").addEventListener("click", function () {
-      form.reset();
-      done.hidden = true;
-      form.hidden = false;
-      $("#revText").focus();
-    });
-  }
-
   /* ---------------------------------------------------------- cart */
   function loadCart() {
     try {
@@ -843,7 +735,7 @@
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
       }
-      // let the browser handle #menu / #location / #reviews / #contact —
+      // let the browser handle #menu / #location / #contact —
       // CSS scroll-margin-top clears the sticky header + category rail
       var t = document.querySelector(a.getAttribute("href"));
       if (t) {
@@ -928,7 +820,6 @@
     }
     initChrome();
     initJumpBar();
-    initReviewForm();
     setLang(detectLang());
     initSplash();
     initSpy();

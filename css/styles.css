@@ -196,7 +196,11 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .brand img { width: 42px; height: 42px; object-fit: contain; border-radius: 50%; background: var(--white); }
 .brand__text { display: flex; flex-direction: column; line-height: 1.05; min-width: 0; }
 .brand__name { font-family: var(--font-head); font-weight: 700; font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.brand__tag { font-size: 11.5px; color: var(--yellow); letter-spacing: .6px; text-transform: uppercase; }
+.brand__tag { font-size: 11.5px; color: var(--yellow); letter-spacing: .6px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Below 500px the row cannot hold the wordmark *and* five 44px icon
+   buttons (the tagline used to wrap and stretch the header to ~274px),
+   so the logo carries the brand on very narrow phones. */
+@media (max-width: 499px) { .brand__text { display: none; } }
 
 .header-tools { display: flex; align-items: center; gap: var(--sp2); margin-inline-start: auto; }
 
@@ -213,6 +217,11 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .icon-btn svg { width: 19px; height: 19px; flex: none; }
 .icon-btn .label { display: none; }
 @media (min-width: 768px) { .icon-btn .label { display: inline; } }
+
+/* header nav tags — links, not buttons (Location / Contact) */
+a.icon-btn { text-decoration: none; }
+a.icon-btn:hover { background: rgba(255, 255, 255, .1); border-color: var(--yellow); color: var(--yellow); }
+a.icon-btn:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
 
 .cart-count {
   display: inline-grid; place-items: center;
@@ -551,64 +560,6 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .contact-card .val { font-weight: 600; font-size: 15.5px; overflow-wrap: anywhere; }
 
 .social-row { display: flex; flex-wrap: wrap; gap: var(--sp3); margin-top: var(--sp4); }
-
-/* reviews */
-.review-empty {
-  background: var(--white); border: 1.5px dashed var(--line-strong);
-  border-radius: var(--r); padding: var(--sp5); margin-bottom: var(--sp5);
-}
-.review-empty b { display: block; font-size: 17px; margin-bottom: 6px; }
-.review-empty p { margin: 0; color: var(--muted); font-size: 14.5px; }
-.review-empty[hidden] { display: none; }
-
-/* published review cards */
-.review-list { display: grid; gap: var(--sp3); margin-bottom: var(--sp5); }
-.review-list:empty { display: none; }
-
-.review-card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-inline-start: 4px solid var(--yellow);
-  border-radius: var(--r);
-  padding: var(--sp4);
-  box-shadow: var(--sh-1);
-}
-.review-card__head {
-  display: flex; align-items: center; gap: 10px;
-  margin-bottom: var(--sp2);
-}
-.review-card__avatar {
-  display: grid; place-items: center; flex: none;
-  width: 38px; height: 38px; border-radius: 50%;
-  background: var(--red); color: var(--white);
-  font-family: var(--font-head); font-weight: 700; font-size: 17px;
-}
-.review-card__who { display: flex; flex-direction: column; min-width: 0; flex: 1; line-height: 1.25; }
-.review-card__who b { font-size: 15.5px; font-weight: 700; }
-.review-card__date { font-size: 12.5px; color: var(--g500); }
-
-.stars { display: inline-flex; gap: 2px; flex: none; font-size: 16px; line-height: 1; }
-.star { color: var(--g300); }
-.star.is-on { color: var(--yellow); }
-
-.review-card__text {
-  margin: 0; font-size: 15px; color: var(--g700);
-  white-space: pre-wrap; overflow-wrap: anywhere;
-}
-
-/* success panel shown after submitting a review */
-.review-done { text-align: center; }
-.review-done:focus { outline: none; }
-.review-done__check {
-  display: grid; place-items: center;
-  width: 58px; height: 58px; margin: 0 auto var(--sp3);
-  border-radius: 50%; background: var(--yellow); color: var(--black);
-}
-.review-done__check svg { width: 30px; height: 30px; }
-.review-done h3 { font-size: 22px; font-weight: 700; margin-bottom: var(--sp2); }
-.review-done p { margin: 0 0 var(--sp4); }
-.review-done .btn + .btn { margin-top: var(--sp3); }
-.review-done[hidden] { display: none; }
 
 .form-grid { display: grid; gap: var(--sp4); }
 @media (min-width: 700px) { .form-grid .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp4); } }

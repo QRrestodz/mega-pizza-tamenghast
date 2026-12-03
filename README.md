@@ -53,33 +53,21 @@ tools/build.py              ← validates + emits js/data.<lang>.js
 - Hours: Mon–Thu, Sat, Sun 07:30–23:30 · **Fri 16:00–23:30**
 - Facebook / Instagram links as provided.
 
-## Reviews
+## Header nav
 
-Two separate parts — the form never navigates the page (it used to hand off to
-`mailto:` directly, which opened a new tab):
+Two link tags sit at the start of `.header-tools`, before Search:
 
-1. **The form** (`#reviewForm`) collects the review and shows an inline
-   confirmation panel with a *"Send my review by email"* link. The visitor
-   clicks it deliberately; their mail app opens with the message pre-filled to
-   `megapizza.tamanghasset@gmail.com`. Nothing is posted automatically.
+| Tag | href | label key |
+|---|---|---|
+| 📍 Location | `#location` | `mapEyebrow` |
+| ✉ Contact | `#contact` | `navContact` |
 
-2. **Published reviews** live in [`js/reviews.js`](js/reviews.js) and render as
-   comment cards above the form. This is a static site, so nothing arrives by
-   itself: when a review comes in by email, approve it and paste it into the
-   list, then push.
-
-```js
-window.MENU_REVIEWS = [
-  { name: "Amine", rating: 5, date: "2026-11-28",
-    text: "Best pizza in Tamanrasset, fast delivery!" },
-];
-```
-
-`rating` is 1–5 (drives the stars), `date` is `YYYY-MM-DD` (shown localised,
-optional). Keep the newest first. Set the list back to `[]` to hide them all.
-
-New review wording goes in `tools/pack_<lang>.json` under `rev*` keys
-(`revThanks`, `revSend`, `revAgain`…) → run `python tools/build.py`.
+They are `<a class="icon-btn nav-link">` — icon-only below 768 px, labeled from
+768 px up, exactly like Search/Cart. Because the row then holds five 44 px
+buttons, **`.brand__text` is hidden below 500 px** (logo only) and both brand
+lines are ellipsized; without that the tagline wrapped and stretched the header
+to ~274 px. The Reviews section was removed entirely (`#reviews`, its form,
+`js/reviews.js`, the `.review-*` CSS and the `rev*` / `navReviews` keys).
 
 ## Short menu on phones
 
@@ -99,13 +87,13 @@ changes keep the scroll short:
    - **Rail chip jumps** call `setCatOpen(target, true)` *before* measuring
      `getBoundingClientRect()`, otherwise the target would be measured collapsed.
 
-2. **Quick-jump bar** (`#jumpBar`, bottom fixed, `z-index: 60`): Menu · Map ·
-   Reviews · Contact · Top. Shown only `≤1023px`, where it replaces `.to-top`
+2. **Quick-jump bar** (`#jumpBar`, bottom fixed, `z-index: 60`): Menu · Location ·
+   Contact · Top. Shown only `≤1023px`, where it replaces `.to-top`
    (which is hidden at the same breakpoint). It stacks **above** the cart bar
    via `body.has-cart` + `--cart-bar-h` (a live copy of the cart bar height,
    republished by `syncCartBarHeight()`), so the two never overlap; the toast
-   is lifted with the same variable. Labels reuse `navMenu` / `navReviews` /
-   `navContact` plus the `jumpLoc` / `jumpTop` keys.
+   is lifted with the same variable. Labels reuse `navMenu` / `jumpLoc` /
+   `navContact` plus the `jumpTop` key.
 
 Section anchors (`.section`, `.menu`) carry `scroll-margin-top` so the sticky
 header + category rail never cover the heading a jump lands on.
