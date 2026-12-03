@@ -103,6 +103,8 @@ window.MENU_PACKS["es"] = {
     footPrice: "Todos los precios en dinar argelino (DA).",
     navSearchLabel: "Buscar",
     itemsCount: "{n} artículos",
+    jumpLoc: "Mapa",
+    jumpTop: "Arriba",
   },
   restaurant: {"name": "Mega Pizza Tamanghasset", "whatsapp": "213657580460", "phones": ["+213657580460", "+213657588960", "+213657587760"], "email": "megapizza.tamanghasset@gmail.com", "facebook": "https://web.facebook.com/p/Mega-Pizza-Tamanghasset-61583924002552/?_rdc=1&_rdr", "instagram": "https://www.instagram.com/megatamanghasset/", "hours": [{"d": 0, "open": "07:30", "close": "23:30"}, {"d": 1, "open": "07:30", "close": "23:30"}, {"d": 2, "open": "07:30", "close": "23:30"}, {"d": 3, "open": "07:30", "close": "23:30"}, {"d": 4, "open": "16:00", "close": "23:30"}, {"d": 5, "open": "07:30", "close": "23:30"}, {"d": 6, "open": "07:30", "close": "23:30"}], "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=5.5176%2C22.7865%2C5.5336%2C22.7985&layer=mapnik&marker=22.792492%2C5.525557", "mapLink": "https://www.google.com/maps/dir/?api=1&destination=22.792492%2C5.525557"},
   sections: [{"id": "pizza"}, {"id": "fast"}, {"id": "sweets"}, {"id": "desserts"}, {"id": "drinks"}],

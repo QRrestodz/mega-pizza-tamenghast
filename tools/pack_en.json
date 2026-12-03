@@ -116,7 +116,9 @@
   "footBlurb": "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
   "footPrice": "All prices in Algerian dinar (DA).",
   "navSearchLabel": "Search",
-  "itemsCount": "{n} items"
+  "itemsCount": "{n} items",
+  "jumpLoc": "Map",
+  "jumpTop": "Top"
  },
  "categories": {
   "base-creme-fraiche": "Sour Cream Base",

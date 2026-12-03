@@ -116,7 +116,9 @@
   "footBlurb": "بيتزا وسوفليه وتاكو وحلويات ومشروبات في قلب تمنغست.",
   "footPrice": "جميع الأسعار بالدينار الجزائري (دج).",
   "navSearchLabel": "بحث",
-  "itemsCount": "{n} صنف"
+  "itemsCount": "{n} صنف",
+  "jumpLoc": "الخريطة",
+  "jumpTop": "أعلى"
  },
  "categories": {
   "base-creme-fraiche": "بيتزا بالكريمة",

@@ -118,6 +118,8 @@ UI_SPEC = {
     "footBlurb": "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
     "footPrice": "All prices in Algerian dinar (DA).",
     "navMenu": "Menu",
+    "jumpLoc": "Map",
+    "jumpTop": "Top",
     "navSearchLabel": "Search",
     "navSearch": "Search the menu…",
     "itemsCount": "{n} items",

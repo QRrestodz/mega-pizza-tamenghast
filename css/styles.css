@@ -35,6 +35,10 @@
   --sh-1: 0 2px 8px rgba(14, 14, 14, .08);
   --sh-2: 0 10px 30px rgba(14, 14, 14, .14);
 
+  /* live height of .cart-bar, republished by JS (js/app.js) so the
+     quick-jump bar and toast can stack above it */
+  --cart-bar-h: 75px;
+
   --sp1: 4px;  --sp2: 8px;  --sp3: 12px; --sp4: 16px;
   --sp5: 24px; --sp6: 32px; --sp7: 48px; --sp8: 64px;
 
@@ -342,7 +346,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .btn[disabled] { opacity: .55; pointer-events: none; }
 
 /* ============================== MENU ============================== */
-.menu { padding-bottom: var(--sp7); }
+.menu { padding-bottom: var(--sp7); scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
 
 .section-head {
   display: flex; align-items: baseline; gap: var(--sp3);
@@ -359,12 +363,37 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .section-head .count { color: var(--g500); font-size: 14px; font-weight: 600; margin-inline-start: auto; }
 
 .cat-block { margin-bottom: var(--sp5); scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
-.cat-block h3 {
-  font-size: 15px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
-  color: var(--red); margin-bottom: var(--sp3);
+.cat-block h3 { margin: 0 0 var(--sp3); font-size: inherit; font-weight: inherit; }
+
+/* collapsible category header (the whole row is one <button>) */
+.cat-toggle {
   display: flex; align-items: center; gap: 10px;
+  width: 100%; box-sizing: border-box;
+  margin: 0; padding: 3px 0;
+  background: none; border: 0;
+  font: inherit; color: inherit; text-align: start;
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
 }
-.cat-block h3::after { content: ""; flex: 1; height: 2px; background: var(--line); border-radius: 2px; }
+.cat-toggle:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: var(--r-sm); }
+.cat-name {
+  font-size: 15px; font-weight: 700; letter-spacing: 1.2px;
+  text-transform: uppercase; color: var(--red);
+}
+.cat-count { flex: none; color: var(--g500); font-size: 13px; font-weight: 700; letter-spacing: .2px; }
+.cat-line { flex: 1; height: 2px; background: var(--line); border-radius: 2px; }
+.cat-chev {
+  flex: none; width: 22px; height: 22px; border-radius: var(--r-sm);
+  display: grid; place-items: center;
+  background: var(--yellow); color: var(--black);
+}
+.cat-chev svg { width: 12px; height: 12px; transition: transform .2s ease; }
+.cat-block[data-open="false"] .cat-chev svg { transform: rotate(-90deg); }
+.cat-block[data-open="false"] .grid { display: none; }
+/* desktop looks exactly as before: the chevron only fades in on hover/focus */
+@media (min-width: 1024px) {
+  .cat-chev { opacity: 0; transition: opacity .2s ease; }
+  .cat-toggle:hover .cat-chev, .cat-toggle:focus-visible .cat-chev { opacity: 1; }
+}
 
 .grid {
   display: grid; gap: var(--sp3);
@@ -451,7 +480,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .no-results .big { font-size: 44px; margin-bottom: var(--sp2); }
 
 /* ============================== INFO SECTIONS ============================== */
-.section { padding: var(--sp7) 0; }
+.section { padding: var(--sp7) 0; scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
 .section--tint { background: var(--g50); border-block: 1px solid var(--line); }
 
 .eyebrow {
@@ -742,6 +771,42 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .to-top.is-visible { opacity: 1; visibility: visible; }
 .to-top:hover { transform: translateY(-3px); background: var(--red-dark); }
 .to-top svg { width: 20px; height: 20px; }
+
+/* ============================== QUICK JUMP BAR (phone / tablet) ============================== */
+/* Fixed bottom strip: Menu · Map · Reviews · Contact · Top.
+   Sits above the cart bar (body.has-cart lifts it) and replaces .to-top
+   on small screens so the two never overlap. Hidden >= 1024px, where the
+   header nav already does the same job. */
+.jump-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: none;
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 24px rgba(14, 14, 14, .14);
+  padding: 5px 4px calc(5px + env(safe-area-inset-bottom));
+  transform: translateY(115%);
+  transition: transform .3s cubic-bezier(.2, .9, .3, 1.1);
+}
+.jump-bar.is-visible { transform: none; }
+body.has-cart .jump-bar { bottom: var(--cart-bar-h, 75px); }
+
+.jump-bar a {
+  flex: 1 1 0; min-width: 0;
+  display: grid; justify-items: center; align-content: center; gap: 3px;
+  padding: 5px 2px; border-radius: var(--r-sm);
+  color: var(--g700); text-decoration: none;
+  font-size: 10.5px; font-weight: 700; line-height: 1.05;
+  text-align: center; -webkit-tap-highlight-color: transparent;
+}
+.jump-bar a:active { background: var(--g100); color: var(--red); }
+.jump-bar a svg { width: 20px; height: 20px; }
+
+@media (max-width: 1023px) {
+  .jump-bar { display: flex; }
+  .to-top { display: none; }   /* the jump bar has its own "Top" link */
+  /* keep the toast clear of cart bar + jump bar stacked together */
+  body.has-cart .toast { bottom: calc(96px + var(--cart-bar-h, 75px)); }
+}
 
 /* ============================== RTL ============================== */
 [dir="rtl"] body { font-family: "Cairo", var(--font-body); }

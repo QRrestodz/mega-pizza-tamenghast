@@ -155,6 +155,7 @@
         var target = document.getElementById("cat-" + c.id);
         if (!target) return;
         searchClear(false);
+        setCatOpen(target, true);                   // open before we measure
         spySuspended = Date.now() + 900;          // let the click's smooth scroll win
         setActiveChip(c.id);
         var top = target.getBoundingClientRect().top + window.pageYOffset -
@@ -213,6 +214,34 @@
              desserts: ui("secDesserts"), drinks: ui("secDrinks") }[id] || id;
   }
 
+  /* -------- collapsible categories ---------------------------------
+     The whole category header is one <button>. Categories are collapsed
+     below 1024px (the menu is 30k px tall on a phone otherwise) and
+     expanded on desktop, which keeps the original look.              */
+  var WIDE_MIN = 1024;
+
+  function isWide() { return window.innerWidth >= WIDE_MIN; }
+
+  function setCatOpen(block, open) {
+    if (!block) return;
+    block.dataset.open = open ? "true" : "false";
+    var btn = block.querySelector(".cat-toggle");
+    if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  /* mode: "open" (search results must all be visible) or "default" */
+  function syncCatOpen(mode) {
+    $$(".cat-block").forEach(function (b) {
+      setCatOpen(b, mode === "open" ? true : isWide());
+    });
+  }
+
+  function iconChevron() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" ' +
+           'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+           '<path d="M6 9l6 6 6-6"/></svg>';
+  }
+
   function renderSections() {
     var root = $("#sectionsRoot");
     root.innerHTML = "";
@@ -242,13 +271,32 @@
         block.className = "cat-block";
         block.id = "cat-" + c.id;
         block.dataset.cat = c.id;
+
+        var gridId = "grid-" + c.id;
         var h3 = document.createElement("h3");
-        h3.textContent = c.name;
+        var toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "cat-toggle";
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-controls", gridId);
+        toggle.innerHTML =
+          '<span class="cat-name">' + escapeHtml(c.name) + "</span>" +
+          '<span class="cat-count">' + catItems.length + "</span>" +
+          '<span class="cat-line" aria-hidden="true"></span>' +
+          '<span class="cat-chev" aria-hidden="true">' + iconChevron() + "</span>";
+        toggle.addEventListener("click", function () {
+          setCatOpen(block, block.dataset.open !== "true");
+        });
+        h3.appendChild(toggle);
         block.appendChild(h3);
+
         var grid = document.createElement("div");
         grid.className = "grid";
+        grid.id = gridId;
         catItems.forEach(function (it) { grid.appendChild(renderCard(it)); });
         block.appendChild(grid);
+
+        setCatOpen(block, isWide());
         sec.appendChild(block);
       });
       root.appendChild(sec);
@@ -375,6 +423,9 @@
     });
     $("#noResults").hidden = visible > 0;
     $("#noResultsText").textContent = ui("noResults");
+    // hits must be readable straight away: open every category while
+    // searching, restore the responsive default when the query is cleared
+    syncCatOpen(q ? "open" : "default");
     if (q) {
       $$(".chip").forEach(function (c) { c.classList.remove("is-active"); });
       activeChip = null;
@@ -648,7 +699,10 @@
 
     $("#barCount").textContent = (ui("itemsCount") || "{n} items").replace("{n}", String(count));
     $("#barTotal").innerHTML = fmt(cartTotal()) + " <small>" + escapeHtml(ui("priceSuffix")) + "</small>";
-    $("#cartBar").classList.toggle("is-visible", count > 0);
+    var cartBar = $("#cartBar");
+    cartBar.classList.toggle("is-visible", count > 0);
+    document.body.classList.toggle("has-cart", count > 0);   // lifts the jump bar
+    syncCartBarHeight();
     $("#drawerTotal").innerHTML = fmt(cartTotal()) + " <small>" + escapeHtml(ui("priceSuffix")) + "</small>";
 
     var body = $("#drawerBody");
@@ -769,6 +823,38 @@
     });
   }
 
+  /* ---------------------------------------------------------- jump bar */
+  /* the cart bar is variable height (safe-area inset), so publish it as
+     a custom property the jump bar / toast can sit on top of */
+  function syncCartBarHeight() {
+    var cb = $("#cartBar");
+    if (!cb) return;
+    document.body.style.setProperty("--cart-bar-h", cb.offsetHeight + "px");
+  }
+
+  function initJumpBar() {
+    var bar = $("#jumpBar");
+    if (!bar) return;
+    bar.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a");
+      if (!a) return;
+      if (a.id === "jumpTop") {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      // let the browser handle #menu / #location / #reviews / #contact —
+      // CSS scroll-margin-top clears the sticky header + category rail
+      var t = document.querySelector(a.getAttribute("href"));
+      if (t) {
+        e.preventDefault();
+        t.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+    syncCartBarHeight();
+    setTimeout(function () { bar.classList.add("is-visible"); }, 260);
+  }
+
   function initChrome() {
     // search toggle
     $("#searchToggle").addEventListener("click", function () {
@@ -822,6 +908,16 @@
     top.addEventListener("click", function () {
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
+
+    // breakpoint crossings flip the accordion default (collapsed on
+    // phone, open on desktop); keep the cart bar height in sync too
+    var wasWide = isWide();
+    window.addEventListener("resize", function () {
+      syncCartBarHeight();
+      if (isWide() === wasWide) return;
+      wasWide = isWide();
+      syncCatOpen(searchQuery.trim() ? "open" : "default");
+    });
   }
 
   /* ---------------------------------------------------------- boot */
@@ -831,6 +927,7 @@
       return;
     }
     initChrome();
+    initJumpBar();
     initReviewForm();
     setLang(detectLang());
     initSplash();

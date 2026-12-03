@@ -26,6 +26,7 @@ tab. Add `?splash=0` to skip it, `?lang=fr` to force a language.
 | Colors / layout / fonts | `css/styles.css` (tokens at the top) |
 | Page structure (splash text markup, sections) | `index.html` |
 | Cart, checkout, search, scroll-spy | `js/app.js` |
+| Bottom quick-jump bar (labels) | `tools/pack_<lang>.json` → `jumpLoc`, `jumpTop` → `build.py` |
 
 `build.py` validates every pack (nothing empty, ids intact) and only then
 rewrites the four `js/data.*.js` files. Exit code 0 = safe to ship.
@@ -79,6 +80,35 @@ optional). Keep the newest first. Set the list back to `[]` to hide them all.
 
 New review wording goes in `tools/pack_<lang>.json` under `rev*` keys
 (`revThanks`, `revSend`, `revAgain`…) → run `python tools/build.py`.
+
+## Short menu on phones
+
+The full menu (332 items / 40 categories) is ~30,000 px tall on a phone. Two
+changes keep the scroll short:
+
+1. **Collapsible categories.** Every category header is one `<button>`
+   (`.cat-toggle` inside the `<h3>`) with `aria-expanded` + `aria-controls`.
+   Below `1024px` all 40 categories start **collapsed** (page ≈ 7,000 px instead
+   of ≈ 30,000 px); at `≥1024px` they start **expanded** and the yellow chevron
+   only appears on hover/focus, so the desktop look is unchanged.
+   - `renderSections()` builds the toggle, `setCatOpen()` / `syncCatOpen()`
+     own the state, and a `resize` listener re-defaults when the breakpoint is
+     crossed (`js/app.js`).
+   - **Search** force-opens every category with a hit (`syncCatOpen("open")`)
+     and restores the responsive default when the query is cleared.
+   - **Rail chip jumps** call `setCatOpen(target, true)` *before* measuring
+     `getBoundingClientRect()`, otherwise the target would be measured collapsed.
+
+2. **Quick-jump bar** (`#jumpBar`, bottom fixed, `z-index: 60`): Menu · Map ·
+   Reviews · Contact · Top. Shown only `≤1023px`, where it replaces `.to-top`
+   (which is hidden at the same breakpoint). It stacks **above** the cart bar
+   via `body.has-cart` + `--cart-bar-h` (a live copy of the cart bar height,
+   republished by `syncCartBarHeight()`), so the two never overlap; the toast
+   is lifted with the same variable. Labels reuse `navMenu` / `navReviews` /
+   `navContact` plus the `jumpLoc` / `jumpTop` keys.
+
+Section anchors (`.section`, `.menu`) carry `scroll-margin-top` so the sticky
+header + category rail never cover the heading a jump lands on.
 
 ## Checks
 
