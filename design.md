@@ -46,7 +46,7 @@ Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = 
 ## Components
 
 1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills (EN/FR/ES/AR), big yellow "Enter the Menu" button.
-2. **Header** — logo + name (logo only below 500 px), **⋮ More** menu (Search · Location · Contact us · Opening hours), language switcher, cart button with count. **Auto-hides on scroll down, returns on scroll up**, together with the category rail.
+2. **Header** — logo + name at every width (name 14 px and allowed two lines below 500 px, 12 px below 360 px; logo 42 → 36 → 32 px), **⋮ More** menu (Search · Location · Contact us · Opening hours), language switcher, cart button with count. **Auto-hides on scroll down, returns on scroll up**, together with the category rail.
 3. **Search** — always-visible text bar in the hero, directly under the two CTAs; filters all items live. Also reachable from ⋮, which scrolls back to it and focuses it.
 4. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*. Leaves and returns with the header.
 5. **Item card** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.

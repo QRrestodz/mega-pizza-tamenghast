@@ -69,10 +69,14 @@ three-dot button.
 | 🕐 Opening hours | `#hours` (the block inside the location panel) | `hoursEyebrow` |
 
 The button is icon-only below 768 px and labeled from 768 px up, exactly like
-Language/Cart. With only three 44 px buttons in the row (it used to be five)
-the wordmark fits again: **`.brand__text` is hidden below 500 px** and the whole
-brand below 360 px, so nothing truncates on a narrow phone. `navMore` is the
-only new UI key (`More` / `Plus` / `Más` / `المزيد`).
+Language/Cart. **The wordmark shows at every width.** The row now holds three
+44 px buttons instead of five, so there is room for it: below 500 px the logo
+drops to 36 px (32 px below 360 px), the name drops to 14 px (12 px below
+360 px) and may wrap to two lines, and the tagline is dropped — the header
+still measures 67 px. The narrow-screen rules for `.icon-btn` are declared
+*after* the base `.icon-btn` rule, otherwise the base `min-width: 44px` wins
+and the name loses its room. `navMore` is the only new UI key
+(`More` / `Plus` / `Más` / `المزيد`).
 
 **Search moved into the hero.** The text bar sits directly under the two CTAs
 ("Browse the menu" / "Order on WhatsApp") and is always visible — there is no
