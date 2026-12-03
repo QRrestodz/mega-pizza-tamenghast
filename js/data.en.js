@@ -80,6 +80,7 @@ window.MENU_PACKS["en"] = {
     footBlurb: "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
     footPrice: "All prices in Algerian dinar (DA).",
     navSearchLabel: "Search",
+    navMore: "More",
     itemsCount: "{n} items",
     jumpLoc: "Map",
     jumpTop: "Top",

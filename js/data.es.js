@@ -80,6 +80,7 @@ window.MENU_PACKS["es"] = {
     footBlurb: "Pizzas, soufflé, tacos, postres y bebidas en el corazón de Tamanrasset.",
     footPrice: "Todos los precios en dinar argelino (DA).",
     navSearchLabel: "Buscar",
+    navMore: "Más",
     itemsCount: "{n} artículos",
     jumpLoc: "Mapa",
     jumpTop: "Arriba",

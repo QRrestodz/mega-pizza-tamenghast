@@ -80,6 +80,7 @@ window.MENU_PACKS["ar"] = {
     footBlurb: "بيتزا وسوفليه وتاكو وحلويات ومشروبات في قلب تمنغست.",
     footPrice: "جميع الأسعار بالدينار الجزائري (دج).",
     navSearchLabel: "بحث",
+    navMore: "المزيد",
     itemsCount: "{n} صنف",
     jumpLoc: "الخريطة",
     jumpTop: "أعلى",

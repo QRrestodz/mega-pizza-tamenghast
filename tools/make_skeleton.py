@@ -121,6 +121,7 @@ UI_SPEC = {
     "jumpLoc": "Map",
     "jumpTop": "Top",
     "navSearchLabel": "Search",
+    "navMore": "More",
     "navSearch": "Search the menu…",
     "itemsCount": "{n} items",
     "navCart": "Cart",

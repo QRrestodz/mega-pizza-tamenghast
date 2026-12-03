@@ -46,16 +46,17 @@ Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = 
 ## Components
 
 1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills (EN/FR/ES/AR), big yellow "Enter the Menu" button.
-2. **Header** — logo + name (logo only below 500 px), **Location** and **Contact** nav tags, search toggle, language switcher, cart button with count.
-3. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*.
-4. **Item card** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.
-5. **Size selector** — L / XL / XXL / XXXL pills for pizzas & extra toppings (unavailable sizes disabled).
-6. **Cart bar** — floating bottom bar (count + total, yellow), opens cart drawer.
-7. **Cart drawer** — qty ±, remove, special instructions, name/phone, WhatsApp checkout.
-8. **Quick-jump bar** — fixed bottom strip (≤1023 px only): Menu · Location · Contact · Top; sits above the cart bar.
-9. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
-10. **Hours table** — Mon–Sun, today highlighted with yellow marker.
-11. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
+2. **Header** — logo + name (logo only below 500 px), **⋮ More** menu (Search · Location · Contact us · Opening hours), language switcher, cart button with count. **Auto-hides on scroll down, returns on scroll up**, together with the category rail.
+3. **Search** — always-visible text bar in the hero, directly under the two CTAs; filters all items live. Also reachable from ⋮, which scrolls back to it and focuses it.
+4. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*. Leaves and returns with the header.
+5. **Item card** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.
+6. **Size selector** — L / XL / XXL / XXXL pills for pizzas & extra toppings (unavailable sizes disabled).
+7. **Cart bar** — floating bottom bar (count + total, yellow), opens cart drawer.
+8. **Cart drawer** — qty ±, remove, special instructions, name/phone, WhatsApp checkout.
+9. **Quick-jump bar** — fixed bottom strip (≤1023 px only): Menu · Location · Contact · Top; sits above the cart bar.
+10. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
+11. **Hours table** — Mon–Sun, today highlighted with yellow marker; has its own `#hours` anchor for the ⋮ menu.
+12. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
 
 ## Voice
 

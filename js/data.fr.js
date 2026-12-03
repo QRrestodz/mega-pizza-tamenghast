@@ -80,6 +80,7 @@ window.MENU_PACKS["fr"] = {
     footBlurb: "Pizzas, soufflés, tacos, gâteaux et boissons au cœur de Tamanrasset.",
     footPrice: "Prix en dinar algérien (DA).",
     navSearchLabel: "Rechercher",
+    navMore: "Plus",
     itemsCount: "{n} articles",
     jumpLoc: "Carte",
     jumpTop: "Haut",

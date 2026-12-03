@@ -53,20 +53,50 @@ tools/build.py              ← validates + emits js/data.<lang>.js
 - Hours: Mon–Thu, Sat, Sun 07:30–23:30 · **Fri 16:00–23:30**
 - Facebook / Instagram links as provided.
 
-## Header nav
+## Header nav + search
 
-Two link tags sit at the start of `.header-tools`, before Search:
+The header row is **brand · ⋮ More · Language · Cart**. The two link tags that
+used to sit here are gone — everything they pointed at now lives behind one
+three-dot button.
 
-| Tag | href | label key |
+**⋮ More** (`#moreToggle` / `#moreMenu`) opens a dropdown with four entries:
+
+| Entry | goes to | label key |
 |---|---|---|
+| 🔍 Search | scrolls to + focuses `#searchInput` | `navSearchLabel` |
 | 📍 Location | `#location` | `mapEyebrow` |
-| ✉ Contact | `#contact` | `navContact` |
+| ✉ Contact us | `#contact` | `navContact` |
+| 🕐 Opening hours | `#hours` (the block inside the location panel) | `hoursEyebrow` |
 
-They are `<a class="icon-btn nav-link">` — icon-only below 768 px, labeled from
-768 px up, exactly like Search/Cart. Because the row then holds five 44 px
-buttons, **`.brand__text` is hidden below 500 px** (logo only) and both brand
-lines are ellipsized; without that the tagline wrapped and stretched the header
-to ~274 px. The Reviews section was removed entirely (`#reviews`, its form,
+The button is icon-only below 768 px and labeled from 768 px up, exactly like
+Language/Cart. With only three 44 px buttons in the row (it used to be five)
+the wordmark fits again: **`.brand__text` is hidden below 500 px** and the whole
+brand below 360 px, so nothing truncates on a narrow phone. `navMore` is the
+only new UI key (`More` / `Plus` / `Más` / `المزيد`).
+
+**Search moved into the hero.** The text bar sits directly under the two CTAs
+("Browse the menu" / "Order on WhatsApp") and is always visible — there is no
+toggle any more. It filters all 332 items live; ⋮ → Search scrolls back to it
+and focuses it.
+
+**Auto-hide.** The header *and* the category rail slide away while scrolling
+down and return on scrolling up (`.is-hidden`, 280 ms). They move as one unit:
+the rail is sticky at `top: var(--header-h)`, so hiding only the header would
+strand the rail over a 64 px gap. Three details worth keeping:
+
+- Direction comes from a **150 ms position sampler**, not from scroll events.
+  Scroll events can arrive long after the page has already moved, and
+  comparing against a stale `lastScrollY` decided the wrong direction — the
+  bars stayed hidden after an *upward* scroll.
+- Any jump (`jumpTo()`) reveals the bars first, then **owns the chrome until
+  the position has been stable for 350 ms** (`watchJumpSettle()`). A fixed
+  timeout expired while a long smooth scroll was still in flight, re-hiding
+  the bars and stranding the section under a 132 px hole.
+- `headerOffset()` still reads `offsetHeight`, which a transform does not
+  change, so chip and jump targets keep landing at exactly
+  `header + rail + 8` (= 132 px) whether the bars are showing or not.
+
+The Reviews section was removed entirely (`#reviews`, its form,
 `js/reviews.js`, the `.review-*` CSS and the `rev*` / `navReviews` keys).
 
 ## Short menu on phones

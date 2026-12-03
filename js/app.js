@@ -23,6 +23,11 @@
   var activeChip = null;
   var spySuspended = 0;      // timestamp until which scroll-spy stays quiet
   var spyTimer = null;
+  var chromeHidden = false;  // top chrome (header + rail) currently slid away
+  var jumpActive = false;    // a programmatic smooth scroll owns the chrome
+  var jumpTimer = null;
+  var jumpLastY = -1;
+  var lastScrollY = 0;
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -156,6 +161,7 @@
         searchClear(false);
         setCatOpen(target, true);                   // open before we measure
         spySuspended = Date.now() + 900;          // let the click's smooth scroll win
+        showChrome();                            // reveal the bars the chip sits in
         setActiveChip(c.id);
         var top = target.getBoundingClientRect().top + window.pageYOffset -
                   headerOffset() + 2;
@@ -169,6 +175,65 @@
     var h = $(".site-header").offsetHeight;
     var r = $("#rail").offsetHeight;
     return h + r + 8;
+  }
+
+  /* -------- top chrome auto-hide ---------------------------------
+     The header and the category rail leave together: the rail sticks
+     under the header, so hiding only the header would strand it over a
+     64px gap. Anything that jumps the page reveals them first and then
+     owns the chrome until the smooth scroll settles, otherwise its own
+     deltas would hide the bars again halfway there.              */
+  function closeMoreMenu() {
+    var m = $("#moreMenu");
+    if (!m || m.hidden) return;
+    m.hidden = true;
+    var b = $("#moreToggle");
+    if (b) b.setAttribute("aria-expanded", "false");
+  }
+
+  function setChromeHidden(hide) {
+    if (chromeHidden === hide) return;
+    chromeHidden = hide;
+    $(".site-header").classList.toggle("is-hidden", hide);
+    $("#rail").classList.toggle("is-hidden", hide);
+    if (hide) closeMoreMenu();
+  }
+
+  /* A jump keeps the bars up until the page has actually stopped moving.
+     A fixed timeout is not enough: it can expire while a long smooth
+     scroll is still in flight (or while its scroll events are still
+     queued), which re-hides the bars and strands the section under a
+     132px hole. The position is re-checked instead of the clock, so
+     this is immune to late event delivery.                       */
+  function noteJump() {
+    jumpActive = true;
+    jumpLastY = window.pageYOffset;
+    clearTimeout(jumpTimer);
+    jumpTimer = setTimeout(watchJumpSettle, 350);
+  }
+
+  function watchJumpSettle() {
+    var y = window.pageYOffset;
+    if (y !== jumpLastY) {
+      jumpLastY = y;
+      jumpTimer = setTimeout(watchJumpSettle, 350);
+      return;
+    }
+    jumpActive = false;
+    lastScrollY = y;
+  }
+
+  function showChrome() {
+    noteJump();
+    setChromeHidden(false);
+    lastScrollY = window.pageYOffset;
+  }
+
+  function jumpTo(hash) {
+    var t = document.querySelector(hash);
+    if (!t) return;
+    showChrome();
+    t.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function setActiveChip(catId) {
@@ -727,41 +792,45 @@
   function initJumpBar() {
     var bar = $("#jumpBar");
     if (!bar) return;
-    bar.addEventListener("click", function (e) {
-      var a = e.target.closest && e.target.closest("a");
-      if (!a) return;
-      if (a.id === "jumpTop") {
-        e.preventDefault();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        return;
-      }
-      // let the browser handle #menu / #location / #contact —
-      // CSS scroll-margin-top clears the sticky header + category rail
-      var t = document.querySelector(a.getAttribute("href"));
-      if (t) {
-        e.preventDefault();
-        t.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    });
+    // every anchor on the page is handled by the delegated jumpTo()
+    // listener in initChrome() — this bar only needs its stacking + reveal
     syncCartBarHeight();
     setTimeout(function () { bar.classList.add("is-visible"); }, 260);
   }
 
   function initChrome() {
-    // search toggle
-    $("#searchToggle").addEventListener("click", function () {
-      var bar = $("#searchBar");
-      var open = bar.hidden;
-      bar.hidden = !open;
-      this.setAttribute("aria-expanded", String(open));
-      if (open) $("#searchInput").focus();
-      else { searchClear(); }
-    });
+    // search text bar now lives in the hero — typing is enough, no toggle
     var deb;
     $("#searchInput").addEventListener("input", function () {
       searchQuery = this.value;
       clearTimeout(deb);
       deb = setTimeout(runSearch, 140);
+    });
+
+    // three-dot menu: Search · Location · Contact · Opening hours
+    var mBtn = $("#moreToggle"), mMenu = $("#moreMenu");
+    mBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = mMenu.hidden;
+      mMenu.hidden = !open;
+      mBtn.setAttribute("aria-expanded", String(open));
+      if (open) {
+        var first = mMenu.querySelector("button, a");
+        if (first) first.focus();
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (!mMenu.hidden && !mMenu.contains(e.target)) closeMoreMenu();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !mMenu.hidden) { closeMoreMenu(); mBtn.focus(); }
+    });
+    $("#moreSearch").addEventListener("click", function () {
+      closeMoreMenu();
+      showChrome();
+      var input = $("#searchInput");
+      input.scrollIntoView({ behavior: "smooth", block: "center" });
+      input.focus({ preventScroll: true });
     });
 
     // lang menu
@@ -777,6 +846,35 @@
         menu.hidden = true;
         $("#langToggle").setAttribute("aria-expanded", "false");
       }
+    });
+
+    // Auto-hide the top chrome: gone on the way down, back on the way up.
+    // The position is sampled on a timer rather than read from scroll
+    // events — scroll events can arrive long after the page has already
+    // moved, and comparing against a stale last position decides the
+    // wrong direction (bars stuck hidden after an upward scroll).
+    // A dead zone keeps a stationary page (or rubber-banding) from flickering.
+    lastScrollY = window.pageYOffset;
+    setInterval(function () {
+      var y = window.pageYOffset;
+      var dy = y - lastScrollY;
+      lastScrollY = y;
+      if (jumpActive) { setChromeHidden(false); return; }
+      if (y < 140) { setChromeHidden(false); return; }
+      if (dy > 8) setChromeHidden(true);
+      else if (dy < -8) setChromeHidden(false);
+    }, 150);
+
+    // every in-page link routes through jumpTo() so the bars are revealed
+    // and the target clears the sticky header before the scroll starts
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a || a.target === "_blank") return;
+      var hash = a.getAttribute("href");
+      if (!hash || hash === "#" || hash.length < 2) return;
+      if (!document.querySelector(hash)) return;
+      e.preventDefault();
+      jumpTo(hash);
     });
 
     // cart
