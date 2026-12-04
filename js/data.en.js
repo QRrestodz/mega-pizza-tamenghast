@@ -79,6 +79,7 @@ window.MENU_PACKS["en"] = {
     whatsappHello: "Hello Mega Pizza Tamanghasset! I'd like to order:",
     footBlurb: "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
     footPrice: "All prices in Algerian dinar (DA).",
+    footCredit: "Created by",
     navSearchLabel: "Search",
     navMore: "More",
     itemsCount: "{n} items",

@@ -57,6 +57,7 @@ Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = 
 10. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
 11. **Hours table** — Mon–Sun, today highlighted with yellow marker; has its own `#hours` anchor for the ⋮ menu.
 12. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
+13. **Footer credit** — centered "Created by" + yellow WhatsApp button to the site owner (`wa.me/213781673388`), below a dashed rule; footer padding keeps the fixed bars off it.
 
 ## Voice
 

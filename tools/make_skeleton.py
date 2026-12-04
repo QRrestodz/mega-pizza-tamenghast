@@ -117,6 +117,7 @@ UI_SPEC = {
     "whatsappHello": "Hello Mega Pizza Tamanghasset! I'd like to order:",
     "footBlurb": "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
     "footPrice": "All prices in Algerian dinar (DA).",
+    "footCredit": "Created by",
     "navMenu": "Menu",
     "jumpLoc": "Map",
     "jumpTop": "Top",

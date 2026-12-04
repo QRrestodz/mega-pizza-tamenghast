@@ -27,6 +27,7 @@ tab. Add `?splash=0` to skip it, `?lang=fr` to force a language.
 | Page structure (splash text markup, sections) | `index.html` |
 | Cart, checkout, search, scroll-spy | `js/app.js` |
 | Bottom quick-jump bar (labels) | `tools/pack_<lang>.json` → `jumpLoc`, `jumpTop` → `build.py` |
+| Footer "Created by" label | `tools/pack_<lang>.json` → `footCredit` → `build.py` (the number itself is hard-coded in `index.html`) |
 
 `build.py` validates every pack (nothing empty, ids intact) and only then
 rewrites the four `js/data.*.js` files. Exit code 0 = safe to ship.
@@ -132,6 +133,31 @@ changes keep the scroll short:
 Section anchors (`.section`, `.menu`) carry `scroll-margin-top` so the sticky
 header + category rail never cover the heading a jump lands on.
 
+## Footer credit (Created by)
+
+The last row of the footer is a **"Created by"** label plus a yellow WhatsApp
+button that opens a chat with the site owner:
+
+| Piece | Value |
+|---|---|
+| href | `https://wa.me/213781673388` |
+| label key | `footCredit` — Created by / Créé par / Creado por / تم الإنشاء بواسطة |
+| markup | `.footer-credit` inside `.site-footer`, after `.footer-bottom` |
+
+The number is **hard-coded in `index.html`**, deliberately: it is the owner's
+line, not the restaurant's, so it does not belong in the shared
+`pack.restaurant` block (that block is identical in all four packs and holds
+the restaurant's own `213657580460`). Only the label is localized — WhatsApp
+is a brand name and stays as-is.
+
+`.footer-credit .btn--credit` restates `color: var(--black)` because
+`.site-footer a` (0,1,1) outranks `.btn--yellow` (0,1,0) and was painting the
+button label light gray on yellow.
+
+Footer padding reserves room for the fixed bars so they never sit on the
+credit: `+64px` for the jump bar below 1024 px, `+ var(--cart-bar-h)` for the
+cart bar when `body.has-cart` (both together on phones).
+
 ## Checks
 
 ```sh
@@ -141,6 +167,11 @@ python3 check_code.py .
 Tag balance, broken local links, missing ids, JS syntax, CSS variables,
 duplicate data ids — must exit 0.
 
+`check_code.py` only requires `<meta charset>` in files that actually have an
+`<html>` element. `google063aa6cdd70d56b2.html` is a Google site-verification
+stub — plain text, one line — and must keep those exact bytes, so it is
+skipped rather than rewritten.
+
 ## Past bugfixes
 
 - [`BUGFIX-rtl-overflow.md`](BUGFIX-rtl-overflow.md) — switching to/from Arabic
@@ -148,6 +179,12 @@ duplicate data ids — must exit 0.
   scrollable overflow in RTL, widening the document to ~10,000px. Fixed with the
   clip technique. **Don't reintroduce large negative offsets to hide elements** —
   they break in RTL.
+- **Map panel forced a 19px horizontal scroll in French at 320px.** `.two-col`
+  had no explicit columns, so the implicit track floored at the items'
+  min-content — and the map `<iframe>` is a replaced element with a ~300px
+  intrinsic width. The track measured 308px inside a 273px column. Fixed with
+  `grid-template-columns: minmax(0, 1fr)` and `min-width: 0` on the children.
+  **Grid/flex children holding an iframe need `min-width: 0`.**
 
 ## Deploy
 

@@ -541,8 +541,13 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 }
 .section h2.title { font-size: clamp(26px, 4.6vw, 40px); font-weight: 700; margin-bottom: var(--sp5); }
 
-.two-col { display: grid; gap: var(--sp5); }
-@media (min-width: 900px) { .two-col { grid-template-columns: 1fr 1fr; gap: var(--sp6); } }
+/* minmax(0,1fr) + min-width:0 on the children: an implicit/auto track floors
+   at the items' min-content (the map iframe is a replaced element with a
+   300px intrinsic width), which pushed the panel to 308px inside a 273px
+   column at 320px — a horizontal scroll in French. */
+.two-col { display: grid; gap: var(--sp5); grid-template-columns: minmax(0, 1fr); }
+.two-col > * { min-width: 0; }
+@media (min-width: 900px) { .two-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp6); } }
 
 .panel {
   background: var(--white);
@@ -753,6 +758,38 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
   border-top: 1px solid rgba(255, 255, 255, .12);
   display: flex; flex-wrap: wrap; gap: var(--sp3); align-items: center;
   justify-content: space-between; font-size: 13.5px;
+}
+/* "Created by" credit: label + WhatsApp button that opens a chat with the
+   site owner (+213781673388). The number lives in index.html on purpose —
+   it is the owner's line, not the restaurant's, so it is not part of the
+   pack.restaurant block the four language packs share. */
+.footer-credit {
+  margin-top: var(--sp4); padding-top: var(--sp4);
+  border-top: 1px dashed rgba(255, 255, 255, .16);
+  display: flex; flex-wrap: wrap; gap: var(--sp3); align-items: center;
+  justify-content: center; text-align: center;
+  font-size: 13.5px; color: var(--g300); letter-spacing: .3px;
+}
+.footer-credit .btn--credit {
+  min-height: 40px; padding: 8px 18px; font-size: 14.5px; gap: 8px;
+}
+/* .site-footer a (0,1,1) outranks .btn--yellow (0,1,0), which painted the
+   button label light gray on yellow — restate the colour on the element. */
+.footer-credit .btn--credit,
+.footer-credit .btn--credit:hover { color: var(--black); }
+.footer-credit .btn--credit:hover { background: #ffd45c; }
+.footer-credit .btn--credit svg { width: 17px; height: 17px; }
+/* The fixed jump bar (≤1023px) and the cart bar (any width) sit over the
+   bottom of the page, so the credit row needs room or they hide it. */
+.site-footer { padding-bottom: var(--sp6); }
+@media (max-width: 1023px) {
+  .site-footer { padding-bottom: calc(var(--sp6) + 64px); }
+}
+@media (min-width: 1024px) {
+  body.has-cart .site-footer { padding-bottom: calc(var(--sp6) + var(--cart-bar-h, 75px)); }
+}
+@media (max-width: 1023px) {
+  body.has-cart .site-footer { padding-bottom: calc(var(--sp6) + 64px + var(--cart-bar-h, 75px)); }
 }
 .footer-logo { width: 90px; border-radius: 50%; background: var(--white); }
 

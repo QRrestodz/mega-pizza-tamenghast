@@ -143,7 +143,9 @@ def check_html(path, text, base=None):
         err(path, line, msg)
     if doc.has_html and not doc.has_lang:
         err(path, 1, "<html> is missing a lang attribute")
-    if not doc.has_charset:
+    # Only real documents need a charset. Verification stubs (google*.html)
+    # are plain text served byte-for-byte and must not be rewritten.
+    if doc.has_html and not doc.has_charset:
         err(path, 1, "missing <meta charset> in <head>")
 
     seen_ids = {}
