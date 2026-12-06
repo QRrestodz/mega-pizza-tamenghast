@@ -101,7 +101,9 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 /* ============================== SPLASH ============================== */
 .splash {
   position: fixed; inset: 0; z-index: 100;
-  display: grid; place-items: center;
+  /* flex + auto margin instead of place-items:center: a chooser taller
+     than the viewport must start at the top and scroll, not clip both ends */
+  display: flex; align-items: flex-start; justify-content: center;
   background:
     radial-gradient(1200px 700px at 50% -10%, rgba(214, 40, 40, .55), transparent 60%),
     var(--black);
@@ -118,6 +120,10 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 
 .splash__logo {
   width: clamp(150px, 34vw, 230px);
+  /* height:auto is mandatory: the <img> carries width="230" height="230"
+     attributes, and those presentational hints still set height when only
+     width is overridden — the logo rendered 104×230 (stretched) on phones. */
+  height: auto;
   margin: 0 auto var(--sp5);
   filter: drop-shadow(0 8px 24px rgba(214, 40, 40, .45));
   animation: splash-pop .7s cubic-bezier(.2, .9, .3, 1.3) both;
@@ -168,19 +174,106 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
   background: var(--yellow); border-color: var(--yellow); color: var(--black);
 }
 
-.splash__enter {
-  display: inline-flex; align-items: center; gap: 10px;
-  min-height: 56px; padding: 14px 42px;
-  border: 0; border-radius: var(--r-pill);
-  background: var(--yellow); color: var(--black);
-  font-family: var(--font-head); font-weight: 700; font-size: clamp(17px, 3vw, 20px);
-  box-shadow: 0 10px 30px rgba(255, 197, 41, .35);
-  transition: transform .18s, box-shadow .18s, background .18s;
+/* two ways in: the picture gallery, or the ordering list */
+.splash__choices {
+  display: grid; gap: 14px;
+  grid-template-columns: 1fr;
+  max-width: 640px; margin: 0 auto;
   animation: splash-up .6s .45s both;
 }
-.splash__enter:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(255, 197, 41, .45); background: #ffd45c; }
-.splash__enter:active { transform: translateY(0); }
-.splash__enter svg { width: 20px; height: 20px; }
+@media (min-width: 560px) { .splash__choices { grid-template-columns: 1fr 1fr; } }
+
+.splash__choice {
+  display: flex; flex-direction: column; align-items: center; gap: 7px;
+  padding: 22px 18px 24px;
+  border: 1.5px solid rgba(255, 197, 41, .55);
+  border-radius: var(--r-lg);
+  background: rgba(255, 255, 255, .05);
+  color: var(--white); text-align: center; cursor: pointer;
+  font-family: inherit;
+  transition: transform .18s, box-shadow .18s, background .18s, border-color .18s;
+}
+.splash__choice:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 197, 41, .14);
+  border-color: var(--yellow);
+  box-shadow: 0 16px 34px rgba(255, 197, 41, .28);
+}
+.splash__choice:active { transform: translateY(0); }
+.splash__choice:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
+
+.splash__choice--red { border-color: rgba(214, 40, 40, .7); }
+.splash__choice--red:hover {
+  background: rgba(214, 40, 40, .22);
+  border-color: var(--red);
+  box-shadow: 0 16px 34px rgba(214, 40, 40, .34);
+}
+.splash__choice--red:focus-visible { outline-color: var(--red); }
+
+.splash__choice-ico {
+  display: grid; place-items: center;
+  width: 54px; height: 54px; border-radius: 50%;
+  background: var(--yellow); color: var(--black);
+  margin-bottom: 2px;
+}
+.splash__choice--red .splash__choice-ico { background: var(--red); color: var(--white); }
+.splash__choice-ico svg { width: 27px; height: 27px; }
+
+.splash__choice-t {
+  font-family: var(--font-head); font-weight: 700;
+  font-size: clamp(18px, 4vw, 22px); line-height: 1.15;
+}
+.splash__choice-s { font-size: 13.5px; color: var(--g300); line-height: 1.4; }
+
+/* Short laptops and phones must see both choices without scrolling.
+   Everything below is about vertical room only — the logo keeps its aspect
+   (height:auto) and the language pills stay on one line each. */
+@media (max-height: 780px) {
+  .splash__inner { padding: var(--sp2) 0 var(--sp3); }
+  .splash__logo { width: clamp(96px, 16vw, 140px); margin-bottom: var(--sp3); }
+  .splash__welcome { font-size: clamp(21px, 3.4vw, 30px); margin-bottom: 6px; }
+  .splash__sub { font-size: 14px; line-height: 1.35; margin-bottom: var(--sp3); }
+  .splash__langs { margin-bottom: var(--sp3); gap: 6px; }
+  .splash__langs .lang-btn { padding: 8px 12px; font-size: 13.5px; }
+  .splash__choice { padding: 12px 12px 14px; gap: 4px; }
+  .splash__choice-ico { width: 40px; height: 40px; }
+  .splash__choice-ico svg { width: 20px; height: 20px; }
+  .splash__choice-t { font-size: clamp(16px, 3.2vw, 19px); }
+  .splash__choice-s { font-size: 12.5px; line-height: 1.35; }
+}
+
+/* Very short screens (old SE-class phones, ~568px): the chooser must still
+   fit without scrolling, so the logo shrinks to an emblem and every gap
+   tightens again. The subtitle is the first thing to go if it still doesn't. */
+@media (max-height: 640px) {
+  .splash__inner { padding: var(--sp2) 0; }
+  .splash__logo { width: 64px; margin-bottom: var(--sp2); }
+  .splash__welcome { font-size: clamp(18px, 5vw, 22px); margin-bottom: 4px; }
+  .splash__sub { font-size: 12.5px; line-height: 1.3; margin-bottom: var(--sp2); }
+  .splash__langs { margin-bottom: var(--sp2); gap: 5px; }
+  .splash__langs .lang-btn { padding: 6px 10px; font-size: 12.5px; }
+  .splash__choice { padding: 9px 10px 11px; gap: 3px; }
+  .splash__choice-ico { width: 34px; height: 34px; }
+  .splash__choice-ico svg { width: 17px; height: 17px; }
+  .splash__choice-t { font-size: 15px; }
+  .splash__choice-s { font-size: 12px; line-height: 1.3; }
+}
+@media (max-height: 640px) and (max-width: 400px) {
+  /* the last resort: a one-line welcome is enough at this size */
+  .splash__sub { display: none; }
+}
+/* Pathological heights (480px viewport): everything shrinks to an emblem. */
+@media (max-height: 520px) {
+  .splash__logo { width: 48px; margin-bottom: 4px; }
+  .splash__welcome { font-size: 16px; margin-bottom: 2px; }
+  .splash__langs { gap: 4px; margin-bottom: 6px; }
+  .splash__langs .lang-btn { padding: 5px 8px; font-size: 11.5px; }
+  .splash__choice { padding: 7px 8px 9px; gap: 2px; }
+  .splash__choice-ico { width: 28px; height: 28px; }
+  .splash__choice-ico svg { width: 14px; height: 14px; }
+  .splash__choice-t { font-size: 14px; }
+  .splash__choice-s { font-size: 11.5px; }
+}
 
 /* ============================== HEADER ============================== */
 .site-header {
@@ -302,6 +395,30 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 }
 .search-input::placeholder { color: rgba(255, 255, 255, .72); }
 .search-input:focus { border-color: var(--yellow); outline: none; background: rgba(14, 14, 14, .38); }
+
+/* view switch — the same menu, presented two ways (gallery / order) */
+.view-switch {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  width: fit-content; max-width: 100%;
+  margin-top: var(--sp4); padding: 6px;
+  background: rgba(255, 255, 255, .1);
+  border: 1.5px solid rgba(255, 255, 255, .28);
+  border-radius: var(--r-pill);
+}
+.view-switch__btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  flex: 1 1 auto; min-height: 44px; padding: 8px 22px;
+  border: 0; border-radius: var(--r-pill);
+  background: transparent; color: var(--white);
+  font-family: var(--font-head); font-weight: 700; font-size: 15px;
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: background .18s, color .18s;
+}
+.view-switch__btn svg { width: 19px; height: 19px; flex: none; }
+.view-switch__btn:hover { background: rgba(255, 255, 255, .16); }
+.view-switch__btn[aria-pressed="true"] { background: var(--yellow); color: var(--black); }
+.view-switch__btn#viewOrderBtn[aria-pressed="true"] { background: var(--red); color: var(--white); }
+.view-switch__btn:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
 
 /* ============================== CATEGORY RAIL ============================== */
 .rail {
@@ -531,6 +648,60 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 .no-results[hidden] { display: none; }
 .no-results .big { font-size: 44px; margin-bottom: var(--sp2); }
 
+/* ============================== PICTURE MENU (view = "menu") ========== */
+/* The gallery view renders the SAME items as big picture cards: the art
+   leads, the price follows, and there is no add-to-cart — ordering stays
+   in the order view. The black tile is the host for every illustration,
+   so yellow / red / white all read at full contrast. */
+.gcat { scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
+.cat-block.gcat > h3 {
+  margin: 0 0 var(--sp3);
+  font-size: 15px; font-weight: 700;
+  letter-spacing: 1.2px; text-transform: uppercase; color: var(--red);
+}
+.cat-block.gcat > h3::after {
+  content: ""; display: block; height: 2px; background: var(--line);
+  border-radius: 2px; margin-top: 7px;
+}
+[dir="rtl"] .cat-block.gcat > h3 { letter-spacing: 0; text-transform: none; font-size: 16.5px; }
+
+.ggrid { gap: var(--sp3); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 768px)  { .ggrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .ggrid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1400px) { .ggrid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+.gcard { gap: 0; padding: 0; overflow: hidden; }
+.gcard__art {
+  display: grid; place-items: center;
+  aspect-ratio: 4 / 3;
+  background: var(--black);
+  border-bottom: 3px solid var(--red);
+}
+.gcard__art svg { width: 76%; height: 76%; display: block; }
+.gcard__body {
+  display: flex; flex-direction: column; gap: 6px;
+  flex: 1; padding: 11px 12px 13px;
+  min-width: 0;
+}
+.gcard .card__name { font-size: 15px; line-height: 1.25; }
+.gcard .badges { margin-top: 0; }
+.gcard .card__desc {
+  font-size: 13px; line-height: 1.4;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gcard .card__note { font-size: 12px; padding: 5px 8px; }
+.gcard__foot { margin-top: auto; padding-top: 6px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.gcard__sizes {
+  font-size: 12.5px; color: var(--g700); line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.gcard__sizes b { color: var(--red); font-weight: 700; letter-spacing: .3px; }
+
+/* gallery mode chrome: no cart button, no cart bar, jump bar sits flat */
+body.view-menu #cartToggle { display: none; }
+body.view-menu .cart-bar { display: none; }
+
 /* ============================== INFO SECTIONS ============================== */
 .section { padding: var(--sp7) 0; scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
 .section--tint { background: var(--g50); border-block: 1px solid var(--line); }
@@ -568,9 +739,14 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 
 /* hours */
 .hours-block { scroll-margin-top: calc(var(--header-h) + var(--rail-h) + 12px); }
-.hours { display: grid; gap: 6px; }
+.hours { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+/* minmax(0,1fr) keeps the implicit column at the panel width: in French the
+   "Aujourd'hui" row's min-content is wider than the column and used to push
+   every row 42px past the panel. Wrapping lets a long day name drop a line
+   instead of widening the page. */
 .hours__row {
-  display: flex; align-items: center; justify-content: space-between; gap: var(--sp3);
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: var(--sp3);
   padding: 10px 14px; border-radius: var(--r-sm);
   background: var(--white); border: 1px solid var(--line);
   font-size: 15px;

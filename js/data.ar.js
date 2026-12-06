@@ -7,7 +7,12 @@ window.MENU_PACKS["ar"] = {
   ui: {
     splashWelcome: "مرحبًا بكم في ميغا بيتزا تمنغست",
     splashSub: "بيتزا ساخنة، حلويات لذيذة ومشروبات منعشة في قلب تمنغست",
-    splashEnter: "ادخل إلى القائمة",
+    splashMenu: "قائمة الطعام",
+    splashMenuSub: "صور وأسعار وكل القائمة",
+    splashOrder: "أطلب",
+    splashOrderSub: "اختر أطباقك المفضلة واطلب عبر واتساب",
+    viewToMenu: "قائمة الطعام",
+    viewToOrder: "أطلب",
     splashLangLabel: "اختر لغتك",
     navMenu: "القائمة",
     navSearch: "ابحث في القائمة…",

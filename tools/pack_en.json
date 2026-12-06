@@ -7,7 +7,12 @@
  "ui": {
   "splashWelcome": "Welcome to Mega Pizza Tamanghasset",
   "splashSub": "Hot pizzas, sweet treats & fresh drinks in the heart of Tamanrasset",
-  "splashEnter": "Enter the Menu",
+  "splashMenu": "Browse the Menu",
+  "splashMenuSub": "Pictures, prices and the whole list",
+  "splashOrder": "Order Now",
+  "splashOrderSub": "Pick your favourites and order on WhatsApp",
+  "viewToMenu": "Gallery",
+  "viewToOrder": "Order",
   "splashLangLabel": "Choose your language",
   "navMenu": "Menu",
   "navSearch": "Search the menu…",

@@ -15,12 +15,14 @@
   var CART_KEY = "mpizza:cart:v1";
   var LANG_KEY = "mpizza:lang";
   var SEEN_KEY = "mpizza:seen";
+  var VIEW_KEY = "mpizza:view";
   var SECTION_EMOJI = { pizza: "🍕", fast: "🌮", sweets: "🍰", desserts: "🧁", drinks: "🥤" };
 
   var pack = null;
   var cart = loadCart();
   var searchQuery = "";
   var activeChip = null;
+  var view = "order";          // "order" = list + cart, "menu" = picture gallery
   var spySuspended = 0;      // timestamp until which scroll-spy stays quiet
   var spyTimer = null;
   var chromeHidden = false;  // top chrome (header + rail) currently slid away
@@ -61,7 +63,7 @@
 
     applyUiStrings();
     renderRail();
-    renderSections();
+    renderMenu();
     renderHours();
     renderContact();
     renderCart();
@@ -97,6 +99,39 @@
     $("#footRights").textContent = "© 2026 Mega Pizza Tamanghasset. " + ui("footRights");
     $("#toTop").setAttribute("aria-label", ui("backTop"));
     $("#drawerClose").setAttribute("aria-label", ui("close"));
+
+    // two-view controls: splash chooser, hero switch, ⋮ menu entry
+    $("#splashMenuText").textContent = ui("splashMenu");
+    $("#splashMenuSub").textContent = ui("splashMenuSub");
+    $("#splashOrderText").textContent = ui("splashOrder");
+    $("#splashOrderSub").textContent = ui("splashOrderSub");
+    $("#viewMenuLbl").textContent = ui("viewToMenu");
+    $("#viewOrderLbl").textContent = ui("viewToOrder");
+    var pair = ui("viewToMenu") + " / " + ui("viewToOrder");
+    $("#viewSwitch").setAttribute("aria-label", pair);
+    $("#splashChoices").setAttribute("aria-label", pair);
+    updateViewUi();
+  }
+
+  var ICON_GALLERY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.8"/><path d="m4 17 4.5-4.5a2 2 0 0 1 2.8 0L16 17"/><path d="m14 14 1.8-1.8a2 2 0 0 1 2.8 0L21 14.5"/></svg>';
+  var ICON_CART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.6 8.4a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.6L5.4 4H3"/><circle cx="10" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>';
+
+  function targetView() { return view === "menu" ? "order" : "menu"; }
+
+  /* paints the pressed state of the hero switch and rewrites the ⋮ entry,
+     which always offers the view you are NOT currently in */
+  function updateViewUi() {
+    var m = $("#viewMenuBtn"), o = $("#viewOrderBtn");
+    if (m) m.setAttribute("aria-pressed", String(view === "menu"));
+    if (o) o.setAttribute("aria-pressed", String(view === "order"));
+    var mv = $("#moreView");
+    if (mv) {
+      var to = targetView();
+      var key = to === "menu" ? "viewToMenu" : "viewToOrder";
+      mv.innerHTML = (to === "menu" ? ICON_GALLERY : ICON_CART) +
+        '<span id="moreViewLbl">' + escapeHtml(ui(key)) + "</span>";
+      mv.setAttribute("aria-label", ui(key));
+    }
   }
 
   function waLink(text) {
@@ -111,16 +146,16 @@
              .replace(/ميغا بيتزا تمنغست/g, "<em>ميغا بيتزا تمنغست</em>");
     $("#splashWelcome").innerHTML = txt;
     $("#splashSub").textContent = ui("splashSub");
-    $("#splashEnterText").textContent = ui("splashEnter");
     $("#splashLangs").setAttribute("aria-label", ui("splashLangLabel"));
     $$("#splashLangs .lang-btn").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === (document.documentElement.lang)));
     });
   }
 
-  function hideSplash() {
+  function hideSplash(v) {
     var sp = $("#splash");
     if (!sp || sp.hidden) return;
+    if (v === "menu" || v === "order") setView(v);
     sp.classList.add("is-leaving");
     try { sessionStorage.setItem(SEEN_KEY, "1"); } catch (e) {}
     setTimeout(function () { sp.hidden = true; document.body.style.overflow = ""; }, 480);
@@ -136,7 +171,9 @@
       return;
     }
     document.body.style.overflow = "hidden";
-    $("#splashEnter").addEventListener("click", hideSplash);
+    // the two entry points: the picture gallery, or the ordering list
+    $("#splashMenu").addEventListener("click", function () { hideSplash("menu"); });
+    $("#splashOrder").addEventListener("click", function () { hideSplash("order"); });
     $$("#splashLangs .lang-btn").forEach(function (b) {
       b.addEventListener("click", function () { setLang(b.dataset.lang); });
     });
@@ -295,6 +332,11 @@
 
   /* mode: "open" (search results must all be visible) or "default" */
   function syncCatOpen(mode) {
+    // the picture view never collapses: every tile has to be on screen
+    if (view === "menu") {
+      $$(".cat-block").forEach(function (b) { setCatOpen(b, true); });
+      return;
+    }
     $$(".cat-block").forEach(function (b) {
       setCatOpen(b, mode === "open" ? true : isWide());
     });
@@ -365,6 +407,182 @@
       });
       root.appendChild(sec);
     });
+  }
+
+  /* -------- the second presentation -------------------------------
+     Same pack, same ids, same rail, same search: only the card changes.
+     The gallery is a browse-only view (no cart), so it renders its own
+     picture cards and never collapses a category.                  */
+  function renderMenu() {
+    if (view === "menu") renderGallery();
+    else renderSections();
+  }
+
+  function renderGallery() {
+    var root = $("#sectionsRoot");
+    root.innerHTML = "";
+    var art = window.MP_ART;
+
+    ["pizza", "fast", "sweets", "desserts", "drinks"].forEach(function (secId) {
+      var cats = pack.categories.filter(function (c) { return c.section === secId; });
+      if (!cats.length) return;
+      var items = pack.items.filter(function (i) { return i.section === secId; });
+      if (!items.length) return;
+
+      var sec = document.createElement("section");
+      sec.className = "section-block";
+      sec.id = "section-" + secId;
+
+      var head = document.createElement("div");
+      head.className = "section-head";
+      head.id = "sec-" + secId;
+      head.innerHTML =
+        '<span class="section-emoji" aria-hidden="true">' + SECTION_EMOJI[secId] + "</span>" +
+        "<h2>" + escapeHtml(sectionTitle(secId)) + "</h2>" +
+        '<span class="count">' + items.length + "</span>";
+      sec.appendChild(head);
+
+      cats.forEach(function (c) {
+        var catItems = items.filter(function (i) { return i.cat === c.id; });
+        if (!catItems.length) return;
+
+        var block = document.createElement("div");
+        block.className = "cat-block gcat";
+        block.id = "cat-" + c.id;
+        block.dataset.cat = c.id;
+        block.dataset.open = "true";           // the gallery never collapses
+
+        var h3 = document.createElement("h3");
+        h3.textContent = c.name;
+        block.appendChild(h3);
+
+        var grid = document.createElement("div");
+        grid.className = "grid ggrid";
+        catItems.forEach(function (it, idx) {
+          grid.appendChild(renderGCard(it, art.forCategory(c.id, secId, idx)));
+        });
+        block.appendChild(grid);
+        sec.appendChild(block);
+      });
+      root.appendChild(sec);
+    });
+  }
+
+  function renderGCard(item, artSvg) {
+    var card = document.createElement("article");
+    card.className = "card gcard";
+    card.id = "item-" + item.id;
+    card.dataset.search = (item.name + " " + (item.desc || "") + " " + (item.note || "")).toLowerCase();
+    card.dataset.itemId = item.id;
+
+    var art = document.createElement("div");
+    art.className = "gcard__art";
+    art.setAttribute("aria-hidden", "true");
+    art.innerHTML = artSvg;
+    card.appendChild(art);
+
+    var body = document.createElement("div");
+    body.className = "gcard__body";
+
+    var name = document.createElement("h4");
+    name.className = "card__name";
+    name.textContent = item.name;
+    body.appendChild(name);
+
+    if (item.badges && item.badges.length) {
+      var bl = document.createElement("div");
+      bl.className = "badges";
+      item.badges.forEach(function (b) {
+        var s = document.createElement("span");
+        s.className = "badge badge--" + b;
+        s.textContent = ui("badge" + b.charAt(0).toUpperCase() + b.slice(1)) || b;
+        bl.appendChild(s);
+      });
+      body.appendChild(bl);
+    }
+
+    if (item.desc) {
+      var d = document.createElement("p");
+      d.className = "card__desc";
+      d.textContent = item.desc;
+      body.appendChild(d);
+    }
+    if (item.note) {
+      var n = document.createElement("p");
+      n.className = "card__note";
+      n.textContent = item.note;
+      body.appendChild(n);
+    }
+
+    var foot = document.createElement("div");
+    foot.className = "card__foot gcard__foot";
+
+    var prices = item.prices || {};
+    var sizeKeys = ["L", "XL", "XXL", "XXXL"];
+    var withSizes = sizeKeys.filter(function (k) { return prices[k] != null; });
+
+    if (withSizes.length) {
+      var first = document.createElement("span");
+      first.className = "price";
+      first.innerHTML = fmt(prices[withSizes[0]]) + " <small>" +
+        escapeHtml(ui("priceSuffix")) + "</small>";
+      foot.appendChild(first);
+
+      var sizes = document.createElement("span");
+      sizes.className = "gcard__sizes";
+      sizes.innerHTML = withSizes.map(function (k) {
+        return "<b>" + k + "</b> " + fmt(prices[k]);
+      }).join(" · ");
+      foot.appendChild(sizes);
+    } else if (prices.single != null) {
+      var price = document.createElement("span");
+      price.className = "price";
+      price.innerHTML = fmt(prices.single) + " <small>" + escapeHtml(ui("priceSuffix")) + "</small>";
+      foot.appendChild(price);
+    }
+
+    body.appendChild(foot);
+    card.appendChild(body);
+    return card;
+  }
+
+  /* -------- which presentation is on screen ----------------------- */
+  function detectView() {
+    var qs = new URLSearchParams(location.search).get("view");
+    if (qs === "menu" || qs === "order") return qs;
+    try {
+      var v = sessionStorage.getItem(VIEW_KEY);
+      if (v === "menu" || v === "order") return v;
+    } catch (e) { /* private mode */ }
+    return "order";
+  }
+
+  /* Keeps the URL shareable: the chosen view is always written back as
+     ?view=…, so a copied link reopens the same presentation.         */
+  function syncViewUrl() {
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set("view", view);
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    } catch (e) { /* file:// or old browser — sessionStorage still holds it */ }
+  }
+
+  function setView(next, opts) {
+    next = next === "menu" ? "menu" : "order";
+    opts = opts || {};
+    var changed = next !== view;
+    view = next;
+    document.body.classList.toggle("view-menu", view === "menu");
+    try { sessionStorage.setItem(VIEW_KEY, view); } catch (e) {}
+    syncViewUrl();
+    updateViewUi();
+    if (!changed && !opts.force) return;
+
+    renderMenu();
+    renderCart();
+    syncCatOpen(searchQuery.trim() ? "open" : "default");
+    if (searchQuery.trim()) runSearch();
+    if (opts.scroll) jumpTo("#menu");
   }
 
   function renderCard(item) {
@@ -657,8 +875,10 @@
     $("#barCount").textContent = (ui("itemsCount") || "{n} items").replace("{n}", String(count));
     $("#barTotal").innerHTML = fmt(cartTotal()) + " <small>" + escapeHtml(ui("priceSuffix")) + "</small>";
     var cartBar = $("#cartBar");
-    cartBar.classList.toggle("is-visible", count > 0);
-    document.body.classList.toggle("has-cart", count > 0);   // lifts the jump bar
+    // the picture view has no cart: keep the state, drop the chrome
+    var showBar = count > 0 && view === "order";
+    cartBar.classList.toggle("is-visible", showBar);
+    document.body.classList.toggle("has-cart", showBar);   // lifts the jump bar
     syncCartBarHeight();
     $("#drawerTotal").innerHTML = fmt(cartTotal()) + " <small>" + escapeHtml(ui("priceSuffix")) + "</small>";
 
@@ -833,6 +1053,18 @@
       input.focus({ preventScroll: true });
     });
 
+    // two presentations of the same menu: the hero switch and the ⋮ entry
+    $("#viewMenuBtn").addEventListener("click", function () {
+      setView("menu", { scroll: true });
+    });
+    $("#viewOrderBtn").addEventListener("click", function () {
+      setView("order", { scroll: true });
+    });
+    $("#moreView").addEventListener("click", function () {
+      closeMoreMenu();
+      setView(targetView(), { scroll: true });
+    });
+
     // lang menu
     $("#langToggle").addEventListener("click", function (e) {
       e.stopPropagation();
@@ -916,6 +1148,8 @@
       document.body.innerHTML = "<p style='padding:40px;font-family:sans-serif'>Language data failed to load.</p>";
       return;
     }
+    view = detectView();
+    document.body.classList.toggle("view-menu", view === "menu");
     initChrome();
     initJumpBar();
     setLang(detectLang());

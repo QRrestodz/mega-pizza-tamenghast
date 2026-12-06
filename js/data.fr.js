@@ -7,7 +7,12 @@ window.MENU_PACKS["fr"] = {
   ui: {
     splashWelcome: "Bienvenue à Mega Pizza Tamanghasset",
     splashSub: "Pizzas chaudes, douceurs et boissons fraîches au cœur de Tamanrasset",
-    splashEnter: "Voir le menu",
+    splashMenu: "Voir la carte",
+    splashMenuSub: "Photos, prix et toute la carte",
+    splashOrder: "Commander",
+    splashOrderSub: "Choisissez vos favoris et commandez sur WhatsApp",
+    viewToMenu: "Galerie",
+    viewToOrder: "Commander",
     splashLangLabel: "Choisissez votre langue",
     navMenu: "Menu",
     navSearch: "Rechercher dans le menu…",
