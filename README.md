@@ -58,7 +58,7 @@ tools/build.py            ← validates + emits js/data.<lang>.js
   used for `tel:` links (contact cards, footer, call sheet). There is **no
   WhatsApp number anywhere on the site**.
 - Email: `megapizza.tamanghasset@gmail.com`
-- Hours: **every day 11:30 – 00:00 (midnight)**
+- Hours: Mon–Thu, Sat, Sun **11:30 – 00:00 (midnight)** · **Fri 16:00–23:30**
 - Facebook / Instagram links as provided.
 - Map: `https://maps.app.goo.gl/Jmvxi15458SwuRvGA` (coords 22.792492, 5.525557).
 
