@@ -1,57 +1,27 @@
 {
  "code": "ar",
  "meta": {
-  "title": "ميغا بيتزا تمنغست — قائمة البيتزا والحلويات والمشروبات",
-  "description": "اكتشف قائمة ميغا بيتزا تمنغست في تمنغست: بيتزا طازجة، حلويات لذيذة ومشروبات منعشة، مع الأسعار بالدينار وطلب سريع عبر واتساب."
+  "title": "ميغا بيتزا تمنغست — القائمة والأسعار (دج)",
+  "description": "قائمة ميغا بيتزا تمنغست كاملة: بيتزا بالصلصة الحمراء والبيضاء بأربعة أحجام، سوفليه، تاكو، مشاوي، دجاج مقلي وسلطة. الأسعار بالدينار الجزائري. اتصل للطلب."
  },
  "ui": {
   "splashWelcome": "مرحبًا بكم في ميغا بيتزا تمنغست",
-  "splashSub": "بيتزا ساخنة، حلويات لذيذة ومشروبات منعشة في قلب تمنغست",
+  "splashSub": "بيتزا ساخنة ومشاوي وسلطة في قلب تمنغست",
   "splashMenu": "قائمة الطعام",
-  "splashMenuSub": "صور وأسعار وكل القائمة",
-  "splashOrder": "أطلب",
-  "splashOrderSub": "اختر أطباقك المفضلة واطلب عبر واتساب",
-  "viewToMenu": "قائمة الطعام",
-  "viewToOrder": "أطلب",
+  "splashMenuSub": "الأسعار والأحجام والقائمة كاملة",
   "splashLangLabel": "اختر لغتك",
   "navMenu": "القائمة",
   "navSearch": "ابحث في القائمة…",
-  "navCart": "السلة",
   "navContact": "اتصل بنا",
   "navHours": "أوقات العمل",
-  "secPizza": "البيتزا",
-  "secFast": "سوفليه وتاكوس",
-  "secSweets": "الحلويات",
-  "secDesserts": "الكيك والحلويات",
-  "secDrinks": "المشروبات",
-  "searchPlaceholder": "ابحث عن بيتزا، حلويات، مشروبات…",
+  "secPizza": "بيتزا",
+  "secFast": "سوفليه وتاكو",
+  "searchPlaceholder": "ابحث عن بيتزا، تاكو، مشاوي…",
   "noResults": "لا توجد أطباق مطابقة لبحثك.",
   "priceSuffix": "دج",
   "badgeSpicy": "حار",
   "badgePopular": "الأكثر طلبًا",
   "soldOut": "نفدت الكمية",
-  "addToCart": "أضف",
-  "chooseSize": "اختر الحجم",
-  "added": "تمت الإضافة ✓",
-  "cartTitle": "طلبك",
-  "cartEmpty": "سلتك فارغة.",
-  "cartEmptyHint": "أضف أطباقًا من القائمة لتصلك عبر واتساب.",
-  "cartTotal": "المجموع",
-  "cartCheckout": "اطلب عبر واتساب",
-  "cartClear": "إفراغ السلة",
-  "cartRemove": "إزالة",
-  "orderName": "الاسم",
-  "orderNamePh": "اسمك",
-  "orderPhone": "الهاتف",
-  "orderPhonePh": "رقم هاتفك",
-  "orderNotes": "ملاحظات",
-  "orderNotesPh": "الحساسية، عنوان التوصيل…",
-  "orderSend": "إرسال الطلب",
-  "orderHeader": "طلب جديد — ميغا بيتزا تمنغست",
-  "orderTotalLabel": "المجموع",
-  "orderInvalid": "يرجى إدخال اسمك ورقم هاتفك.",
-  "orderEmpty": "سلتك فارغة.",
-  "orderSuccess": "تم فتح الطلب في واتساب — اضغط إرسال للتأكيد.",
   "mapEyebrow": "الموقع",
   "mapTitle": "موقعنا",
   "mapGetDirections": "احصل على الاتجاهات",
@@ -78,7 +48,7 @@
   "contactEmail": "البريد الإلكتروني",
   "contactAddress": "العنوان",
   "contactAddressValue": "سرسوف، تمنغست، الجزائر",
-  "tagline": "بيتزا · حلويات · مشروبات",
+  "tagline": "بيتزا · مشاوي · سلطة",
   "footRights": "جميع الحقوق محفوظة.",
   "backTop": "العودة إلى الأعلى",
   "langLabel": "اللغة",
@@ -86,1134 +56,223 @@
   "brandName": "ميغا بيتزا تمنغست",
   "heroBadge": "مفتوح اليوم · تمنغست",
   "heroTitle": "القائمة الكاملة لـ<em>ميغا بيتزا</em>",
-  "heroSub": "بيتزا بأربعة أحجام، سوفليه، تاكو، وافل، كيك ومشروبات طازجة — جميع الأسعار بالدينار الجزائري.",
+  "heroSub": "بيتزا بالصلصة الحمراء والبيضاء بأربعة أحجام، سوفليه، تاكو، مشاوي وسلطة — جميع الأسعار بالدينار الجزائري.",
   "ctaMenu": "تصفح القائمة",
-  "ctaWhats": "اطلب عبر واتساب",
-  "whatsappHello": "مرحبًا ميغا بيتزا تمنغست! أود أن أطلب:",
-  "footBlurb": "بيتزا وسوفليه وتاكو وحلويات ومشروبات في قلب تمنغست.",
+  "footBlurb": "بيتزا وسوفليه وتاكو ومشاوي وسلطة في قلب تمنغست.",
   "footPrice": "جميع الأسعار بالدينار الجزائري (دج).",
-  "footCredit": "تم الإنشاء بواسطة",
   "navSearchLabel": "بحث",
- "navMore": "المزيد",
+  "navMore": "المزيد",
   "itemsCount": "{n} صنف",
   "jumpLoc": "الخريطة",
-  "jumpTop": "أعلى"
+  "jumpTop": "أعلى",
+  "secMains": "أطباق رئيسية",
+  "secChicken": "دجاج مقلي",
+  "secSides": "سلطة وأطباق جانبية",
+  "callBtn": "اتصل للطلب",
+  "callSheetTitle": "اتصل للطلب",
+  "callSheetSub": "اختر رقماً للتواصل مع المطعم"
  },
  "categories": {
-  "base-creme-fraiche": "بيتزا بالكريمة",
-  "base-sauce-pizza": "بيتزا بالصلصة",
-  "pizza-speciale": "بيتزا خاصة",
-  "menu-supplements-extra-topping": "إضافات البيتزا",
+  "red-sauce": "بيتزا الصلصة الحمراء",
+  "white-sauce": "بيتزا الصلصة البيضاء",
+  "multi": "بيتزا أقسام متعددة",
   "souffle": "سوفليه",
-  "tacos": "تاكوس",
-  "extras": "إضافات",
-  "kabalino": "كبالينو",
-  "add-ons-kabalino": "الإضافات",
-  "sweet-koshari": "كشري حلو",
-  "om-ali": "ام علي",
-  "mahalabia": "مهلبية",
-  "mudallaa": "مدلعة",
-  "sultana": "السلطانة",
-  "kikat-ahmed": "كيكة احمد",
-  "happy-cake": "هابي كيك",
-  "rice-pudding": "ارز بلبن",
-  "imbalia": "امبالية",
-  "cake-boom": "كيك بوم",
-  "qashtouta": "قشطوطة",
-  "faz3at-el-haram": "فزعة الهرم",
-  "gaufres-waffles": "وافل",
-  "crepes": "كريب",
-  "pancakes": "بان كيك",
-  "bubble-waffle": "وافل فقاعي",
-  "cheesecake": "تشيز كيك",
-  "tiramisu": "تيراميسو",
-  "salade-de-fruits": "سلطة فواكه",
-  "gateaux-patisserie": "كيك ومعجنات",
-  "milkshake": "ميلك شيك",
-  "mousse": "موس",
-  "brownies": "براونيز",
-  "mojito": "موهيتو",
-  "cafe": "قهوة",
-  "cocktails": "كوكتيلات",
-  "frappuccino": "فرابتشينو",
-  "jus-solo": "عصائر فردية",
-  "boisson-chaude": "مشروبات ساخنة",
-  "the": "شاي",
-  "boissons": "مشروبات"
+  "tacos": "تاكو",
+  "grills": "مشاوي ولحوم",
+  "platters": "أطباق ميغا جريل",
+  "gratins": "غراتان",
+  "fried": "دجاج مقلي",
+  "salads": "سلطة وأطباق جانبية"
  },
  "items": {
-  "kabalino--kabalino-plain": {
-   "name": "كبالينو سادة"
+  "red-sauce--margherita": {
+   "name": "مارغريتا"
   },
-  "kabalino--kabalino-banana-caramel": {
-   "name": "كبالينو موز وكراميل"
+  "red-sauce--vegetarian": {
+   "name": "نباتية"
   },
-  "kabalino--kabalino-chocolate": {
-   "name": "كبالينو شيكولاتة"
-  },
-  "kabalino--kabalino-oreo-chocolate": {
-   "name": "كبالينو اوريو شيكولا"
-  },
-  "kabalino--kabalino-white-chocolate": {
-   "name": "كبالينو شيكولا بيضاء"
-  },
-  "kabalino--kabalino-banana-white-chocolate": {
-   "name": "كبالينو موز وشيكولاتة بيضاء"
-  },
-  "add-ons-kabalino--add-on-pistachio": {
-   "name": "إضافة بستاش"
-  },
-  "add-ons-kabalino--add-on-chocolate": {
-   "name": "إضافة شيكولا"
-  },
-  "add-ons-kabalino--add-on-white-chocolate": {
-   "name": "إضافة شيكولا بيضاء"
-  },
-  "add-ons-kabalino--add-on-oreo": {
-   "name": "إضافة اوريو"
-  },
-  "add-ons-kabalino--add-on-banana": {
-   "name": "إضافة موز"
-  },
-  "add-ons-kabalino--add-on-strawberry": {
-   "name": "إضافة فراولة"
-  },
-  "add-ons-kabalino--add-on-fruits": {
-   "name": "إضافة فواكه"
-  },
-  "add-ons-kabalino--add-on-mango": {
-   "name": "إضافة مانجا"
-  },
-  "add-ons-kabalino--add-on-mixed-nuts": {
-   "name": "إضافة مكسرات"
-  },
-  "add-ons-kabalino--add-on-caramel": {
-   "name": "إضافة كراميل"
-  },
-  "add-ons-kabalino--add-on-lotus": {
-   "name": "إضافة لوتس"
-  },
-  "sweet-koshari--sweet-koshari-chocolate": {
-   "name": "كشري حلو شيكولاتة"
-  },
-  "sweet-koshari--sweet-koshari-white-chocolate": {
-   "name": "كشري حلو شيكولاتة بيضاء"
-  },
-  "sweet-koshari--sweet-koshari-oreo-chocolate": {
-   "name": "كشري حلو اوريو شيكولاتة"
-  },
-  "sweet-koshari--sweet-koshari-pistachio": {
-   "name": "كشري حلو بستاشيو"
-  },
-  "sweet-koshari--sweet-koshari-lotus": {
-   "name": "كشري حلو لوتس"
-  },
-  "sweet-koshari--sweet-koshari-caramel": {
-   "name": "كشري حلو كراميل"
-  },
-  "sweet-koshari--sweet-koshari-mix-lotus-chocolate-pistachio": {
-   "name": "كشري حلو ميكس (لوتس شيكولاتة بستاشيو)"
-  },
-  "sweet-koshari--sweet-koshari-chocolate-pistachio": {
-   "name": "كشري حلو شيكولا بستاشيو"
-  },
-  "sweet-koshari--sweet-koshari-banana-white-chocolate": {
-   "name": "كشري حلو موز وشيكولاتة بيضاء"
-  },
-  "sweet-koshari--sweet-koshari-mango": {
-   "name": "كشري حلو مانجا"
-  },
-  "sweet-koshari--sweet-koshari-fruits": {
-   "name": "كشري حلو فواكه"
-  },
-  "om-ali--om-ali-mixed-nuts": {
-   "name": "ام علي مكسرات"
-  },
-  "om-ali--om-ali-caramel": {
-   "name": "ام علي كراميل"
-  },
-  "om-ali--om-ali-lotus": {
-   "name": "ام علي لوتس"
-  },
-  "om-ali--om-ali-pistachio": {
-   "name": "ام علي بستاشيو"
-  },
-  "om-ali--om-ali-chocolate": {
-   "name": "ام علي شيكولاتة"
-  },
-  "om-ali--om-ali-white-chocolate": {
-   "name": "ام علي شيكولاتة بيضاء"
-  },
-  "om-ali--om-ali-oreo-chocolate": {
-   "name": "ام علي اوريو شيكولاتة"
-  },
-  "om-ali--om-ali-mix-lotus-chocolate-pistachio": {
-   "name": "ام علي ميكس (لوتس شيكولاتة بستاشيو)"
-  },
-  "om-ali--om-ali-chocolate-pistachio": {
-   "name": "ام علي شيكولا بستاشيو"
-  },
-  "mahalabia--mahalabia-plain": {
-   "name": "مهلبية سادة"
-  },
-  "mahalabia--mahalabia-lotus": {
-   "name": "مهلبية لوتس"
-  },
-  "mahalabia--mahalabia-pistachio": {
-   "name": "مهلبية بستاشيو"
-  },
-  "mahalabia--mahalabia-chocolate": {
-   "name": "مهلبية شيكولاتة"
-  },
-  "mahalabia--mahalabia-mixed-nuts": {
-   "name": "مهلبية مكسرات"
-  },
-  "mudallaa--mudallaa-caramel": {
-   "name": "مدلعة كراميل"
-  },
-  "mudallaa--mudallaa-lotus": {
-   "name": "مدلعة لوتس"
-  },
-  "mudallaa--mudallaa-pistachio": {
-   "name": "مدلعة بستاشيو"
-  },
-  "mudallaa--mudallaa-chocolate": {
-   "name": "مدلعة شيكولاتة"
-  },
-  "mudallaa--mudallaa-white-chocolate": {
-   "name": "مدلعة شيكولاتة بيضاء"
-  },
-  "mudallaa--mudallaa-oreo-chocolate": {
-   "name": "مدلعة اوريو شيكولاتة"
-  },
-  "mudallaa--mudallaa-banana-white-chocolate": {
-   "name": "مدلعة موز وشيكولاتة بيضاء"
-  },
-  "mudallaa--mudallaa-strawberry": {
-   "name": "مدلعة فراولة"
-  },
-  "mudallaa--mudallaa-chocolate-pistachio": {
-   "name": "مدلعة شيكولا بستاشيو"
-  },
-  "mudallaa--mudallaa-mixed-nuts": {
-   "name": "مدلعة مكسرات"
-  },
-  "mudallaa--mudallaa-chocolate-pistachio-2nd-listing": {
-   "name": "مدلعة شيكولا بستاشي"
-  },
-  "sultana--sultana-chocolate": {
-   "name": "السلطانة شيكولاتة"
-  },
-  "sultana--sultana-oreo-chocolate": {
-   "name": "السلطانة اوريو شيكولاتة"
-  },
-  "sultana--sultana-mixed-nuts": {
-   "name": "السلطانة مكسرات"
-  },
-  "sultana--sultana-banana-white-chocolate": {
-   "name": "السلطانة موز شيكولاتة بيضاء"
-  },
-  "sultana--sultana-pistachio": {
-   "name": "السلطانة بستاشيو"
-  },
-  "sultana--sultana-lotus": {
-   "name": "السلطانة لوتس"
-  },
-  "sultana--sultana-mix-chocolate-pistachio-lotus": {
-   "name": "السلطانة ميكس شيكولا بستاشيو لوتس"
-  },
-  "sultana--sultana-chocolate-pistachio": {
-   "name": "السلطانة شيكولا بستاشيو"
-  },
-  "sultana--sultana-ice-cream": {
-   "name": "السلطانة ايس كريم"
-  },
-  "sultana--sultana-fruits": {
-   "name": "السلطانة فواكه"
-  },
-  "sultana--sultana-mango": {
-   "name": "السلطانة مانجا"
-  },
-  "kikat-ahmed--kikat-ahmed-chocolate": {
-   "name": "كيكة احمد شيكولاتة"
-  },
-  "kikat-ahmed--kikat-ahmed-oreo-chocolate": {
-   "name": "كيكة احمد اوريو شيكولاتة"
-  },
-  "kikat-ahmed--kikat-ahmed-pistachio": {
-   "name": "كيكة احمد بستاشيو"
-  },
-  "kikat-ahmed--kikat-ahmed-banana-white-chocolate": {
-   "name": "كيكة احمد موز شيكولاتة بيضاء"
-  },
-  "kikat-ahmed--kikat-ahmed-strawberry": {
-   "name": "كيكة احمد فراولة"
-  },
-  "kikat-ahmed--kikat-ahmed-fruits": {
-   "name": "كيكة احمد فواكه"
-  },
-  "happy-cake--happy-cake-chocolate": {
-   "name": "هابي كيك شيكولاتة"
-  },
-  "happy-cake--happy-cake-pistachio": {
-   "name": "هابي كيك بستاشيو"
-  },
-  "happy-cake--happy-cake-chocolate-pistachio": {
-   "name": "هابي كيك شيكولا بستاشيو"
-  },
-  "happy-cake--happy-cake-mix": {
-   "name": "هابي كيك ميكس"
-  },
-  "happy-cake--happy-cake-oreo-chocolate": {
-   "name": "هابي كيك اوريو شيكولاتة"
-  },
-  "happy-cake--happy-cake-banana-white-chocolate": {
-   "name": "هابي كيك موز وشيكولاتة بيضاء"
-  },
-  "happy-cake--happy-cake-fruits": {
-   "name": "هابي كيك فواكه"
-  },
-  "rice-pudding--rice-pudding-plain": {
-   "name": "ارز بلبن سادة"
-  },
-  "rice-pudding--rice-pudding-ice-cream": {
-   "name": "ارز بلبن ايس كريم"
-  },
-  "rice-pudding--rice-pudding-mixed-nuts": {
-   "name": "ارز بلبن مكسرات"
-  },
-  "rice-pudding--rice-pudding-pistachio": {
-   "name": "ارز بلبن بستاشيو"
-  },
-  "rice-pudding--rice-pudding-chocolate": {
-   "name": "ارز بلبن شيكولاتة"
-  },
-  "rice-pudding--rice-pudding-white-chocolate": {
-   "name": "ارز بلبن شيكولاتة بيضاء"
-  },
-  "rice-pudding--rice-pudding-lotus": {
-   "name": "ارز بلبن لوتس"
-  },
-  "rice-pudding--rice-pudding-oreo-chocolate": {
-   "name": "ارز بلبن اوريو شيكولاتة"
-  },
-  "rice-pudding--rice-pudding-mix-lotus-nutella-pistachio": {
-   "name": "ارز بلبن ميكس (لوتس نوتيلا بستاشيو)"
-  },
-  "rice-pudding--rice-pudding-chocolate-pistachio": {
-   "name": "ارز بلبن شيكولا بستاشيو"
-  },
-  "rice-pudding--rice-pudding-mango": {
-   "name": "ارز بلبن مانجا"
-  },
-  "rice-pudding--rice-pudding-fruits": {
-   "name": "ارز بلبن فواكه"
-  },
-  "imbalia--imbalia-plain": {
-   "name": "امبالية سادة"
-  },
-  "imbalia--imbalia-mixed-nuts": {
-   "name": "امبالية مكسرات"
-  },
-  "imbalia--imbalia-chocolate": {
-   "name": "امبالية شيكولاتة"
-  },
-  "imbalia--imbalia-white-chocolate": {
-   "name": "امبالية شيكولاتة بيضاء"
-  },
-  "imbalia--imbalia-lotus": {
-   "name": "امبالية لوتس"
-  },
-  "imbalia--imbalia-pistachio": {
-   "name": "امبالية بستاشيو"
-  },
-  "imbalia--imbalia-caramel": {
-   "name": "امبالية كراميل"
-  },
-  "imbalia--imbalia-oreo-chocolate": {
-   "name": "امبالية اوريو شيكولاتة"
-  },
-  "imbalia--imbalia-chocolate-pistachio": {
-   "name": "امبالية شيكولا بستاشيو"
-  },
-  "imbalia--imbalia-mix-lotus-nutella-pistachio": {
-   "name": "امبالية ميكس (لوتس نوتيلا بستاشيو)"
-  },
-  "imbalia--imbalia-banana-white-chocolate": {
-   "name": "امبالية موز شيكولاتة بيضاء"
-  },
-  "imbalia--imbalia-strawberry": {
-   "name": "امبالية فراولة"
-  },
-  "imbalia--imbalia-fruits": {
-   "name": "امبالية فواكه"
-  },
-  "imbalia--imbalia-mango": {
-   "name": "امبالية مانجا"
-  },
-  "cake-boom--cake-boom-chocolate": {
-   "name": "كيك بوم شيكولاتة"
-  },
-  "cake-boom--cake-boom-white-chocolate": {
-   "name": "كيك بوم شيكولاتة بيضاء"
-  },
-  "cake-boom--cake-boom-oreo-chocolate": {
-   "name": "كيك بوم اوريو شيكولا"
-  },
-  "cake-boom--cake-boom-caramel": {
-   "name": "كيك بوم كراميل"
-  },
-  "cake-boom--cake-boom-pistachio": {
-   "name": "كيك بوم بستاشيو"
-  },
-  "cake-boom--cake-boom-strawberry": {
-   "name": "كيك بوم فراولة"
-  },
-  "cake-boom--cake-boom-banana-white-chocolate": {
-   "name": "كيك بوم موز وشيكولاتة بيضاء"
-  },
-  "cake-boom--cake-boom-mix": {
-   "name": "كيك بوم ميكس"
-  },
-  "cake-boom--cake-boom-chocolate-pistachio": {
-   "name": "كيك بوم شيكولا بستاشيو"
-  },
-  "cake-boom--cake-boom-fruits": {
-   "name": "كيك بوم فواكه"
-  },
-  "cake-boom--cake-boom-lotus": {
-   "name": "كيك بوم لوتس"
-  },
-  "cake-boom--cake-boom-mixed-nuts": {
-   "name": "كيك بوم مكسرات"
-  },
-  "cake-boom--cake-boom-mango": {
-   "name": "كيك بوم مانجا"
-  },
-  "qashtouta--qashtouta-plain": {
-   "name": "قشطوطة سادة"
-  },
-  "qashtouta--qashtouta-mixed-nuts": {
-   "name": "قشطوطة مكسرات"
-  },
-  "qashtouta--qashtouta-chocolate": {
-   "name": "قشطوطة شيكولاتة"
-  },
-  "qashtouta--qashtouta-white-chocolate": {
-   "name": "قشطوطة شيكولاتة بيضاء"
-  },
-  "qashtouta--qashtouta-lotus": {
-   "name": "قشطوطة لوتس"
-  },
-  "qashtouta--qashtouta-pistachio": {
-   "name": "قشطوطة بستاشيو"
-  },
-  "qashtouta--qashtouta-caramel": {
-   "name": "قشطوطة كراميل"
-  },
-  "qashtouta--qashtouta-oreo-chocolate": {
-   "name": "قشطوطة اوريو شيكولاتة"
-  },
-  "qashtouta--qashtouta-mix-lotus-chocolate-pistachio": {
-   "name": "قشطوطة ميكس (لوتس شيكولا بستاشيو)"
-  },
-  "qashtouta--qashtouta-chocolate-pistachio": {
-   "name": "قشطوطة شيكولا بستاشيو"
-  },
-  "qashtouta--qashtouta-banana-white-chocolate": {
-   "name": "قشطوطة موز شيكولاتة بيضاء"
-  },
-  "qashtouta--qashtouta-strawberry": {
-   "name": "قشطوطة فراولة"
-  },
-  "qashtouta--qashtouta-mango": {
-   "name": "قشطوطة مانجا"
-  },
-  "qashtouta--qashtouta-fruits": {
-   "name": "قشطوطة فواكه"
-  },
-  "faz3at-el-haram--faz3at-el-haram": {
-   "name": "فزعة الهرم"
-  },
-  "faz3at-el-haram--riyadh-cake": {
-   "name": "كيكة الرياض"
-  },
-  "faz3at-el-haram--dubai-cake": {
-   "name": "كيك دبي"
-  },
-  "faz3at-el-haram--fraulita": {
-   "name": "فراوليتا"
-  },
-  "faz3at-el-haram--crepe-cup": {
-   "name": "كاب كريب"
-  },
-  "gaufres-waffles--gaufres-sucette": {
-   "name": "وافل سوسيت"
-  },
-  "gaufres-waffles--gaufres-nutella": {
-   "name": "وافل نوتيلا"
-  },
-  "gaufres-waffles--gaufres-fruits": {
-   "name": "وافل فواكه",
-   "note": "فواكه واحدة من اختيارك"
-  },
-  "gaufres-waffles--mixte-fruits": {
-   "name": "وافل ميكس فواكه"
-  },
-  "gaufres-waffles--gaufres-princesse": {
-   "name": "وافل الأميرة",
-   "note": "شوكولاتة واحدة من اختيارك"
-  },
-  "gaufres-waffles--gaufres-delicieuse": {
-   "name": "وافل اللذيذة",
-   "note": "مكسرات"
-  },
-  "gaufres-waffles--gaufres-reine": {
-   "name": "وافل الملكة",
-   "note": "فواكه واحدة من اختيارك"
-  },
-  "gaufres-waffles--gaufres-sultana": {
-   "name": "وافل السلطانة",
-   "note": "فستق"
-  },
-  "gaufres-waffles--gaufres-mega": {
-   "name": "وافل ميغا"
-  },
-  "crepes--crepe-nutella": {
-   "name": "كريب نوتيلا"
-  },
-  "crepes--crepe-banane": {
-   "name": "كريب موز"
-  },
-  "crepes--crepe-fruits-de-saison": {
-   "name": "كريب فواكه موسمية",
-   "note": "فواكتان"
-  },
-  "crepes--crepe-princesse": {
-   "name": "كريب الأميرة",
-   "note": "شوكولاتة واحدة من اختيارك"
-  },
-  "crepes--crepe-delicieuse": {
-   "name": "كريب اللذيذة",
-   "note": "مكسرات"
-  },
-  "crepes--crepe-reine": {
-   "name": "كريب الملكة",
-   "note": "فيريرو أو رافائيلو"
-  },
-  "crepes--crepe-sultana": {
-   "name": "كريب السلطانة",
-   "note": "فستق"
-  },
-  "crepes--crepe-mega": {
-   "name": "كريب ميغا"
-  },
-  "pancakes--pancake-nutella": {
-   "name": "بان كيك نوتيلا"
-  },
-  "pancakes--pancake-fruits": {
-   "name": "بان كيك فواكه",
-   "note": "موز / فراولة / أناناس"
-  },
-  "pancakes--pancake-mixte-fruits": {
-   "name": "بان كيك ميكس فواكه",
-   "note": "فواكتان"
-  },
-  "pancakes--pancake-bueno": {
-   "name": "بان كيك بيونو"
-  },
-  "pancakes--pancake-oreo": {
-   "name": "بان كيك اوريو"
-  },
-  "pancakes--pancake-ferrero": {
-   "name": "بان كيك فيريرو"
-  },
-  "pancakes--pancake-constantinoise": {
-   "name": "بان كيك قسنطينية",
-   "note": "عسل"
-  },
-  "pancakes--pancake-mega": {
-   "name": "بان كيك ميغا"
-  },
-  "bubble-waffle--bubble-waffle-nutella": {
-   "name": "وافل فقاعي نوتيلا",
-   "note": "فواكه واحدة من اختيارك"
-  },
-  "bubble-waffle--bubble-waffle-fruits": {
-   "name": "وافل فقاعي فواكه"
-  },
-  "bubble-waffle--bubble-waffle-mixte-fruits": {
-   "name": "وافل فقاعي ميكس فواكه"
-  },
-  "bubble-waffle--bubble-waffle-princesse": {
-   "name": "وافل فقاعي الأميرة",
-   "note": "فواكه واحدة من اختيارك"
-  },
-  "bubble-waffle--bubble-waffle-delicieuse": {
-   "name": "وافل فقاعي اللذيذة",
-   "note": "مكسرات"
-  },
-  "bubble-waffle--bubble-waffle-reine": {
-   "name": "وافل فقاعي الملكة",
-   "note": "فواكه واحدة من اختيارك"
-  },
-  "bubble-waffle--bubble-waffle-sultana": {
-   "name": "وافل فقاعي السلطانة",
-   "note": "فستق"
-  },
-  "bubble-waffle--bubble-waffle-mega": {
-   "name": "وافل فقاعي ميغا"
-  },
-  "cheesecake--cheesecake-chocolat": {
-   "name": "تشيز كيك شوكولاتة"
-  },
-  "cheesecake--cheesecake-fraise": {
-   "name": "تشيز كيك فراولة"
-  },
-  "cheesecake--cheesecake-citron": {
-   "name": "تشيز كيك ليمون"
-  },
-  "cheesecake--cheesecake-djawzia": {
-   "name": "تشيز كيك دجاوية"
-  },
-  "cheesecake--cheesecake-bueno": {
-   "name": "تشيز كيك بيونو"
-  },
-  "cheesecake--cheesecake-oreo": {
-   "name": "تشيز كيك اوريو"
-  },
-  "cheesecake--cheesecake-lotus": {
-   "name": "تشيز كيك لوتس"
-  },
-  "cheesecake--cheesecake-pistache": {
-   "name": "تشيز كيك فستق"
-  },
-  "cheesecake--cheesecake-milka-caramel": {
-   "name": "تشيز كيك ميلكا كراميل"
-  },
-  "cheesecake--cheesecake-ferrero": {
-   "name": "تشيز كيك فيريرو"
-  },
-  "cheesecake--cheesecake-raffaello": {
-   "name": "تشيز كيك رافائيلو"
-  },
-  "cheesecake--cheesecake-du-jour": {
-   "name": "تشيز كيك اليوم"
-  },
-  "tiramisu--tiramisu-simple": {
-   "name": "تيراميسو سادة"
-  },
-  "tiramisu--tiramisu-nutella": {
-   "name": "تيراميسو نوتيلا"
-  },
-  "tiramisu--tiramisu-oreo": {
-   "name": "تيراميسو اوريو"
-  },
-  "tiramisu--tiramisu-pistache": {
-   "name": "تيراميسو فستق"
-  },
-  "tiramisu--tiramisu-mega": {
-   "name": "تيراميسو ميغا"
-  },
-  "salade-de-fruits--salade-de-fruits": {
-   "name": "سلطة فواكه"
-  },
-  "salade-de-fruits--assiette-de-fruits-2-parts": {
-   "name": "طبق فواكه – 2 حصص"
-  },
-  "salade-de-fruits--assiette-de-fruits-4-parts": {
-   "name": "طبق فواكه – 4 حصص"
-  },
-  "salade-de-fruits--assiette-de-fruits-secs": {
-   "name": "طبق فواكه جافة"
-  },
-  "gateaux-patisserie--pavie": {
-   "name": "كيك بافي"
-  },
-  "gateaux-patisserie--tarte-au-citron": {
-   "name": "تارت الليمون"
-  },
-  "gateaux-patisserie--tarte-au-fraise": {
-   "name": "تارت الفراولة"
-  },
-  "gateaux-patisserie--tarte-au-nutella": {
-   "name": "تارت نوتيلا"
-  },
-  "gateaux-patisserie--tarte-au-kiwi": {
-   "name": "تارت الكيوي"
-  },
-  "gateaux-patisserie--gateau-roule": {
-   "name": "كيكة ملفوفة",
-   "note": "ليمون، فراولة، شوكولاتة"
-  },
-  "milkshake--milkshake-classique": {
-   "name": "ميلك شيك كلاسيك",
-   "note": "موز / فراولة / فانيليا"
-  },
-  "milkshake--milkshake-nutella": {
-   "name": "ميلك شيك نوتيلا"
-  },
-  "milkshake--milkshake-choco-banane": {
-   "name": "ميلك شيك شوكو موز"
-  },
-  "milkshake--milkshake-snickers": {
-   "name": "ميلك شيك سنيكرز"
-  },
-  "milkshake--milkshake-bueno": {
-   "name": "ميلك شيك بيونو"
-  },
-  "milkshake--milkshake-oreo": {
-   "name": "ميلك شيك اوريو"
-  },
-  "milkshake--milkshake-ferrero": {
-   "name": "ميلك شيك فيريرو"
-  },
-  "milkshake--milkshake-lotus": {
-   "name": "ميلك شيك لوتس"
-  },
-  "mousse--mousse-chocolat-noir": {
-   "name": "موس شوكولاتة داكنة"
-  },
-  "mousse--mousse-caramel": {
-   "name": "موس كراميل"
-  },
-  "mousse--mousse-oreo": {
-   "name": "موس اوريو"
-  },
-  "mousse--mousse-nutella": {
-   "name": "موس نوتيلا"
-  },
-  "mousse--mousse-citron": {
-   "name": "موس ليمون"
-  },
-  "mousse--mousse-fraise": {
-   "name": "موس فراولة"
-  },
-  "mousse--mousse-djawzia": {
-   "name": "موس دجاوية"
-  },
-  "mousse--mousse-mega": {
-   "name": "موس ميغا"
-  },
-  "mojito--mojito-virgin": {
-   "name": "موهيتو فيجين"
-  },
-  "mojito--mojito-peche": {
-   "name": "موهيتو خوخ"
-  },
-  "mojito--mojito-fraise": {
-   "name": "موهيتو فراولة"
-  },
-  "mojito--green-apple-mojito": {
-   "name": "موهيتو التفاح الأخضر"
-  },
-  "mojito--bleu-mojito": {
-   "name": "موهيتو الأزرق"
-  },
-  "mojito--mojito-pamplemousse": {
-   "name": "موهيتو جريب فروت"
-  },
-  "mojito--bleu-blended-mojito": {
-   "name": "موهيتو الأزرق المخفوق"
-  },
-  "mojito--mojito-power": {
-   "name": "موهيتو باور"
-  },
-  "cafe--espresso": {
-   "name": "إسبريسو"
-  },
-  "cafe--lavazza": {
-   "name": "قهوة لافازا"
-  },
-  "cafe--nespresso": {
-   "name": "قهوة نيسبريسو"
-  },
-  "cafe--cafe-creme": {
-   "name": "قهوة بالكريمة"
-  },
-  "cafe--cafe-aromatise": {
-   "name": "قهوة بنكهة"
-  },
-  "cafe--cafe-au-lait": {
-   "name": "قهوة بالحليب"
-  },
-  "cocktails--cocktail-energie": {
-   "name": "كوكتيل الطاقة",
-   "note": "موز، لوز"
-  },
-  "cocktails--cocktail-classique": {
-   "name": "كوكتيل كلاسيك",
-   "note": "موز، فراولة"
-  },
-  "cocktails--cocktail-monta-poio": {
-   "name": "كوكتيل مونتا بويو",
-   "note": "تفاح، كيوي، ليمون، نعناع"
-  },
-  "cocktails--cocktail-santiago": {
-   "name": "كوكتيل سانتياغو",
-   "note": "برتقال، تفاح"
-  },
-  "cocktails--cocktail-magicien": {
-   "name": "كوكتيل الساحر",
-   "note": "برتقال، فراولة"
-  },
-  "cocktails--cocktail-tropical": {
-   "name": "كوكتيل استوائي",
-   "note": "موز، كيوي، مانجا"
-  },
-  "cocktails--cocktail-tango": {
-   "name": "كوكتيل تانغو",
-   "note": "فراولة، مانجا"
-  },
-  "cocktails--cocktail-mega": {
-   "name": "كوكتيل ميغا"
-  },
-  "frappuccino--frappuccino-oreo": {
-   "name": "فرابتشينو اوريو"
-  },
-  "frappuccino--frappuccino-caramel-banane": {
-   "name": "فرابتشينو كراميل موز"
-  },
-  "frappuccino--frappuccino-nutella": {
-   "name": "فرابتشينو نوتيلا"
-  },
-  "jus-solo--orange": {
-   "name": "عصير برتقال"
-  },
-  "jus-solo--citron": {
-   "name": "عصير ليمون"
-  },
-  "jus-solo--citron-menthe": {
-   "name": "عصير ليمون بالنعناع"
-  },
-  "jus-solo--banane": {
-   "name": "عصير موز"
-  },
-  "jus-solo--fraise": {
-   "name": "عصير فراولة"
-  },
-  "jus-solo--pomme": {
-   "name": "عصير تفاح"
-  },
-  "jus-solo--peche": {
-   "name": "عصير خوخ"
-  },
-  "brownies--brownies-chocolat": {
-   "name": "براونيز شوكولاتة"
-  },
-  "brownies--brownie-fruits-secs": {
-   "name": "براونيز مكسرات"
-  },
-  "boisson-chaude--cappuccino": {
-   "name": "كابتشينو"
-  },
-  "boisson-chaude--caramel-macchiato": {
-   "name": "كراميل ماكياتو"
-  },
-  "boisson-chaude--chocolat-chaud": {
-   "name": "شوكولاتة ساخنة"
-  },
-  "boisson-chaude--chocolat-chaud-nutella": {
-   "name": "شوكولاتة ساخنة بنوتيلا"
-  },
-  "boisson-chaude--cappuccino-speculoos": {
-   "name": "كابتشينو سبيكيولوس"
-  },
-  "boisson-chaude--cappuccino-mega": {
-   "name": "كابتشينو ميغا"
-  },
-  "the--the-maison": {
-   "name": "شاي البيت"
-  },
-  "the--the-infusion": {
-   "name": "شاي بالأعشاب"
-  },
-  "the--the-capsule": {
-   "name": "شاي كبسولة"
-  },
-  "the--the-mega": {
-   "name": "شاي ميغا"
-  },
-  "the--the-glace": {
-   "name": "شاي مثلج"
-  },
-  "the--the-berrad": {
-   "name": "شاي البراد"
-  },
-  "boissons--jus-citron-20cl": {
-   "name": "عصير ليمون 20CL"
-  },
-  "boissons--eau-minerale-25cl": {
-   "name": "ماء معدني 25CL"
-  },
-  "boissons--eau-minerale-1l": {
-   "name": "ماء معدني 1 لتر"
-  },
-  "boissons--jus-33cl": {
-   "name": "عصير 33CL"
-  },
-  "boissons--boisson-gazeuse-33cl": {
-   "name": "مشروب غازي 33CL"
-  },
-  "boissons--schweppes": {
-   "name": "شويبس"
-  },
-  "boissons--boisson-gazeuse-50cl": {
-   "name": "مشروب غازي 50CL"
-  },
-  "boissons--boisson-gazeuse-canette": {
-   "name": "مشروب غازي كانسة"
-  },
-  "boissons--jus-canette": {
-   "name": "عصير كانسة"
-  },
-  "boissons--jus-1l": {
-   "name": "عصير 1 لتر"
-  },
-  "boissons--boisson-gazeuse-1l": {
-   "name": "مشروب غازي 1 لتر"
-  },
-  "boissons--sorbet": {
-   "name": "سوربيه"
-  },
-  "base-creme-fraiche--la-boisee-poulet": {
-   "name": "لبيزيه دجاج",
-   "desc": "كريمة، جبن، دجاج، فلفل، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-quatre-fromages": {
-   "name": "لبيزيه 4 أجبان",
-   "desc": "كريمة، جبن، كامامبير، جبن أزرق، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-viande-hachee": {
-   "name": "لبيزيه لحم مفروم",
-   "desc": "كريمة، جبن، لحم مفروم، فلفل، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-merguez": {
-   "name": "لبيزيه مرقاز",
-   "desc": "كريمة، جبن، مرقاز، فلفل، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-maison": {
-   "name": "لبيزيه البيت",
-   "desc": "كريمة، جبن، دجاج، بصل، فلفل حار، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-champignons": {
-   "name": "لبيزيه فطر",
-   "desc": "كريمة، جبن، فطر، بصل، فلفل حار، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-fumee": {
-   "name": "لبيزيه مدخن",
-   "desc": "كريمة، جبن، ديك رومي مدخن، فلفل، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-salami-fume": {
-   "name": "لبيزيه سلامي مدخن",
-   "desc": "كريمة، جبن، سلامي مدخن، فلفل، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-crevettes": {
-   "name": "لبيزيه جمبري",
-   "desc": "كريمة، جبن، جمبري، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-fruits-de-mer": {
-   "name": "لبيزيه مأكولات بحرية",
-   "desc": "كريمة، جبن، مأكولات بحرية، صلصة غرويير"
-  },
-  "base-creme-fraiche--la-boisee-saumon": {
-   "name": "لبيزيه سلمون",
-   "desc": "كريمة، جبن، سلمون، صلصة غرويير"
-  },
-  "base-sauce-pizza--margarita": {
-   "name": "مارغريتا",
-   "desc": "صلصة بيتزا، جبن، زيتون"
-  },
-  "base-sauce-pizza--vegetarienne": {
-   "name": "بيتزا خضار",
-   "desc": "صلصة بيتزا، جبن، فلفل، فطر، طماطم، زيتون"
-  },
-  "base-sauce-pizza--fruits-de-mer": {
-   "name": "بيتزا مأكولات بحرية",
-   "desc": "صلصة بيتزا، جبن، مأكولات بحرية، زيتون"
-  },
-  "base-sauce-pizza--thon": {
-   "name": "بيتزا تونة",
-   "desc": "صلصة بيتزا، جبن، تونة، زيتون"
-  },
-  "base-sauce-pizza--salami-fumee": {
-   "name": "بيتزا سلامي مدخن",
-   "desc": "صلصة بيتزا، جبن، سلامي مدخن، زيتون"
-  },
-  "base-sauce-pizza--orientale": {
-   "name": "بيتزا شرقية",
-   "desc": "صلصة بيتزا، جبن، مرقاز، زيتون"
-  },
-  "base-sauce-pizza--dinde-fumee": {
-   "name": "بيتزا ديك رومي مدخن",
-   "desc": "صلصة بيتزا، جبن، ديك رومي مدخن، زيتون"
-  },
-  "base-sauce-pizza--crevette": {
-   "name": "بيتزا جمبري",
-   "desc": "صلصة بيتزا، جبن، جمبري، زيتون"
-  },
-  "base-sauce-pizza--poulet": {
-   "name": "بيتزا دجاج",
-   "desc": "صلصة بيتزا، جبن، دجاج، زيتون"
-  },
-  "base-sauce-pizza--campione": {
-   "name": "بيتزا كامبيون",
-   "desc": "صلصة بيتزا، جبن، لحم مفروم، زيتون"
-  },
-  "base-sauce-pizza--champignons": {
-   "name": "بيتزا فطر",
-   "desc": "صلصة بيتزا، جبن، فطر، بصل، فلفل حار"
-  },
-  "base-sauce-pizza--poulet-maison": {
-   "name": "بيتزا دجاج البيت",
-   "desc": "صلصة بيتزا، جبن، دجاج، فلفل حار، بصل، زيتون"
-  },
-  "base-sauce-pizza--trois-03-fromages": {
-   "name": "بيتزا 3 أجبان",
-   "desc": "صلصة بيتزا، جبن، جبن أزرق، كامامبير، زيتون"
-  },
-  "base-sauce-pizza--aux-anchois": {
-   "name": "بيتزا بالأنشون",
-   "desc": "صلصة بيتزا، جبن، أنشون، زيتون"
-  },
-  "base-sauce-pizza--saumon": {
-   "name": "بيتزا سلمون",
-   "desc": "صلصة بيتزا، جبن، سلمون، زيتون"
-  },
-  "pizza-speciale--pizza-4-saisons-1-4-each": {
-   "name": "بيتزا الأربعة فصول (ربع لكل نوع)",
-   "desc": "تونة، خضار، لبيزيه دجاج، لحم مفروم"
-  },
-  "pizza-speciale--pizza-royale-1-4-each": {
-   "name": "بيتزا ملكية (ربع لكل نوع)",
-   "desc": "جمبري، لبيزيه مدخنة، سلمون، 3 أجبان"
-  },
-  "pizza-speciale--pizza-8-saveurs-1-8-each": {
-   "name": "بيتزا 8 نكهات (ثمن لكل نوع)",
-   "desc": "من اختيارك"
-  },
-  "menu-supplements-extra-topping--poulet": {
+  "red-sauce--chicken": {
    "name": "دجاج"
   },
-  "menu-supplements-extra-topping--fruits-de-mer": {
-   "name": "مأكولات بحرية"
-  },
-  "menu-supplements-extra-topping--champignon": {
-   "name": "فطر"
-  },
-  "menu-supplements-extra-topping--merguez": {
-   "name": "مرقاز"
-  },
-  "menu-supplements-extra-topping--crevette": {
-   "name": "جمبري"
-  },
-  "menu-supplements-extra-topping--sauce-gruyere": {
-   "name": "صلصة غرويير"
-  },
-  "menu-supplements-extra-topping--viande-hachee": {
-   "name": "لحم مفروم"
-  },
-  "menu-supplements-extra-topping--saumon": {
-   "name": "سلمون"
-  },
-  "menu-supplements-extra-topping--camembert": {
-   "name": "كامامبير"
-  },
-  "menu-supplements-extra-topping--thon": {
+  "red-sauce--tuna": {
    "name": "تونة"
   },
-  "menu-supplements-extra-topping--dinde-fumee": {
+  "red-sauce--minced-meat": {
+   "name": "لحم مفروم"
+  },
+  "red-sauce--merguez": {
+   "name": "مرجوز"
+  },
+  "red-sauce--smoked-turkey": {
    "name": "ديك رومي مدخن"
   },
-  "menu-supplements-extra-topping--fromage": {
-   "name": "جبن"
+  "red-sauce--3-cheeses": {
+   "name": "3 أجبان"
   },
-  "souffle--souffle-special-poulet": {
-   "name": "سوفليه دجاج خاص",
-   "desc": "كريمة، جبن، جبن بربري، دجاج، صلصة غرويير"
+  "red-sauce--salmon": {
+   "name": "سلمون"
   },
-  "souffle--souffle-special-viande-hachee": {
-   "name": "سوفليه لحم مفروم خاص",
-   "desc": "كريمة، جبن، جبن بربري، لحم مفروم، صلصة غرويير"
+  "multi--royal-1-4": {
+   "name": "رويال (1/4)"
   },
-  "souffle--souffle-merguez": {
-   "name": "سوفليه مرقاز",
-   "desc": "كريمة، جبن، جبن بربري، مرقاز"
+  "multi--4-seasons-1-4": {
+   "name": "4 فصول (1/4)"
   },
-  "souffle--souffle-thon": {
-   "name": "سوفليه تونة",
-   "desc": "صلصة طماطم، جبن، جبن بربري، تونة"
+  "multi--8-flavors-1-8": {
+   "name": "8 نكهات (1/8)"
   },
-  "souffle--souffle-special-foie": {
-   "name": "سوفليه كبد خاص",
-   "desc": "كريمة، جبن، جبن بربري، كبد، صلصة غرويير"
+  "white-sauce--chicken": {
+   "name": "دجاج"
   },
-  "souffle--souffle-03-fromages-panachee": {
-   "name": "سوفليه 3 أجبان مشكل",
-   "desc": "كريمة، جبن، جبن بربري، دجاج، لحم مفروم، كامامبير، صلصة غرويير"
+  "white-sauce--merguez": {
+   "name": "مرجوز"
   },
-  "souffle--souffle-04-fromages-merguez": {
-   "name": "سوفليه 4 أجبان مرقاز",
-   "desc": "كريمة، مرقاز، جبن مبشور، جبن بربري، كامامبير، صلصة غرويير"
+  "white-sauce--minced-meat": {
+   "name": "لحم مفروم"
   },
-  "souffle--souffle-04-fromages-poulet": {
-   "name": "سوفليه 4 أجبان دجاج",
-   "desc": "كريمة، دجاج، جبن مبشور، جبن بربري، كامامبير، صلصة غرويير"
+  "white-sauce--smoked-turkey": {
+   "name": "ديك رومي مدخن"
   },
-  "souffle--souffle-04-fromages-foie": {
-   "name": "سوفليه 4 أجبان كبد",
-   "desc": "كريمة، كبد، جبن مبشور، جبن بربري، كامامبير، صلصة غرويير"
+  "white-sauce--4-cheeses": {
+   "name": "4 أجبان"
   },
-  "souffle--souffle-04-fromages-viande-hachee": {
-   "name": "سوفليه 4 أجبان لحم مفروم",
-   "desc": "كريمة، لحم مفروم، جبن مبشور، جبن بربري، كامامبير، صلصة غرويير"
+  "white-sauce--smoked-salmon": {
+   "name": "سلمون مدخن"
   },
-  "tacos--tacos-poulet": {
-   "name": "تاكوس دجاج",
-   "desc": "دجاج مفروم، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--chicken-special": {
+   "name": "دجاج خاص"
   },
-  "tacos--tacos-viande-hachee": {
-   "name": "تاكوس لحم مفروم",
-   "desc": "لحم مفروم، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--tuna": {
+   "name": "تونة"
   },
-  "tacos--tacos-panache": {
-   "name": "تاكوس مشكل",
-   "desc": "دجاج، لحم مفروم، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--minced-meat": {
+   "name": "لحم مفروم"
   },
-  "tacos--tacos-merguez": {
-   "name": "تاكوس مرقاز",
-   "desc": "مرقاز، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--liver": {
+   "name": "كبد"
   },
-  "tacos--tacos-foie": {
-   "name": "تاكوس كبد",
-   "desc": "كبد، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--mixed-3-cheeses": {
+   "name": "مشكل 3 أجبان"
   },
-  "tacos--tacos-dinde-fumee": {
-   "name": "تاكوس ديك رومي مدخن",
-   "desc": "ديك رومي مدخن، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "souffle--merguez": {
+   "name": "مرجوز"
   },
-  "tacos--tacos-03-fromages-poulet": {
-   "name": "تاكوس 3 أجبان دجاج",
-   "desc": "دجاج، بطاطا مقلية، جبن مبشور، كامامبير، صلصة غرويير"
+  "souffle--milano": {
+   "name": "ميلانو"
   },
-  "tacos--tacos-03-fromages-viande-hachee": {
-   "name": "تاكوس 3 أجبان لحم مفروم",
-   "desc": "لحم مفروم، بطاطا مقلية، جبن مبشور، كامامبير، صلصة غرويير"
+  "tacos--chicken": {
+   "name": "دجاج"
   },
-  "tacos--tacos-03-fromages-panache": {
-   "name": "تاكوس 3 أجبان مشكل",
-   "desc": "دجاج، لحم، بطاطا مقلية، جبن مبشور، كامامبير، صلصة غرويير"
+  "tacos--merguez": {
+   "name": "مرجوز"
   },
-  "tacos--tacos-royale": {
-   "name": "تاكوس ملكي",
-   "desc": "جمبري، مأكولات بحرية، بطاطا مقلية، جبن مبشور، صلصة غرويير"
+  "tacos--mixed": {
+   "name": "مشكل"
   },
-  "tacos--tacos-special": {
-   "name": "تاكوس خاص",
-   "desc": "اختر اللحم (دجاج / لحم / مشكل) + بطاطا مقلية، بيضة، جبن مزدوج، جبن مبشور، صلصة غرويير، خضار"
+  "tacos--minced-meat": {
+   "name": "لحم مفروم"
   },
-  "extras--barquette-de-frites": {
-   "name": "علبة بطاطا مقلية"
+  "tacos--liver": {
+   "name": "كبد"
+  },
+  "tacos--chicken-3-cheeses": {
+   "name": "دجاج 3 أجبان"
+  },
+  "tacos--mixed-3-cheeses": {
+   "name": "مشكل 3 أجبان"
+  },
+  "tacos--crispy": {
+   "name": "مقرمش"
+  },
+  "tacos--minced-meat-3-cheeses": {
+   "name": "لحم مفروم 3 أجبان"
+  },
+  "tacos--smoked-turkey": {
+   "name": "ديك رومي مدخن"
+  },
+  "tacos--maxi": {
+   "name": "ماكسي"
+  },
+  "grills--meat-kebab": {
+   "name": "كباب لحم"
+  },
+  "grills--chicken-kebab": {
+   "name": "كباب دجاج"
+  },
+  "grills--chicken-shish-tawook": {
+   "name": "شيش طاووق دجاج"
+  },
+  "grills--grilled-escalope": {
+   "name": "إسكالوب مشوي"
+  },
+  "grills--cream-escalope": {
+   "name": "إسكالوب بالقشطة"
+  },
+  "grills--cordon-bleu": {
+   "name": "كوردون بلو"
+  },
+  "grills--meat-mahjouqa": {
+   "name": "محجوقة لحم"
+  },
+  "grills--chicken-mahjouqa": {
+   "name": "محجوقة دجاج"
+  },
+  "grills--entrec-te": {
+   "name": "أنتركوت"
+  },
+  "grills--pure-meat": {
+   "name": "لحم صافي"
+  },
+  "platters--mega-grill-1-person": {
+   "name": "ميغا جريل، شخص واحد"
+  },
+  "platters--mega-grill-2-people": {
+   "name": "ميغا جريل، شخصان"
+  },
+  "platters--mega-grill-4-people": {
+   "name": "ميغا جريل، 4 أشخاص"
+  },
+  "gratins--chicken-gratin": {
+   "name": "غراتان دجاج"
+  },
+  "gratins--meat-gratin": {
+   "name": "غراتان لحم"
+  },
+  "gratins--4-cheeses-gratin": {
+   "name": "غراتان 4 أجبان"
+  },
+  "fried--kentaki-1-person": {
+   "name": "كنتاكي، شخص واحد"
+  },
+  "fried--kentaki-2-people": {
+   "name": "كنتاكي، شخصان"
+  },
+  "fried--kentaki-4-people": {
+   "name": "كنتاكي، 4 أشخاص"
+  },
+  "fried--chicken-crunchy": {
+   "name": "دجاج كرانشي"
+  },
+  "fried--crispy": {
+   "name": "مقرمش"
+  },
+  "fried--cheese-b-ton": {
+   "name": "عصا الجبن"
+  },
+  "salads--tuna-salad": {
+   "name": "سلطة تونة"
+  },
+  "salads--caesar-salad": {
+   "name": "سلطة سيزر"
+  },
+  "salads--chef-salad": {
+   "name": "سلطة الشيف"
+  },
+  "salads--rice": {
+   "name": "أرز"
+  },
+  "salads--fries": {
+   "name": "بطاطس مقلية"
   }
  }
 }

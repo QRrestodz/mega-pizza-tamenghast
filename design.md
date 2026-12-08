@@ -11,9 +11,9 @@ Only **4 colors** are allowed (user requirement): **white, black, red, yellow**
 |----------------|------------|-------|
 | `--white`      | `#FFFFFF`  | page bg, cards, text on dark |
 | `--black`      | `#0E0E0E`  | body text, header, footer, splash bg |
-| `--red`        | `#D62828`  | primary brand, prices emphasis, active chips, CTA |
+| `--red`        | `#D62828`  | primary brand, prices emphasis, active chips, call FAB |
 | `--red-dark`   | `#A81E22`  | hover/pressed red (shade of red, still "red") |
-| `--yellow`     | `#FFC529`  | accent: badges, gallery/order switch, highlights |
+| `--yellow`     | `#FFC529`  | accent: badges, splash icon, highlights, focus rings |
 | `--yellow-dk`  | `#E8A400`  | yellow hover, borders on light bg |
 | `--g50` … `--g700` | neutral scale from black/white | borders, muted text, section bg `#F7F7F8` |
 
@@ -40,40 +40,69 @@ Semantic: success = red is brand so success reuses `--yellow` chips; sold-out = 
 ## Layout
 
 - Mobile-first, breakpoints 480 / 768 / 1024.
-- Menu = single scroll page: sticky header → sticky category rail (scroll-spy) →
-  sections → map/reservation → contact & hours → social → footer.
-- **Two presentations of that one page** (`?view=order` default / `?view=menu`),
-  chosen on the splash and switchable from the hero and the ⋮ menu. Same data,
-  same anchors, same search: only the card changes.
+- Menu = single scroll page: sticky header → sticky category rail (scroll-spy)
+  → 5 sections (63 items) → map/reservation → contact & hours → social → footer.
+- **One presentation only** — no view switch, no `?view=` parameter. The splash
+  has a single entry card ("Browse the menu").
 - Splash = fixed full-screen overlay on first visit (welcome text + language
-  buttons + **two entry choices**: picture gallery / ordering list), dismissed
-  into the page, choice persisted. It is a flex column that starts at the top
-  with `margin: auto` on the inner block, so on a short viewport the chooser
-  scrolls instead of clipping.
+  buttons + one entry card), dismissed into the page, choice persisted in
+  `sessionStorage`. It is a flex column that starts at the top with
+  `margin: auto` on the inner block, so on a short viewport the card scrolls
+  instead of clipping.
+- **Ordering = a phone call.** No cart, no checkout, no WhatsApp, no photos.
 
 ## Components
 
-1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills (EN/FR/ES/AR) and **two entry cards**: `#splashMenu` (red, "قائمة الطعام / Gallery" — the picture gallery) above `#splashOrder` ("أطلب / Order" — the ordering list). Each card = icon + title + one-line subtitle. `@media (max-height:780px)` tightens logo/type/padding so both cards fit without scrolling.
-2. **View switch** — segmented `.view-switch` in the hero, under the two CTAs and over the search bar; active side is yellow (red when Order is active). Mirrored by `#moreView` (first ⋮ entry) and by the splash cards. Toggling re-renders, persists to `sessionStorage`, and writes `?view=` back to the URL. `body.view-menu` is the only styling hook the gallery needs.
-3. **Header** — logo + name at every width (name 14 px and allowed two lines below 500 px, 12 px below 360 px; logo 42 → 36 → 32 px), **⋮ More** menu (Switch view · Search · Location · Contact us · Opening hours), language switcher, cart button with count. **Auto-hides on scroll down, returns on scroll up**, together with the category rail. Deliberately holds no view button — a fourth icon squeezes the wordmark.
-4. **Search** — always-visible text bar in the hero, directly under the view switch; filters all items live in both views. Also reachable from ⋮, which scrolls back to it and focuses it.
-5. **Category rail** — horizontal chips, active = red pill, scroll-spy centers chip *inside the rail only*. Leaves and returns with the header.
-6. **Item card (order view)** — name, description/ingredients, price tag (red), badges (new/spicy), sold-out state.
-7. **Gallery card (`.gcard`, menu view)** — black art tile (`aspect-ratio: 4/3`, red bottom rule) with an inline SVG from `js/art.js`, name, badges, 2-line clamped description, then price + `L/XL/XXL/XXXL` as plain text. **No add button — the picture view is browse-only.**
-8. **Size selector** — L / XL / XXL / XXXL pills for pizzas & extra toppings (unavailable sizes disabled).
-9. **Cart bar** — floating bottom bar (count + total, yellow), opens cart drawer. Hidden entirely in the picture view.
-10. **Cart drawer** — qty ±, remove, special instructions, name/phone, WhatsApp checkout.
-11. **Quick-jump bar** — fixed bottom strip (≤1023 px only): Menu · Location · Contact · Top; sits above the cart bar.
-12. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
-13. **Hours table** — Mon–Sun, today highlighted with yellow marker; has its own `#hours` anchor for the ⋮ menu. Row and grid track both pin their width (`minmax(0,1fr)` + `flex-wrap`) so a long French day name can't widen the page.
-14. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
-15. **Footer credit** — centered "Created by" + yellow WhatsApp button to the site owner (`wa.me/213781673388`), below a dashed rule; footer padding keeps the fixed bars off it.
+1. **Splash** — black/red gradient panel, logo, welcome line, 4 language pills
+   (EN/FR/ES/AR) and **one entry card** `#splashMenu` (icon + title + one-line
+   subtitle). `@media (max-height:780px)` tightens logo/type/padding.
+2. **Call FAB** (`.call-fab#callFab`) — the single ordering control: a fixed
+   red pill (phone icon + `callBtn` label) bottom-right on every screen.
+   `bottom: 76px` ≤1023 px (clears the quick-jump bar), `24px` ≥1024 px.
+   Yellow focus ring, soft red glow shadow.
+3. **Call sheet** (`.call-sheet#callSheet`) — bottom sheet dialog opened by the
+   FAB: title (`callSheetTitle`), subtitle, close button, then the three
+   restaurant numbers as `tel:` rows — alternating black/red icon circles,
+   formatted label (`+213 657 580 460`, `dir="ltr"` so RTL never reverses the
+   digit groups), chevron that flips in RTL. Driven by `visibility` (not
+   `display`) so it slides both ways; `#overlay` dims the page, Escape closes,
+   body scroll locks, focus moves to the close button.
+4. **Header** — logo + name at every width (name 14 px and allowed two lines
+   below 500 px, 12 px below 360 px; logo 42 → 36 → 32 px), **⋮ More** menu
+   (Search · Location · Contact us · Opening hours), language switcher.
+   **Auto-hides on scroll down, returns on scroll up**, together with the
+   category rail. Deliberately holds no cart/order button — the FAB owns that.
+5. **Search** — always-visible text bar in the hero, directly under the CTA;
+   filters all items live, indexes name + description + note + category +
+   section, force-opens categories with hits.
+6. **Category rail** — horizontal chips, active = red pill, scroll-spy centers
+   chip *inside the rail only*. Leaves and returns with the header.
+7. **Item card** — name, badges (new/spicy), description, optional note, then
+   the price: a single red price tag, or the full **read-only** size table
+   (`L / XL / XXL / XXXL` pills — spans, not buttons; ordering is by phone).
+8. **Quick-jump bar** — fixed bottom strip (≤1023 px only): Menu · Map ·
+   Contact · Top (four pills); the call FAB sits above it via its own
+   `bottom` offset.
+9. **Map card** — OpenStreetMap embed for Tamanrasset + "Get directions".
+10. **Hours table** — Mon–Sun, today highlighted with yellow marker; has its
+    own `#hours` anchor for the ⋮ menu. Row and grid track both pin their
+    width (`minmax(0,1fr)` + `flex-wrap`) so a long French day name can't
+    widen the page.
+11. **Contact cards** — 3 phones (tel: links), email, FB/IG buttons (red/black).
+12. **Footer** — © line + price note, category links, contact list, and a
+    plain "Created by" credit label (no link).
 
 ## Voice
 
-Short, appetizing, direct. Prices in **DA** (Algerian dinar), always visible without interaction.
+Short, appetizing, direct. Prices in **DA** (Algerian dinar), always visible
+without interaction. Ordering is framed as a phone call ("Call to order"),
+never as a cart.
 
 ## Accessibility
 
 - Contrast ≥ 4.5:1 (yellow only on black/red or as large text), focus rings yellow,
   touch targets ≥ 44px, semantic landmarks, `lang`/`dir` correct per page (ar = RTL).
+- The call sheet is a real dialog: `role="dialog"`, `aria-modal`,
+  `aria-expanded` on the FAB, Escape + overlay close, focus management.
+- Phone numbers are isolated with `dir="ltr"` inside RTL text so the digits
+  dial correctly and read in order.

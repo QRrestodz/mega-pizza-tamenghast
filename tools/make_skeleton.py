@@ -1,225 +1,301 @@
 # -*- coding: utf-8 -*-
-"""Build tools/skeleton.json from tools/source_items.json.
+"""Build tools/skeleton.json from the current menu.
 
-The skeleton carries stable ids, structure, prices and source texts.
-Language packs (tools/lang_<code>.json) are authored separately per language
-and merged by build.py into js/data.<code>.js.
+Source of truth for structure: the restaurant's PDF menu
+(Downloads/Mega_Pizza_Tamanrasset_Menu.pdf, 3 pages, ~63 items).
+
+Sections are the 5 page groups; categories are the PDF's own headings inside
+them; items carry the prices exactly as printed. Size columns map onto the
+renderer's keys:
+
+    PDF      L    XL   2XL  3XL      ->   L    XL   XXL  XXXL
+    (single price)                      ->   single
+
+Run:  python tools/make_skeleton.py
+Then: python tools/make_templates.py   (adds new ids to every pack)
+      python tools/build.py            (validates + emits js/data.<code>.js)
 """
-import json, re, os, unicodedata
+import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-def slug(s):
-    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
-    s = re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
-    return s or "x"
+# ---------------------------------------------------------------- sections --
+# order = page order; ui = the ui_spec key holding the translated heading
+SECTIONS = [
+    {"id": "pizza",   "ui": "secPizza"},
+    {"id": "fast",    "ui": "secFast"},
+    {"id": "mains",   "ui": "secMains"},
+    {"id": "chicken", "ui": "secChicken"},
+    {"id": "sides",   "ui": "secSides"},
+]
 
-# ---- section order & category -> section mapping (source category names) ----
-DESSERT_CATS = ["Gaufres (Waffles)", "Crêpes", "Pancakes", "Bubble Waffle", "Cheesecake",
-                "Tiramisu", "Salade de Fruits", "Gâteaux Pâtisserie", "Milkshake", "Mousse",
-                "Brownies"]
-DRINK_CATS = ["Mojito", "Café", "Cocktails", "Frappuccino", "Jus Solo", "Boisson Chaude",
-              "Thé", "Boissons"]
-PIZZA_CATS = ["Base Crème Fraîche", "Base Sauce Pizza", "Pizza Spéciale",
-              "Menu Suppléments (extra topping)"]
-FAST_CATS = ["Soufflé", "Tacos", "Extras"]
+# -------------------------------------------------------------- categories --
+# (id, section, English heading as printed in the PDF)
+CATEGORIES = [
+    ("red-sauce",   "pizza",   "Red Sauce Pizzas"),
+    ("white-sauce", "pizza",   "White Sauce Pizzas"),
+    ("multi",       "pizza",   "Multi-Section Pizzas"),
+    ("souffle",     "fast",    "Soufflé"),
+    ("tacos",       "fast",    "Tacos"),
+    ("grills",      "mains",   "Grills & Meat"),
+    ("platters",    "mains",   "Mega Grill Platters"),
+    ("gratins",     "mains",   "Gratins"),
+    ("fried",       "chicken", "Fried Chicken"),
+    ("salads",      "sides",   "Salads & Sides"),
+]
 
-def section_of(sheet, cat):
-    if sheet == "sheet3_pizza":
-        return "pizza"
-    if sheet == "sheet4_souffle":
-        return "fast"
-    if sheet == "sheet1_sweets":
-        return "sweets"
-    return "desserts" if cat in DESSERT_CATS else "drinks"
+# ------------------------------------------------------------------- items --
+# (category, English name, prices)
+# prices: {"L","XL","XXL","XXXL"} for pizzas, {"single"} otherwise.
+# None = that size column is blank in the PDF (e.g. 8 Flavors has no XL).
+S = lambda v: {"single": v}
+P = lambda l=None, xl=None, xxl=None, xxxl=None: {
+    k: v for k, v in (("L", l), ("XL", xl), ("XXL", xxl), ("XXXL", xxxl))
+    if v is not None
+}
 
-src = json.load(open(os.path.join(HERE, "source_items.json"), encoding="utf-8"))
+ITEMS = [
+    # -- Red Sauce Pizzas (L / XL / 2XL / 3XL) ------------------------------
+    ("red-sauce", "Margherita",       P(450, 800, 1300, 1700)),
+    ("red-sauce", "Vegetarian",       P(650, 1100, 1650, 2200)),
+    ("red-sauce", "Chicken",          P(600, 1100, 1600, 2200)),
+    ("red-sauce", "Tuna",             P(650, 1200, 1700, 2300)),
+    ("red-sauce", "Minced meat",      P(700, 1200, 1800, 2300)),
+    ("red-sauce", "Merguez",          P(700, 1200, 1800, 2300)),
+    ("red-sauce", "Smoked turkey",    P(800, 1400, 2000, 2600)),
+    ("red-sauce", "3 cheeses",        P(800, 1400, 1900, 2600)),
+    ("red-sauce", "Salmon",           P(900, 1750, 2350, 3000)),
 
-categories = {}   # cat_id -> {id, section, name_source, lang}
-items = []
-seen_ids = {}
+    # -- Multi-Section Pizzas (XL / 2XL / 3XL only) ------------------------
+    ("multi", "Royal (1/4)",         P(xl=1700, xxl=2400, xxxl=3300)),
+    ("multi", "4 Seasons (1/4)",     P(xl=1200, xxl=1800, xxxl=2500)),
+    ("multi", "8 Flavors (1/8)",     P(xxl=2800, xxxl=3400)),
 
-# source category names per language (sheet1 has EN+AR, others FR)
-S1_CAT_AR = {}
-for _r in src["sheet1_sweets"]:
-    S1_CAT_AR[_r["cat"]] = _r["cat_ar"]
+    # -- White Sauce Pizzas (L / XL / 2XL / 3XL) ---------------------------
+    ("white-sauce", "Chicken",       P(700, 1300, 1700, 2400)),
+    ("white-sauce", "Merguez",       P(700, 1300, 1800, 2400)),
+    ("white-sauce", "Minced meat",   P(750, 1300, 1750, 2400)),
+    ("white-sauce", "Smoked turkey", P(850, 1400, 2000, 2500)),
+    ("white-sauce", "4 cheeses",     P(800, 1400, 2000, 2600)),
+    ("white-sauce", "Smoked salmon", P(1000, 1800, 2400, 3100)),
 
-def add_cat(cat, sheet):
-    cid = slug(cat)
-    if cid not in categories:
-        if sheet == "sheet1_sweets":
-            source = {"en": cat, "ar": S1_CAT_AR.get(cat, cat)}
-        else:
-            source = {"fr": cat}
-        categories[cid] = {"id": cid, "section": section_of(sheet, cat),
-                           "source": source}
-    return cid
+    # -- Soufflé -----------------------------------------------------------
+    ("souffle", "Chicken special",   S(700)),
+    ("souffle", "Tuna",              S(700)),
+    ("souffle", "Minced meat",       S(800)),
+    ("souffle", "Liver",             S(800)),
+    ("souffle", "Mixed 3 cheeses",   S(800)),
+    ("souffle", "Merguez",           S(800)),
+    ("souffle", "Milano",            S(850)),
 
-def add_item(cat, name, name_en, name_ar, prices, desc, note, sheet):
-    cid = add_cat(cat, sheet)
-    base = slug(name_en if sheet == "sheet1_sweets" else name)
-    iid = "%s--%s" % (cid, base)
-    n = seen_ids.get(iid, 0)
-    seen_ids[iid] = n + 1
-    if n:
-        iid = "%s-%d" % (iid, n + 1)
-    badges = []
-    if desc and "piment fort" in desc:
-        badges.append("spicy")
-    if "mega" in (name_en or name).lower() or "mega" in name.lower():
-        badges.append("popular")
-    if sheet == "sheet1_sweets":
-        source = {"en": name_en, "ar": name_ar}
-    else:
-        source = {"fr": name}
-    items.append({
-        "id": iid, "cat": cid, "section": section_of(sheet, cat),
-        "source": source,
-        "prices": prices, "desc": desc or "", "note": note or "",
-        "badges": badges, "sheet": sheet,
-    })
+    # -- Tacos -------------------------------------------------------------
+    ("tacos", "Chicken",             S(500)),
+    ("tacos", "Merguez",             S(600)),
+    ("tacos", "Mixed",               S(600)),
+    ("tacos", "Minced meat",         S(650)),
+    ("tacos", "Liver",               S(650)),
+    ("tacos", "Chicken 3 cheeses",   S(650)),
+    ("tacos", "Mixed 3 cheeses",     S(650)),
+    ("tacos", "Crispy",              S(650)),
+    ("tacos", "Minced meat 3 cheeses", S(700)),
+    ("tacos", "Smoked turkey",       S(700)),
+    ("tacos", "Maxi",                S(1100)),
 
-for r in src["sheet1_sweets"]:
-    add_item(r["cat"], r["name"], r["name_en"], r["name"],
-             {"single": r["price"]}, "", "", "sheet1_sweets")
-for r in src["sheet2_desserts"]:
-    add_item(r["cat"], r["name"], None, None,
-             {"single": r["price"]}, "", r["note"] or "", "sheet2_desserts")
-for r in src["sheet3_pizza"]:
-    sizes = {}
-    for k, v in (("L", r["L"]), ("XL", r["XL"]), ("XXL", r["XXL"]), ("XXXL", r["XXXL"])):
-        if v is not None:
-            sizes[k] = v
-    add_item(r["cat"], r["name"], None, None, sizes, r["ing"] or "", "", "sheet3_pizza")
-for r in src["sheet4_souffle"]:
-    add_item(r["cat"], r["name"], None, None,
-             {"single": r["price"]}, r["ing"] or "", "", "sheet4_souffle")
+    # -- Grills & Meat -----------------------------------------------------
+    ("grills", "Meat kebab",         S(1300)),
+    ("grills", "Chicken kebab",      S(900)),
+    ("grills", "Chicken shish tawook", S(1000)),
+    ("grills", "Grilled escalope",   S(1000)),
+    ("grills", "Cream escalope",     S(1200)),
+    ("grills", "Cordon bleu",        S(1400)),
+    ("grills", "Meat mahjouqa",      S(1400)),
+    ("grills", "Chicken mahjouqa",   S(1000)),
+    ("grills", "Entrecôte",          S(1500)),
+    ("grills", "Pure meat",          S(2200)),
 
-# stable section order
-SECTION_ORDER = ["pizza", "fast", "sweets", "desserts", "drinks"]
-cat_list = sorted(categories.values(),
-                  key=lambda c: (SECTION_ORDER.index(c["section"]),
-                                 [i for i, it in enumerate(items) if it["cat"] == c["id"]][0]
-                                 if any(it["cat"] == c["id"] for it in items) else 0))
+    # -- Mega Grill Platters ------------------------------------------------
+    ("platters", "Mega grill, 1 person",  S(1400)),
+    ("platters", "Mega grill, 2 people",  S(2500)),
+    ("platters", "Mega grill, 4 people",  S(4500)),
 
-# ---- UI specification: key -> English default (arrays stay arrays) ----
+    # -- Gratins -----------------------------------------------------------
+    ("gratins", "Chicken gratin",    S(650)),
+    ("gratins", "Meat gratin",       S(800)),
+    ("gratins", "4 cheeses gratin",  S(900)),
+
+    # -- Fried Chicken -----------------------------------------------------
+    ("fried", "Kentaki, 1 person",   S(800)),
+    ("fried", "Kentaki, 2 people",   S(800)),
+    ("fried", "Kentaki, 4 people",   S(2200)),
+    ("fried", "Chicken crunchy",     S(700)),
+    ("fried", "Crispy",              S(1000)),
+    ("fried", "Cheese bâton",        S(600)),
+
+    # -- Salads & Sides ----------------------------------------------------
+    ("salads", "Tuna salad",         S(550)),
+    ("salads", "Caesar salad",       S(700)),
+    ("salads", "Chef salad",         S(800)),
+    ("salads", "Rice",               S(250)),
+    ("salads", "Fries",              S(250)),
+]
+
+# ----------------------------------------------------------------- ui spec --
+# Every key build.py must find translated in every pack. Values are the
+# English defaults (also the type marker: a list means "list of N strings").
 UI_SPEC = {
     "brandName": "Mega Pizza Tamanghasset",
     "splashWelcome": "Welcome to Mega Pizza Tamanghasset",
-    "splashSub": "Hot pizzas, sweet treats & fresh drinks in the heart of Tamanrasset",
-    "splashEnter": "Enter the Menu",
+    "splashSub": "Hot pizzas, grills and salads in the heart of Tamanrasset",
+    "splashMenu": "Browse the Menu",
+    "splashMenuSub": "Prices, sizes and the whole list",
     "splashLangLabel": "Choose your language",
+
     "heroBadge": "Open today · Tamanrasset",
     "heroTitle": "The full menu of <em>Mega Pizza</em>",
-    "heroSub": "Pizzas in 4 sizes, soufflé, tacos, waffles, cakes and fresh drinks — all prices in Algerian dinar.",
+    "heroSub": "Red and white sauce pizzas in 4 sizes, soufflé, tacos, grills and salads — all prices in Algerian dinar.",
     "ctaMenu": "Browse the menu",
-    "ctaWhats": "Order on WhatsApp",
-    "whatsappHello": "Hello Mega Pizza Tamanghasset! I'd like to order:",
-    "footBlurb": "Pizzas, soufflé, tacos, sweets and drinks in the heart of Tamanrasset.",
+
+    "footBlurb": "Pizzas, soufflé, tacos, grills and salads in the heart of Tamanrasset.",
     "footPrice": "All prices in Algerian dinar (DA).",
-    "footCredit": "Created by",
+    "footRights": "All rights reserved.",
+
     "navMenu": "Menu",
-    "jumpLoc": "Map",
-    "jumpTop": "Top",
     "navSearchLabel": "Search",
-    "navMore": "More",
     "navSearch": "Search the menu…",
-    "itemsCount": "{n} items",
-    "navCart": "Cart",
+    "navMore": "More",
     "navContact": "Contact",
     "navHours": "Hours",
+    "itemsCount": "{n} items",
+    "jumpLoc": "Map",
+    "jumpTop": "Top",
+
     "secPizza": "Pizzas",
     "secFast": "Soufflé & Tacos",
-    "secSweets": "Sweets",
-    "secDesserts": "Desserts",
-    "secDrinks": "Drinks",
-    "searchPlaceholder": "Search pizzas, desserts, drinks…",
+    "secMains": "Main Dishes",
+    "secChicken": "Fried Chicken",
+    "secSides": "Salads & Sides",
+
+    "searchPlaceholder": "Search pizzas, tacos, grills…",
     "noResults": "No dishes match your search.",
     "priceSuffix": "DA",
+
     "badgeSpicy": "Spicy",
     "badgePopular": "Popular",
     "soldOut": "Sold out",
-    "addToCart": "Add",
-    "chooseSize": "Choose a size",
-    "added": "Added ✓",
-    "cartTitle": "Your order",
-    "cartEmpty": "Your cart is empty.",
-    "cartEmptyHint": "Add dishes from the menu to order on WhatsApp.",
-    "cartTotal": "Total",
-    "cartCheckout": "Order on WhatsApp",
-    "cartClear": "Clear cart",
-    "cartRemove": "Remove",
-    "orderName": "Name",
-    "orderNamePh": "Your name",
-    "orderPhone": "Phone",
-    "orderPhonePh": "Your phone number",
-    "orderNotes": "Notes",
-    "orderNotesPh": "Allergies, delivery address…",
-    "orderSend": "Send order",
-    "orderHeader": "New order — Mega Pizza Tamanghasset",
-    "orderTotalLabel": "Total",
-    "orderInvalid": "Please fill in your name and phone number.",
-    "orderEmpty": "Your cart is empty.",
-    "orderSuccess": "Order opened in WhatsApp — press send to confirm.",
+
+    # single ordering control: pick one of the 3 numbers, then dial
+    "callBtn": "Call to order",
+    "callSheetTitle": "Call to order",
+    "callSheetSub": "Choose a number to reach the restaurant",
+
     "mapEyebrow": "Location",
     "mapTitle": "Find us here",
     "mapGetDirections": "Get directions",
+
     "resEyebrow": "Reservation",
     "resTitle": "Book a table",
     "resCardTitle": "Contact the restaurant to reserve",
     "resCardText": "Call us to check availability and confirm your reservation.",
     "resCallBtn": "Call to check availability",
+
     "hoursEyebrow": "Opening hours",
     "hoursTitle": "Hours",
     "hoursToday": "Today",
-    "hoursDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "hoursDays": ["Monday", "Tuesday", "Wednesday", "Thursday",
+                  "Friday", "Saturday", "Sunday"],
+
     "contactEyebrow": "Contact",
     "contactTitle": "Contact & social",
     "contactPhones": "Phone",
     "contactEmail": "Email",
     "contactAddress": "Address",
     "contactAddressValue": "Sersouf, Tamanrasset, Algeria",
-    "tagline": "Pizza · Desserts · Drinks",
-    "footRights": "All rights reserved.",
+
+    "tagline": "Pizza · Grills · Salads",
     "backTop": "Back to top",
     "langLabel": "Language",
     "close": "Close",
 }
 
-# hours: day index 0=Monday .. 6=Sunday (user-provided)
-HOURS = [
-    {"d": 0, "open": "07:30", "close": "23:30"},
-    {"d": 1, "open": "07:30", "close": "23:30"},
-    {"d": 2, "open": "07:30", "close": "23:30"},
-    {"d": 3, "open": "07:30", "close": "23:30"},
-    {"d": 4, "open": "16:00", "close": "23:30"},
-    {"d": 5, "open": "07:30", "close": "23:30"},
-    {"d": 6, "open": "07:30", "close": "23:30"},
-]
-
-skeleton = {
-    "sections": [{"id": s} for s in SECTION_ORDER],
-    "categories": cat_list,
-    "items": items,
-    "ui_spec": UI_SPEC,
-    "restaurant": {
-        "name": "Mega Pizza Tamanghasset",
-        "whatsapp": "213657580460",
-        "phones": ["+213657580460", "+213657588960", "+213657587760"],
-        "email": "megapizza.tamanghasset@gmail.com",
-        "facebook": "https://web.facebook.com/p/Mega-Pizza-Tamanghasset-61583924002552/?_rdc=1&_rdr",
-        "instagram": "https://www.instagram.com/megatamanghasset/",
-        "hours": HOURS,
-        "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=5.5176%2C22.7865%2C5.5336%2C22.7985&layer=mapnik&marker=22.792492%2C5.525557",
-        "mapLink": "https://www.google.com/maps/dir/?api=1&destination=22.792492%2C5.525557",
-    },
+# --------------------------------------------------------------- restaurant --
+# NOTE: no "whatsapp" key — ordering is a plain phone call now.
+RESTAURANT = {
+    "name": "Mega Pizza Tamanghasset",
+    "phones": ["+213657580460", "+213657588960", "+213657587760"],
+    "email": "megapizza.tamanghasset@gmail.com",
+    "facebook": "https://web.facebook.com/p/Mega-Pizza-Tamanghasset-61583924002552/?_rdc=1&_rdr",
+    "instagram": "https://www.instagram.com/megatamanghasset/",
+    "hours": [
+        {"d": 0, "open": "07:30", "close": "23:30"},
+        {"d": 1, "open": "07:30", "close": "23:30"},
+        {"d": 2, "open": "07:30", "close": "23:30"},
+        {"d": 3, "open": "07:30", "close": "23:30"},
+        {"d": 4, "open": "16:00", "close": "23:30"},   # Friday
+        {"d": 5, "open": "07:30", "close": "23:30"},
+        {"d": 6, "open": "07:30", "close": "23:30"},
+    ],
+    "mapEmbed": "https://www.openstreetmap.org/export/embed.html?bbox=5.5176%2C22.7865%2C5.5336%2C22.7985&layer=mapnik&marker=22.792492%2C5.525557",
+    "mapLink": "https://www.google.com/maps/dir/?api=1&destination=22.792492,5.525557",
 }
 
-with open(os.path.join(HERE, "skeleton.json"), "w", encoding="utf-8") as f:
-    json.dump(skeleton, f, ensure_ascii=False, indent=1)
 
-print("items:", len(items), "categories:", len(cat_list),
-      "ui keys:", len(UI_SPEC))
-for s in SECTION_ORDER:
-    cs = [c["id"] for c in cat_list if c["section"] == s]
-    print(" ", s, len(cs), cs)
+def slug(name):
+    """URL/id-safe slug; keeps latin letters, drops the rest."""
+    s = name.lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "item"
+
+
+def main():
+    sections = [{"id": s["id"]} for s in SECTIONS]
+    categories = [{"id": cid, "section": sec, "source": {"en": title}}
+                  for cid, sec, title in CATEGORIES]
+
+    seen = set()
+    items = []
+    for cat, name, prices in ITEMS:
+        iid = "%s--%s" % (cat, slug(name))
+        if iid in seen:
+            raise SystemExit("duplicate item id: %s" % iid)
+        seen.add(iid)
+        items.append({
+            "id": iid,
+            "cat": cat,
+            "section": dict((c[0], c[1]) for c in CATEGORIES)[cat],
+            "source": {"en": name},
+            "prices": prices,
+            "desc": "",
+            "note": "",
+            "badges": [],
+            "sheet": "pdf_menu",
+        })
+
+    sk = {
+        "sections": sections,
+        "categories": categories,
+        "items": items,
+        "ui_spec": UI_SPEC,
+        "restaurant": RESTAURANT,
+    }
+
+    dest = os.path.join(HERE, "skeleton.json")
+    with open(dest, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(sk, f, ensure_ascii=False, indent=1)
+
+    # ---- report ----------------------------------------------------------
+    per_sec = {}
+    for it in items:
+        per_sec[it["section"]] = per_sec.get(it["section"], 0) + 1
+    print("sections  : %d  %s" % (len(sections), [s["id"] for s in sections]))
+    print("categories: %d" % len(categories))
+    print("items     : %d" % len(items))
+    for s in SECTIONS:
+        n = per_sec.get(s["id"], 0)
+        cats = [c[0] for c in CATEGORIES if c[1] == s["id"]]
+        print("   %-8s %2d items   %s" % (s["id"], n, ", ".join(cats)))
+    print("ui keys   : %d" % len(UI_SPEC))
+    print("wrote", dest)
+
+
+if __name__ == "__main__":
+    main()
